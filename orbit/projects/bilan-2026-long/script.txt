@@ -1,0 +1,55 @@
+Deux mille vingt-six aura été l'année la plus spectaculaire de l'exploration spatiale depuis des décennies. Faux, ou plutôt : pas pour la raison que tu crois. Parce que presque rien de ce qui s'est passé cette année n'est une arrivée. Tout est une étape.
+
+Dans cette vidéo, on fait le bilan de l'année spatiale, mois après mois, avec les vrais chiffres. Un retour autour de la Lune. Un télescope géant lancé vers un point précis de l'espace. Une fusée rattrapée par sa tour. Une sonde qui arrive sur un astéroïde que l'humanité a frappé. Un vaisseau qui prépare un réacteur nucléaire pour Mars. Et on verra ce qui nous attend en deux mille vingt-sept.
+
+Mais d'abord, une règle. Retiens cette phrase : un événement spatial n'est pas une arrivée, c'est une étape. On y reviendra à la fin, parce qu'elle explique toute l'année.
+
+Première étape : février. Le vingt-sept février deux mille vingt-six, la NASA annonce un changement de plan majeur. La mission Artemis III, qui devait être le grand retour d'astronautes sur la Lune, est transformée. Selon les informations publiées, les conseillers de sécurité de l'agence avaient alerté sur des risques importants autour de l'atterrisseur lunaire.
+
+Résultat : le grand saut est coupé en deux marches. Artemis III, en deux mille vingt-sept, sera un test en orbite autour de la Terre. Artemis IV, visée pour début deux mille vingt-huit, portera le premier alunissage. Ce n'est pas un recul. C'est un choix : tester avant de se poser.
+
+Deuxième étape : avril. Le premier avril, la mission Artemis II décolle avec quatre astronautes à bord de la capsule Orion, baptisée Integrity. C'est le premier vol habité autour de la Lune depuis mille neuf cent soixante-douze, et le premier vol habité de la fusée SLS et de la capsule Orion.
+
+Le six avril, la capsule passe derrière la Lune, à environ six mille cinq cents kilomètres de la surface. Pendant environ quarante minutes, elle perd le contact avec la Terre. Et à son point le plus éloigné, elle se trouve à environ quatre cent six mille sept cent soixante et onze kilomètres de nous. C'est plus loin que le record d'Apollo 13, qui tenait depuis mille neuf cent soixante-dix. Pendant le survol, l'équipage a même photographié une éclipse de Soleil par la Lune, vue depuis la capsule. Le dix avril, la capsule amerrit dans le Pacifique, au large de San Diego. Mission réussie. Mais Artemis II n'est pas entrée en orbite lunaire, et elle ne s'est pas posée. Une étape.
+
+Troisième étape : août. Le trente août, un télescope décolle de Floride sur une Falcon Heavy de SpaceX. Il s'appelle Nancy Grace Roman. Son objectif : mesurer la lumière d'un milliard de galaxies. Il doit notamment utiliser la gravité comme une loupe, pour détecter des planètes autour d'autres étoiles. Il doit vivre au point de Lagrange L2, un endroit à environ un million et demi de kilomètres de la Terre, où l'attraction du Soleil et celle de la Terre s'équilibrent.
+
+La Falcon Heavy a fait revenir ses deux propulseurs latéraux en Floride. Le propulseur central, lui, n'a pas été récupéré. Le voyage dure environ trois mois. Les équipes déploient les instruments, les calibrent, les testent. Mi-septembre, de premières images de test ont été publiées. Elles étaient floues, et c'était normal : le télescope n'était pas encore mis au point. Les premières vraies images scientifiques sont attendues pour début deux mille vingt-sept. Une étape.
+
+Quatrième étape : novembre, et le mois est chargé. Tellement chargé qu'il compte à lui seul quatre des sept grandes étapes de l'année. D'abord, début novembre, la sonde Hera de l'Agence spatiale européenne arrive près de l'astéroïde Didymos et de sa petite lune Dimorphos.
+
+Rappel : en deux mille vingt-deux, la mission DART de la NASA a percuté Dimorphos. Résultat : le tour de la petite lune autour de son compagnon a raccourci d'environ trente-trois minutes, alors que les calculs en prévoyaient environ sept si le vaisseau agissait seul. Les débris éjectés ont donné un coup de pouce supplémentaire. Pourquoi frapper un astéroïde ? Pour la défense planétaire. Selon la NASA, le vrai défi est de repérer assez tôt un astéroïde dangereux pour pouvoir le dévier. Et selon la NASA, c'était la première fois qu'un objet fabriqué par l'humanité modifiait de façon mesurable l'orbite d'un corps céleste. Mais personne n'avait vu le résultat de près. C'est le travail de Hera.
+
+Le vingt-cinq novembre, ESA publie les premières images de près. D'après la presse spécialisée, on y voit un cratère grand comme un stade, des centaines de rochers, et un Dimorphos qui semble désormais tourner de façon chaotique. En décembre, Hera va se rapprocher. En janvier, elle larguera deux mini-satellites. Une étape.
+
+Ensuite, le treize novembre, Starship décolle pour son quinzième vol. Son vaisseau, Ship quarante-deux, place vingt-six satellites Starlink en orbite, à environ deux cent soixante-quinze kilomètres, et fait quatorze tours de la Terre en environ vingt-deux heures et demie. Le quatorze novembre, au retour, il se redresse juste avant la tour, et les bras de la tour l'attrapent.
+
+C'est la première fois qu'un étage supérieur de Starship est rattrapé. Le propulseur, lui, n'a pas été rattrapé. Ses vérifications ont annulé la capture, et il s'est posé sur son point de secours, en mer. Une étape, avec une moitié réussie.
+
+Le vingt et un novembre, ensuite, la sonde BepiColombo, de l'Agence spatiale européenne et de l'agence japonaise, entre en orbite autour de Mercure. Elle a fait huit ans de voyage. Mais un bug logiciel a raccourci la poussée de freinage. Selon un compte rendu, la sonde n'a obtenu qu'environ soixante-dix-sept pour cent du changement de vitesse prévu, et se retrouve sur une orbite d'environ soixante-quinze heures au lieu de cinquante-huit. L'ESA dit que cela ne change ni la date de séparation, prévue les neuf et dix décembre, ni l'orbite scientifique finale. Les mesures scientifiques doivent commencer au printemps. C'est la première mission à faire travailler deux vaisseaux en même temps autour de Mercure : l'orbiteur européen et l'orbiteur japonais. Une étape, avec un bug.
+
+Enfin, en novembre toujours, la NASA verrouille l'architecture de SR-1 Freedom, un vaisseau à propulsion nucléaire électrique destiné à Mars. Le lancement est visé pour fin deux mille vingt-huit. Un réacteur à fission, d'au moins vingt kilowatts selon le MIT Technology Review, alimenterait des moteurs ioniques. Certains experts jugent le calendrier extrêmement ambitieux. Une étape.
+
+Une histoire à part, qui déborde sur l'année précédente : le visiteur. Le premier juillet deux mille vingt-cinq, un télescope du réseau ATLAS découvre un objet qui ne vient pas de chez nous. Il porte le nom 3I/ATLAS : le troisième objet interstellaire connu.
+
+Il fonçait à environ deux cent vingt et un mille kilomètres par heure. Il est passé au plus près du Soleil fin octobre deux mille vingt-cinq, à environ un virgule quatre fois la distance Terre-Soleil, à environ deux cent quarante-six mille kilomètres par heure. Hubble a estimé son noyau entre quatre cent quarante mètres et cinq kilomètres et demi de diamètre. Et en deux mille vingt-six, il quitte le système solaire pour ne plus revenir. Il est passé près de Jupiter en mars. Les télescopes l'ont suivi jusqu'au bout : Hubble, le satellite TESS en janvier, le télescope spatial SPHEREx en février. Les observations indiquent de la glace d'eau dans sa chevelure, signe qu'il s'est formé dans les régions froides d'un autre système. C'est une étape qu'on ne reverra pas.
+
+Autre histoire en coulisse : la Lune, encore. La NASA a lancé un programme qu'elle appelle Moon Base, une base lunaire construite en trois phases au pôle Sud. Les premières missions sont des atterrisseurs robotiques, comme Blue Moon Mark un de Blue Origin, baptisé Endurance, visé pour l'automne deux mille vingt-six au plus tôt, ou Griffin d'Astrobotic. Depuis deux mille dix-huit, la NASA a confié quatorze missions à cinq entreprises. Elle prépare aussi une mission appelée MoonFall, qui enverra quatre petits drones à propulsion survoler la région du pôle Sud. Et l'administrateur de la NASA, Jared Isaacman, résume l'approche : on construit la base mission par mission. Dans le même temps, la fusée Starship, celle qui vient d'être rattrapée par sa tour, est aussi le candidat de la NASA pour poser les astronautes. Tout est lié.
+
+Pour résumer l'année en une frise. Février : le plan d'Artemis change. Avril : Artemis II autour de la Lune. Août : Roman décolle. Début novembre : Hera arrive. Treize et quatorze novembre : Starship est rattrapé. Vingt et un novembre : BepiColombo entre en orbite. Fin novembre : SR-1 Freedom prend forme. Sept étapes, une seule logique.
+
+Alors, qu'est-ce qui nous attend en deux mille vingt-sept ? Je te donne la liste, avec les réserves qui vont avec.
+
+En janvier : Hera largue ses deux mini-satellites. Début deux mille vingt-sept : les premières images scientifiques de Roman. Au printemps : le début des mesures de BepiColombo autour de Mercure. Au milieu de l'année, peut-être : Artemis III, le test en orbite terrestre, avec les atterrisseurs de SpaceX et de Blue Origin. Mais d'après la presse, il n'est pas certain que Starship et Blue Moon soient prêts à temps.
+
+Et deux mille vingt-huit ? Dragonfly, le drone à rotors destiné à Titan, au plus tôt. SR-1 Freedom, vers Mars. Et surtout Artemis IV, début deux mille vingt-huit, le premier alunissage habité depuis plus de cinquante ans.
+
+Il y a aussi des choses qu'on ignore encore. La date exacte d'Artemis III : milieu ou fin deux mille vingt-sept, selon les sources. La capacité de Starship et de Blue Moon à être prêts à temps. Et la solidité du calendrier de SR-1 Freedom. Ce sont les trois incertitudes à surveiller.
+
+Alors, faisons le jeu de la survie, version pari. Si tu devais parier sur un événement qui arrive à l'heure en deux mille vingt-sept. Option un : Artemis III en mi-deux mille vingt-sept. Risqué, tout dépend des atterrisseurs. Option deux : les premières images de Roman. Plutôt solide, le télescope est déjà en route. Option trois : les mini-satellites de Hera en janvier. Solide aussi, la sonde est déjà sur place. Verdict : les étapes qui dépendent d'une machine déjà dans l'espace tiennent mieux que celles qui dépendent d'une machine qu'il reste à construire.
+
+Revenons maintenant à la règle du début. Un événement spatial n'est pas une arrivée, c'est une étape. Artemis II prépare Artemis III. Artemis III prépare l'alunissage. Starship rattrapé prépare Starship atterrisseur. Hera étudie ce que DART a fait. Roman prépare une décennie de cartographie. BepiColombo prépare une carte de Mercure. SR-1 prépare Mars.
+
+Voilà la vérité. Deux mille vingt-six n'est pas l'année des arrivées. C'est l'année où toutes les étapes se sont mises à avancer en même temps. Et c'est justement ce qui rend deux mille vingt-sept et deux mille vingt-huit passionnantes à suivre.
+
+Maintenant, c'est ton tour. Parmi ces étapes, laquelle t'a le plus marqué cette année ? Dis-le en commentaire. Et si tu veux suivre la suite de l'histoire, abonne-toi à Focal Cosmos.
