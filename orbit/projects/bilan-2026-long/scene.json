@@ -1,0 +1,2647 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "fps": 30,
+ "shots": [
+  {
+   "start": 0,
+   "end": 6.0,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1450,
+     "y": 560,
+     "r": 300,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "sun",
+     "x": 100,
+     "y": 950,
+     "r": 40
+    },
+    {
+     "type": "astronaut",
+     "x": 800,
+     "y": 640,
+     "s": 70,
+     "vx": 14,
+     "rot": 0.3
+    },
+    {
+     "type": "title",
+     "text": "BILAN 2026",
+     "sub": "L'ANNÉE SPATIALE",
+     "dur": 2.8,
+     "t0": 0.3
+    },
+    {
+     "type": "label",
+     "text": "l'année la plus spectaculaire depuis des décennies ?",
+     "size": 44,
+     "x": 0.5,
+     "y": 0.9,
+     "dur": 4.5,
+     "t0": 0.6
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1,
+    "zoomTo": 1.1,
+    "fx": 0.65
+   }
+  },
+  {
+   "start": 6.0,
+   "end": 14.6,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1500,
+     "y": 560,
+     "r": 280,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "stamp",
+     "text": "FAUX",
+     "x": 0.35,
+     "y": 0.22,
+     "size": 170,
+     "rot": -0.06,
+     "dur": 2.2,
+     "t0": 0.0
+    },
+    {
+     "type": "label",
+     "text": "pas pour la raison que tu crois",
+     "size": 52,
+     "x": 0.35,
+     "y": 0.45,
+     "dur": 3,
+     "tone": "yellow",
+     "t0": 0.8
+    },
+    {
+     "type": "label",
+     "text": "presque rien n'est une arrivée",
+     "size": 50,
+     "x": 0.35,
+     "y": 0.62,
+     "dur": 3.4,
+     "t0": 3.2
+    },
+    {
+     "type": "big",
+     "text": "TOUT EST UNE ÉTAPE",
+     "size": 100,
+     "x": 0.35,
+     "y": 0.82,
+     "tone": "yellow",
+     "dur": 1.7,
+     "t0": 7.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 14.6,
+   "end": 35.1,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1600,
+     "y": 700,
+     "r": 220,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "label",
+     "text": "le bilan de l'année spatiale",
+     "size": 56,
+     "x": 0.4,
+     "y": 0.08,
+     "dur": 4,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "options",
+     "title": "AU PROGRAMME EN 2026",
+     "sc": 1.5,
+     "x": 0.04,
+     "y": 0.22,
+     "items": [
+      {
+       "text": "UN RETOUR AUTOUR DE LA LUNE",
+       "at": 5.700000000000001
+      },
+      {
+       "text": "UN TÉLESCOPE GÉANT LANCÉ",
+       "at": 8.4
+      },
+      {
+       "text": "UNE FUSÉE RATTRAPÉE PAR SA TOUR",
+       "at": 11.000000000000002
+      },
+      {
+       "text": "UNE SONDE SUR L'ASTÉROÏDE QU'ON A FRAPPÉ",
+       "at": 13.4
+      },
+      {
+       "text": "UN VAISSEAU NUCLÉAIRE POUR MARS",
+       "at": 16.0
+      },
+      {
+       "text": "ET CE QUI NOUS ATTEND EN 2027",
+       "at": 18.199999999999996
+      }
+     ],
+     "dur": 16.0,
+     "t0": 4.4
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 35.1,
+   "end": 44.7,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1600,
+     "y": 700,
+     "r": 220,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "label",
+     "text": "UNE RÈGLE À RETENIR",
+     "size": 58,
+     "x": 0.4,
+     "y": 0.12,
+     "dur": 8,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "big",
+     "text": "UN ÉVÉNEMENT SPATIAL",
+     "size": 90,
+     "x": 0.4,
+     "y": 0.38,
+     "dur": 6,
+     "t0": 3.0
+    },
+    {
+     "type": "label",
+     "text": "N'EST PAS UNE ARRIVÉE",
+     "size": 60,
+     "x": 0.4,
+     "y": 0.55,
+     "dur": 4.6,
+     "tone": "red",
+     "t0": 4.3
+    },
+    {
+     "type": "big",
+     "text": "C'EST UNE ÉTAPE",
+     "size": 110,
+     "x": 0.4,
+     "y": 0.75,
+     "tone": "yellow",
+     "dur": 3.6,
+     "t0": 5.7
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 44.7,
+   "end": 79.3,
+   "els": [
+    {
+     "type": "big",
+     "text": "27 FÉV.",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 34.6,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 3,
+     "x": 1500,
+     "y": 700,
+     "r": 260,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 300,
+     "y": 300,
+     "r": 70,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "label",
+     "text": "PREMIÈRE ÉTAPE · FÉVRIER",
+     "size": 54,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 2.2,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "stamp",
+     "text": "CHANGEMENT DE PLAN",
+     "x": 0.35,
+     "y": 0.3,
+     "size": 70,
+     "rot": -0.06,
+     "dur": 4.5,
+     "t0": 2.0
+    },
+    {
+     "type": "label",
+     "text": "ARTEMIS III DEVAIT ÊTRE LE RETOUR SUR LA LUNE",
+     "size": 40,
+     "x": 0.4,
+     "y": 0.45,
+     "dur": 4.6,
+     "t0": 6.7
+    },
+    {
+     "type": "pill",
+     "text": "CONSEILLERS DE SÉCURITÉ : RISQUES SUR L'ATTERRISSEUR",
+     "size": 36,
+     "x": 0.04,
+     "y": 0.55,
+     "tone": "red",
+     "t0": 11.5
+    },
+    {
+     "type": "options",
+     "title": "LE GRAND SAUT EN DEUX MARCHES",
+     "sc": 1.3,
+     "x": 0.04,
+     "y": 0.66,
+     "items": [
+      {
+       "text": "ARTEMIS III · 2027 · TEST EN ORBITE TERRESTRE",
+       "at": 3.4000000000000057
+      },
+      {
+       "text": "ARTEMIS IV · DÉBUT 2028 · ALUNISSAGE",
+       "at": 7.200000000000003
+      }
+     ],
+     "dur": 13.5,
+     "t0": 18.8
+    },
+    {
+     "type": "stamp",
+     "text": "TESTER AVANT DE SE POSER",
+     "x": 0.72,
+     "y": 0.35,
+     "size": 50,
+     "rot": -0.04,
+     "dur": 1.9,
+     "tone": "yellow",
+     "t0": 32.7
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 79.3,
+   "end": 95.8,
+   "els": [
+    {
+     "type": "big",
+     "text": "1ER AVRIL",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 16.5,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "ARTEMIS II",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 3,
+     "x": 1650,
+     "y": 900,
+     "r": 260,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "DEUXIÈME ÉTAPE · AVRIL",
+     "size": 50,
+     "x": 0.4,
+     "y": 0.08,
+     "dur": 1.8,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "evidence",
+     "src": "media/launch.jpg",
+     "credit": "NASA/MAF · Michael DeMocker",
+     "tag": "ARTEMIS II · DÉCOLLAGE · 1ER AVRIL 2026",
+     "x": 0.6,
+     "y": 0.5,
+     "w": 1000,
+     "h": 667,
+     "dur": 14.0,
+     "zoom": 0.06,
+     "t0": 2.0
+    },
+    {
+     "type": "counter",
+     "label": "ASTRONAUTES À BORD",
+     "from": 0,
+     "to": 4,
+     "unit": "",
+     "x": 0.04,
+     "y": 0.22,
+     "t1": 0.8,
+     "decimals": 0,
+     "t0": 3.7
+    },
+    {
+     "type": "label",
+     "text": "CAPSULE ORION · « INTEGRITY »",
+     "size": 36,
+     "x": 0.2,
+     "y": 0.5,
+     "dur": 3,
+     "t0": 5.2
+    },
+    {
+     "type": "pill",
+     "text": "1ER VOL HABITÉ AUTOUR DE LA LUNE DEPUIS 1972",
+     "size": 34,
+     "x": 0.04,
+     "y": 0.62,
+     "tone": "red",
+     "t0": 8.9
+    },
+    {
+     "type": "pill",
+     "text": "1ER VOL HABITÉ DE SLS ET ORION",
+     "size": 34,
+     "x": 0.04,
+     "y": 0.74,
+     "t0": 13.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 95.8,
+   "end": 114.4,
+   "els": [
+    {
+     "type": "big",
+     "text": "6 AVRIL",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 18.6,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "ARTEMIS II",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 3,
+     "x": 1650,
+     "y": 900,
+     "r": 260,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "evidence",
+     "src": "media/moon_flyby.jpg",
+     "credit": "NASA/JSC",
+     "tag": "ARTEMIS II · DERRIÈRE LA LUNE",
+     "x": 0.62,
+     "y": 0.5,
+     "w": 1000,
+     "h": 667,
+     "dur": 17.5,
+     "zoom": 0.06,
+     "t0": 0.5
+    },
+    {
+     "type": "counter",
+     "label": "DISTANCE DE LA SURFACE",
+     "from": 0,
+     "to": 6500,
+     "unit": "km",
+     "x": 0.04,
+     "y": 0.2,
+     "t1": 1.4,
+     "decimals": 0,
+     "t0": 0.2
+    },
+    {
+     "type": "timer",
+     "label": "SANS CONTACT AVEC LA TERRE",
+     "to": 2400,
+     "x": 0.04,
+     "y": 0.4,
+     "t1": 2.6,
+     "t0": 5.4
+    },
+    {
+     "type": "counter",
+     "label": "DISTANCE MAXIMALE DE LA TERRE",
+     "from": 0,
+     "to": 406771,
+     "unit": "km",
+     "x": 0.04,
+     "y": 0.62,
+     "t1": 3.0,
+     "decimals": 0,
+     "t0": 9.0
+    },
+    {
+     "type": "label",
+     "text": "PLUS LOIN QU'APOLLO 13 (1970)",
+     "size": 40,
+     "x": 0.3,
+     "y": 0.93,
+     "dur": 3.4,
+     "tone": "yellow",
+     "t0": 14.9
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 114.4,
+   "end": 131.2,
+   "els": [
+    {
+     "type": "big",
+     "text": "10 AVRIL",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 16.8,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "ARTEMIS II",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 3,
+     "x": 1650,
+     "y": 900,
+     "r": 260,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "evidence",
+     "src": "media/eclipse.jpg",
+     "credit": "NASA/JSC",
+     "tag": "ÉCLIPSE DE SOLEIL VUE DEPUIS LA CAPSULE",
+     "x": 0.62,
+     "y": 0.5,
+     "w": 800,
+     "h": 600,
+     "dur": 5.7,
+     "zoom": 0.05,
+     "t0": 0.9
+    },
+    {
+     "type": "evidence",
+     "src": "media/splash.jpg",
+     "credit": "NASA/KSC · Josh Valcarcel",
+     "tag": "AMERRISSAGE · PACIFIQUE · LARGE DE SAN DIEGO",
+     "x": 0.62,
+     "y": 0.5,
+     "w": 560,
+     "h": 747,
+     "dur": 5.0,
+     "zoom": 0.04,
+     "t0": 6.7
+    },
+    {
+     "type": "label",
+     "text": "L'ÉQUIPAGE A PHOTOGRAPHIÉ UNE ÉCLIPSE",
+     "size": 34,
+     "x": 0.2,
+     "y": 0.3,
+     "dur": 4,
+     "tone": "yellow",
+     "t0": 1.0
+    },
+    {
+     "type": "stamp",
+     "text": "MISSION RÉUSSIE",
+     "x": 0.2,
+     "y": 0.5,
+     "size": 80,
+     "rot": -0.06,
+     "dur": 2.5,
+     "tone": "green",
+     "t0": 10.5
+    },
+    {
+     "type": "label",
+     "text": "PAS EN ORBITE LUNAIRE · PAS POSÉE",
+     "size": 40,
+     "x": 0.25,
+     "y": 0.78,
+     "dur": 3.6,
+     "t0": 11.9
+    },
+    {
+     "type": "stamp",
+     "text": "UNE ÉTAPE",
+     "x": 0.2,
+     "y": 0.9,
+     "size": 50,
+     "rot": -0.04,
+     "dur": 1.0,
+     "tone": "yellow",
+     "t0": 15.7
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 131.2,
+   "end": 148.9,
+   "els": [
+    {
+     "type": "big",
+     "text": "30 AOÛT",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 17.7,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "ROMAN",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1650,
+     "y": 950,
+     "r": 200,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "label",
+     "text": "TROISIÈME ÉTAPE · AOÛT",
+     "size": 50,
+     "x": 0.4,
+     "y": 0.08,
+     "dur": 1.8,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "evidence",
+     "src": "media/NHQ20260830_admin_0001.jpg",
+     "credit": "NASA/KSC · John Kraus",
+     "tag": "ROMAN · DÉCOLLAGE · FALCON HEAVY (SPACEX)",
+     "x": 0.66,
+     "y": 0.5,
+     "w": 540,
+     "h": 675,
+     "dur": 15.0,
+     "zoom": 0.04,
+     "t0": 2.2
+    },
+    {
+     "type": "label",
+     "text": "NANCY GRACE ROMAN",
+     "size": 52,
+     "x": 0.22,
+     "y": 0.4,
+     "dur": 2.4,
+     "t0": 6.3
+    },
+    {
+     "type": "counter",
+     "label": "GALAXIES MESURÉES",
+     "from": 0,
+     "to": 1,
+     "unit": "milliard",
+     "x": 0.04,
+     "y": 0.55,
+     "t1": 1.2,
+     "decimals": 0,
+     "t0": 8.7
+    },
+    {
+     "type": "label",
+     "text": "LA GRAVITÉ COMME UNE LOUPE",
+     "size": 42,
+     "x": 0.22,
+     "y": 0.8,
+     "dur": 4.4,
+     "tone": "yellow",
+     "t0": 12.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 148.9,
+   "end": 164.1,
+   "els": [
+    {
+     "type": "big",
+     "text": "L2",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 15.2,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "ROMAN",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1650,
+     "y": 950,
+     "r": 200,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "label",
+     "text": "LE POINT DE LAGRANGE L2",
+     "size": 54,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 2.4,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "counter",
+     "label": "DISTANCE DE LA TERRE",
+     "from": 0,
+     "to": 1.5,
+     "unit": "million de km",
+     "x": 0.04,
+     "y": 0.25,
+     "t1": 2.4,
+     "decimals": 1,
+     "t0": 2.4
+    },
+    {
+     "type": "label",
+     "text": "LÀ OÙ SOLEIL ET TERRE S'ÉQUILIBRENT",
+     "size": 36,
+     "x": 0.25,
+     "y": 0.5,
+     "dur": 3.3,
+     "t0": 5.1
+    },
+    {
+     "type": "evidence",
+     "src": "media/NHQ20260830_admin_0004.jpg",
+     "credit": "NASA/KSC · John Kraus",
+     "tag": "FALCON HEAVY · PROPULSEURS LATÉRAUX RÉCUPÉRÉS",
+     "x": 0.66,
+     "y": 0.5,
+     "w": 900,
+     "h": 600,
+     "dur": 6.4,
+     "zoom": 0.05,
+     "t0": 8.8
+    },
+    {
+     "type": "pill",
+     "text": "2 PROPULSEURS LATÉRAUX REVENUS",
+     "size": 34,
+     "x": 0.04,
+     "y": 0.65,
+     "t0": 8.8
+    },
+    {
+     "type": "pill",
+     "text": "LE PROPULSEUR CENTRAL PERDU",
+     "size": 34,
+     "x": 0.04,
+     "y": 0.75,
+     "tone": "red",
+     "t0": 12.5
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 164.1,
+   "end": 181.0,
+   "els": [
+    {
+     "type": "big",
+     "text": "L2",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 16.9,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "ROMAN",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1650,
+     "y": 950,
+     "r": 200,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "counter",
+     "label": "VOYAGE VERS L2",
+     "from": 0,
+     "to": 3,
+     "unit": "mois",
+     "x": 0.04,
+     "y": 0.15,
+     "t1": 1.0,
+     "decimals": 0,
+     "t0": 0.0
+    },
+    {
+     "type": "label",
+     "text": "DÉPLOIEMENT · CALIBRATION · TESTS",
+     "size": 38,
+     "x": 0.25,
+     "y": 0.35,
+     "dur": 3,
+     "t0": 2.0
+    },
+    {
+     "type": "evidence",
+     "src": "media/KSC-20260824-PH-SER02_0001.jpg",
+     "credit": "NASA/KSC · Sydney Rohde",
+     "tag": "ROMAN · SOUS LA COIFFE · 24 AOÛT",
+     "x": 0.66,
+     "y": 0.5,
+     "w": 560,
+     "h": 750,
+     "dur": 13.5,
+     "zoom": 0.04,
+     "t0": 1.9
+    },
+    {
+     "type": "label",
+     "text": "MI-SEPTEMBRE : IMAGES DE TEST, FLOUES",
+     "size": 34,
+     "x": 0.25,
+     "y": 0.6,
+     "dur": 4.6,
+     "t0": 5.3
+    },
+    {
+     "type": "stamp",
+     "text": "PAS ENCORE MISE AU POINT",
+     "x": 0.2,
+     "y": 0.75,
+     "size": 44,
+     "rot": -0.05,
+     "dur": 2.2,
+     "tone": "yellow",
+     "t0": 9.8
+    },
+    {
+     "type": "big",
+     "text": "DÉBUT 2027 : LES VRAIES IMAGES",
+     "size": 56,
+     "x": 0.25,
+     "y": 0.88,
+     "tone": "yellow",
+     "dur": 3.5,
+     "t0": 11.9
+    },
+    {
+     "type": "stamp",
+     "text": "UNE ÉTAPE",
+     "x": 0.2,
+     "y": 0.45,
+     "size": 50,
+     "rot": -0.04,
+     "dur": 1.2,
+     "tone": "yellow",
+     "t0": 15.7
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 181.0,
+   "end": 195.4,
+   "els": [
+    {
+     "type": "big",
+     "text": "NOVEMBRE",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 14.4,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 3,
+     "x": 1600,
+     "y": 700,
+     "r": 220,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "QUATRIÈME ÉTAPE · NOVEMBRE",
+     "size": 52,
+     "x": 0.4,
+     "y": 0.08,
+     "dur": 2.2,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "label",
+     "text": "ET LE MOIS EST CHARGÉ",
+     "size": 48,
+     "x": 0.4,
+     "y": 0.2,
+     "dur": 1.8,
+     "t0": 1.8
+    },
+    {
+     "type": "big",
+     "text": "4 ÉTAPES SUR 7",
+     "size": 130,
+     "x": 0.4,
+     "y": 0.5,
+     "tone": "yellow",
+     "dur": 3.4,
+     "t0": 3.3
+    },
+    {
+     "type": "label",
+     "text": "HERA · ESA · ARRIVE PRÈS DE DIDYMOS ET DIMORPHOS",
+     "size": 40,
+     "x": 0.4,
+     "y": 0.8,
+     "dur": 6.4,
+     "t0": 7.2
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 195.4,
+   "end": 232.2,
+   "els": [
+    {
+     "type": "big",
+     "text": "HERA",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 36.8,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "HERA · DART",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 3,
+     "x": 1600,
+     "y": 700,
+     "r": 220,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA25329.jpg",
+     "credit": "NASA/JPL · illustration",
+     "tag": "ILLUSTRATION · DART ET DIMORPHOS (2022)",
+     "x": 0.64,
+     "y": 0.45,
+     "w": 960,
+     "h": 540,
+     "dur": 15.0,
+     "zoom": 0.05,
+     "t0": 0.1
+    },
+    {
+     "type": "counter",
+     "label": "ORBITE DE DIMORPHOS RACCOURCIE DE",
+     "from": 0,
+     "to": 33,
+     "unit": "min",
+     "x": 0.04,
+     "y": 0.25,
+     "t1": 2.0,
+     "decimals": 0,
+     "t0": 4.2
+    },
+    {
+     "type": "balance",
+     "left": "PRÉVU : 7 MIN",
+     "right": "RÉEL : 33 MIN",
+     "tilt": 0.35,
+     "x": 0.2,
+     "y": 0.7,
+     "t0": 7.6
+    },
+    {
+     "type": "stamp",
+     "text": "COUP DE POUCE DES DÉBRIS",
+     "x": 0.65,
+     "y": 0.85,
+     "size": 44,
+     "rot": -0.05,
+     "dur": 2.4,
+     "tone": "yellow",
+     "t0": 13.5
+    },
+    {
+     "type": "label",
+     "text": "POURQUOI FRAPPER UN ASTÉROÏDE ?",
+     "size": 50,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 3,
+     "tone": "yellow",
+     "t0": 16.6
+    },
+    {
+     "type": "pill",
+     "text": "REPÉRER TÔT UN ASTÉROÏDE DANGEREUX POUR LE DÉVIER",
+     "size": 34,
+     "x": 0.04,
+     "y": 0.16,
+     "tone": "red",
+     "t0": 20.1
+    },
+    {
+     "type": "stamp",
+     "text": "1RE FOIS : ORBITE D'UN CORPS CÉLESTE MODIFIÉE",
+     "x": 0.5,
+     "y": 0.6,
+     "size": 40,
+     "rot": -0.04,
+     "dur": 6,
+     "tone": "green",
+     "t0": 25.4
+    },
+    {
+     "type": "label",
+     "text": "MAIS PERSONNE N'AVAIT VU LE RÉSULTAT DE PRÈS",
+     "size": 38,
+     "x": 0.5,
+     "y": 0.93,
+     "dur": 3.3,
+     "t0": 32.6
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 232.2,
+   "end": 250.0,
+   "els": [
+    {
+     "type": "big",
+     "text": "25 NOV.",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 17.8,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "HERA",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 3,
+     "x": 1600,
+     "y": 700,
+     "r": 220,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "PREMIÈRES IMAGES DE PRÈS · D'APRÈS LA PRESSE SPÉCIALISÉE",
+     "size": 40,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 3,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "pill",
+     "text": "CRATÈRE GRAND COMME UN STADE",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.25,
+     "tone": "red",
+     "t0": 3.3
+    },
+    {
+     "type": "pill",
+     "text": "DES CENTAINES DE ROCHERS",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.35,
+     "t0": 6.2
+    },
+    {
+     "type": "pill",
+     "text": "DIMORPHOS SEMBLE TOURNER DE FAÇON CHAOTIQUE",
+     "size": 34,
+     "x": 0.04,
+     "y": 0.45,
+     "tone": "red",
+     "t0": 8.4
+    },
+    {
+     "type": "stamp",
+     "text": "À CONFIRMER",
+     "x": 0.72,
+     "y": 0.7,
+     "size": 60,
+     "rot": 0.05,
+     "dur": 3,
+     "tone": "yellow",
+     "t0": 11.2
+    },
+    {
+     "type": "pill",
+     "text": "DÉCEMBRE : HERA SE RAPPROCHE",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.6,
+     "t0": 11.9
+    },
+    {
+     "type": "pill",
+     "text": "JANVIER : 2 MINI-SATELLITES",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.7,
+     "tone": "red",
+     "t0": 14.0
+    },
+    {
+     "type": "stamp",
+     "text": "UNE ÉTAPE",
+     "x": 0.4,
+     "y": 0.88,
+     "size": 50,
+     "rot": -0.04,
+     "dur": 1.2,
+     "tone": "yellow",
+     "t0": 16.5
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 250.0,
+   "end": 268.6,
+   "els": [
+    {
+     "type": "big",
+     "text": "13–14 NOV.",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 18.6,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "STARSHIP",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1650,
+     "y": 950,
+     "r": 250,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "evidence",
+     "src": "media/hls_orbit.jpg",
+     "credit": "NASA/MSFC · image courtesy SpaceX",
+     "tag": "ILLUSTRATION · STARSHIP EN ORBITE (CONCEPT)",
+     "x": 0.62,
+     "y": 0.42,
+     "w": 900,
+     "h": 471,
+     "dur": 12.0,
+     "zoom": 0.05,
+     "t0": 0.5
+    },
+    {
+     "type": "counter",
+     "label": "VOL N°",
+     "from": 0,
+     "to": 15,
+     "unit": "",
+     "x": 0.04,
+     "y": 0.12,
+     "t1": 0.8,
+     "decimals": 0,
+     "t0": 0.2
+    },
+    {
+     "type": "counter",
+     "label": "SATELLITES STARLINK",
+     "from": 0,
+     "to": 26,
+     "unit": "",
+     "x": 0.04,
+     "y": 0.3,
+     "t1": 1.0,
+     "decimals": 0,
+     "t0": 5.0
+    },
+    {
+     "type": "counter",
+     "label": "TOURS DE LA TERRE",
+     "from": 0,
+     "to": 14,
+     "unit": "",
+     "x": 0.04,
+     "y": 0.48,
+     "t1": 1.0,
+     "decimals": 0,
+     "t0": 9.0
+    },
+    {
+     "type": "you",
+     "x": 1500,
+     "y": 620,
+     "lx": 1100,
+     "ly": 900,
+     "text": "LES BRAS DE LA TOUR",
+     "dur": 4.5,
+     "t0": 13.0
+    },
+    {
+     "type": "stamp",
+     "text": "ATTRAPÉ",
+     "x": 0.35,
+     "y": 0.3,
+     "size": 120,
+     "rot": -0.07,
+     "dur": 2.5,
+     "tone": "green",
+     "t0": 16.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 268.6,
+   "end": 282.0,
+   "els": [
+    {
+     "type": "big",
+     "text": "STARSHIP",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 13.4,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "STARSHIP",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1650,
+     "y": 950,
+     "r": 250,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "big",
+     "text": "1RE FOIS",
+     "size": 170,
+     "x": 0.4,
+     "y": 0.3,
+     "tone": "yellow",
+     "dur": 3.4,
+     "t0": 0.0
+    },
+    {
+     "type": "label",
+     "text": "UN ÉTAGE SUPÉRIEUR DE STARSHIP RATTRAPÉ",
+     "size": 40,
+     "x": 0.4,
+     "y": 0.5,
+     "dur": 3,
+     "t0": 0.8
+    },
+    {
+     "type": "label",
+     "text": "LE PROPULSEUR, LUI : PAS RATTRAPÉ",
+     "size": 48,
+     "x": 0.4,
+     "y": 0.12,
+     "dur": 2.4,
+     "tone": "red",
+     "t0": 3.8
+    },
+    {
+     "type": "loading",
+     "text": "CAPTURE DU PROPULSEUR…",
+     "to": 0.6,
+     "t1": 1.6,
+     "tone": "red",
+     "x": 0.3,
+     "y": 0.65,
+     "t0": 6.3
+    },
+    {
+     "type": "stamp",
+     "text": "ANNULÉE",
+     "x": 0.3,
+     "y": 0.78,
+     "size": 90,
+     "rot": 0.06,
+     "dur": 2.5,
+     "t0": 7.8
+    },
+    {
+     "type": "stamp",
+     "text": "UNE MOITIÉ RÉUSSIE",
+     "x": 0.5,
+     "y": 0.9,
+     "size": 50,
+     "rot": -0.04,
+     "dur": 2.5,
+     "tone": "yellow",
+     "t0": 10.9
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 282.0,
+   "end": 320.7,
+   "els": [
+    {
+     "type": "big",
+     "text": "21 NOV.",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 38.7,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "BEPICOLOMBO",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "mercury",
+     "seed": 3,
+     "x": 1650,
+     "y": 900,
+     "r": 260,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "BEPICOLOMBO · ESA ET JAXA · EN ORBITE AUTOUR DE MERCURE",
+     "size": 38,
+     "x": 0.4,
+     "y": 0.08,
+     "dur": 6,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA19411.jpg",
+     "credit": "NASA/JPL · MESSENGER",
+     "tag": "MERCURE · PÔLE NORD · MESSENGER",
+     "x": 0.62,
+     "y": 0.4,
+     "w": 900,
+     "h": 490,
+     "dur": 11.0,
+     "zoom": 0.05,
+     "t0": 1.0
+    },
+    {
+     "type": "counter",
+     "label": "VOYAGE",
+     "from": 0,
+     "to": 8,
+     "unit": "ans",
+     "x": 0.04,
+     "y": 0.22,
+     "t1": 0.8,
+     "decimals": 0,
+     "t0": 7.2
+    },
+    {
+     "type": "pill",
+     "text": "BUG LOGICIEL : POUSSÉE DE FREINAGE RACCOURCIE",
+     "size": 34,
+     "x": 0.04,
+     "y": 0.45,
+     "tone": "red",
+     "t0": 9.0
+    },
+    {
+     "type": "counter",
+     "label": "CHANGEMENT DE VITESSE OBTENU",
+     "from": 0,
+     "to": 77,
+     "unit": "%",
+     "x": 0.04,
+     "y": 0.6,
+     "t1": 1.6,
+     "decimals": 0,
+     "t0": 12.2
+    },
+    {
+     "type": "pill",
+     "text": "ORBITE ≈ 75 H AU LIEU DE 58 H",
+     "size": 36,
+     "x": 0.04,
+     "y": 0.75,
+     "t0": 16.0
+    },
+    {
+     "type": "stamp",
+     "text": "SÉPARATION INCHANGÉE : 9–10 DÉC.",
+     "x": 0.65,
+     "y": 0.7,
+     "size": 40,
+     "rot": -0.04,
+     "dur": 4.5,
+     "tone": "green",
+     "t0": 21.7
+    },
+    {
+     "type": "label",
+     "text": "MESURES : AU PRINTEMPS",
+     "size": 44,
+     "x": 0.65,
+     "y": 0.85,
+     "dur": 2.4,
+     "tone": "yellow",
+     "t0": 27.0
+    },
+    {
+     "type": "label",
+     "text": "PREMIÈRE MISSION À 2 VAISSEAUX AUTOUR DE MERCURE",
+     "size": 38,
+     "x": 0.5,
+     "y": 0.93,
+     "dur": 5.5,
+     "t0": 30.4
+    },
+    {
+     "type": "stamp",
+     "text": "UNE ÉTAPE, AVEC UN BUG",
+     "x": 0.3,
+     "y": 0.9,
+     "size": 44,
+     "rot": -0.04,
+     "dur": 2.0,
+     "tone": "yellow",
+     "t0": 36.6
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 320.7,
+   "end": 342.5,
+   "els": [
+    {
+     "type": "big",
+     "text": "FIN NOV.",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 21.8,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "SR-1 FREEDOM",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "mars",
+     "seed": 3,
+     "x": 1700,
+     "y": 950,
+     "r": 260,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "rocket",
+     "x": 300,
+     "y": 300,
+     "s": 120,
+     "rot": 0.7,
+     "vx": 20,
+     "vy": 15
+    },
+    {
+     "type": "label",
+     "text": "LA NASA VERROUILLE L'ARCHITECTURE DE SR-1 FREEDOM",
+     "size": 40,
+     "x": 0.4,
+     "y": 0.08,
+     "dur": 6,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "label",
+     "text": "PROPULSION NUCLÉAIRE ÉLECTRIQUE · DESTINATION MARS",
+     "size": 36,
+     "x": 0.4,
+     "y": 0.18,
+     "dur": 4,
+     "t0": 3.3
+    },
+    {
+     "type": "pill",
+     "text": "LANCEMENT VISÉ : FIN 2028",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.3,
+     "tone": "red",
+     "t0": 8.3
+    },
+    {
+     "type": "evidence",
+     "src": "media/FSP.jpg",
+     "credit": "NASA/GRC · Sara Lowthian-Hanna",
+     "tag": "ESSAIS POUR UN RÉACTEUR À FISSION · NASA/GRC",
+     "x": 0.64,
+     "y": 0.55,
+     "w": 860,
+     "h": 573,
+     "dur": 8.5,
+     "zoom": 0.05,
+     "t0": 10.9
+    },
+    {
+     "type": "counter",
+     "label": "RÉACTEUR (MIT TECH. REVIEW)",
+     "from": 0,
+     "to": 20,
+     "unit": "kW minimum",
+     "x": 0.04,
+     "y": 0.5,
+     "t1": 1.4,
+     "decimals": 0,
+     "t0": 10.9
+    },
+    {
+     "type": "stamp",
+     "text": "CALENDRIER TRÈS AMBITIEUX",
+     "x": 0.25,
+     "y": 0.78,
+     "size": 40,
+     "rot": -0.04,
+     "dur": 3.2,
+     "tone": "yellow",
+     "t0": 16.3
+    },
+    {
+     "type": "stamp",
+     "text": "UNE ÉTAPE",
+     "x": 0.15,
+     "y": 0.92,
+     "size": 44,
+     "rot": -0.04,
+     "dur": 1.5,
+     "tone": "yellow",
+     "t0": 20.1
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 342.5,
+   "end": 373.1,
+   "els": [
+    {
+     "type": "big",
+     "text": "ATLAS",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 30.6,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "LE VISITEUR",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "sun",
+     "x": 300,
+     "y": 700,
+     "r": 60
+    },
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 3,
+     "x": 1350,
+     "y": 480,
+     "r": 16,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 3,
+     "x": 1250,
+     "y": 520,
+     "r": 6,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "UNE HISTOIRE À PART · LE VISITEUR",
+     "size": 50,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 3.4,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "label",
+     "text": "1ER JUILLET 2025 · TÉLESCOPE ATLAS",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.25,
+     "dur": 4.6,
+     "t0": 4.2
+    },
+    {
+     "type": "label",
+     "text": "LE 3E OBJET INTERSTELLAIRE CONNU",
+     "size": 50,
+     "x": 0.4,
+     "y": 0.35,
+     "dur": 4,
+     "tone": "red",
+     "t0": 9.6
+    },
+    {
+     "type": "counter",
+     "label": "VITESSE À LA DÉCOUVERTE",
+     "from": 0,
+     "to": 221000,
+     "unit": "km/h",
+     "x": 0.04,
+     "y": 0.5,
+     "t1": 1.8,
+     "decimals": 0,
+     "t0": 14.2
+    },
+    {
+     "type": "counter",
+     "label": "VITESSE AU PLUS PRÈS DU SOLEIL (FIN OCT. 2025)",
+     "from": 0,
+     "to": 246000,
+     "unit": "km/h",
+     "x": 0.04,
+     "y": 0.67,
+     "t1": 1.8,
+     "decimals": 0,
+     "t0": 17.8
+    },
+    {
+     "type": "pill",
+     "text": "≈ 1,4 × LA DISTANCE TERRE-SOLEIL",
+     "size": 36,
+     "x": 0.04,
+     "y": 0.84,
+     "t0": 20.5
+    },
+    {
+     "type": "pill",
+     "text": "NOYAU : 440 M À 5,5 KM (HUBBLE)",
+     "size": 36,
+     "x": 0.04,
+     "y": 0.93,
+     "tone": "red",
+     "t0": 26.1
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 373.1,
+   "end": 393.0,
+   "els": [
+    {
+     "type": "big",
+     "text": "ATLAS",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 19.9,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "LE VISITEUR",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "sun",
+     "x": 300,
+     "y": 700,
+     "r": 60
+    },
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 3,
+     "x": 1650,
+     "y": 380,
+     "r": 14,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "stamp",
+     "text": "IL QUITTE LE SYSTÈME SOLAIRE",
+     "x": 0.4,
+     "y": 0.2,
+     "size": 60,
+     "rot": -0.05,
+     "dur": 3.5,
+     "tone": "red",
+     "t0": 0.0
+    },
+    {
+     "type": "label",
+     "text": "PRÈS DE JUPITER EN MARS 2026",
+     "size": 46,
+     "x": 0.4,
+     "y": 0.4,
+     "dur": 1.6,
+     "t0": 4.0
+    },
+    {
+     "type": "options",
+     "title": "LES TÉLESCOPES L'ONT SUIVI",
+     "sc": 1.3,
+     "x": 0.04,
+     "y": 0.5,
+     "items": [
+      {
+       "text": "HUBBLE",
+       "at": 1.7000000000000455
+      },
+      {
+       "text": "TESS · JANVIER",
+       "at": 2.7000000000000455
+      },
+      {
+       "text": "SPHEREx · FÉVRIER",
+       "at": 3.900000000000034
+      }
+     ],
+     "dur": 8,
+     "t0": 5.8
+    },
+    {
+     "type": "label",
+     "text": "GLACE D'EAU DANS SA CHEVELURE",
+     "size": 46,
+     "x": 0.4,
+     "y": 0.75,
+     "dur": 4,
+     "tone": "yellow",
+     "t0": 12.0
+    },
+    {
+     "type": "label",
+     "text": "FORMÉ DANS LES RÉGIONS FROIDES D'UN AUTRE SYSTÈME",
+     "size": 34,
+     "x": 0.4,
+     "y": 0.85,
+     "dur": 2.8,
+     "t0": 13.9
+    },
+    {
+     "type": "stamp",
+     "text": "UNE ÉTAPE QU'ON NE REVERRA PAS",
+     "x": 0.5,
+     "y": 0.9,
+     "size": 40,
+     "rot": -0.04,
+     "dur": 2.3,
+     "tone": "yellow",
+     "t0": 17.2
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 393.0,
+   "end": 437.3,
+   "els": [
+    {
+     "type": "big",
+     "text": "MOON BASE",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 44.3,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "LA LUNE EN COULISSE",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 3,
+     "x": 1650,
+     "y": 950,
+     "r": 240,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "AUTRE HISTOIRE EN COULISSE : LA LUNE",
+     "size": 48,
+     "x": 0.4,
+     "y": 0.08,
+     "dur": 2.4,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "evidence",
+     "src": "media/moonbase.jpg",
+     "credit": "NASA/HQ · illustration",
+     "tag": "MOON BASE · ILLUSTRATION (NASA)",
+     "x": 0.62,
+     "y": 0.45,
+     "w": 1000,
+     "h": 563,
+     "dur": 40.0,
+     "zoom": 0.06,
+     "t0": 2.7
+    },
+    {
+     "type": "pill",
+     "text": "BASE LUNAIRE EN 3 PHASES · PÔLE SUD",
+     "size": 34,
+     "x": 0.04,
+     "y": 0.75,
+     "t0": 5.4
+    },
+    {
+     "type": "pill",
+     "text": "BLUE MOON Mk 1 « ENDURANCE » · AUTOMNE 2026 AU PLUS TÔT",
+     "size": 32,
+     "x": 0.04,
+     "y": 0.83,
+     "tone": "red",
+     "t0": 8.9
+    },
+    {
+     "type": "counter",
+     "label": "MISSIONS CONFIÉES (DEPUIS 2018)",
+     "from": 0,
+     "to": 14,
+     "unit": "",
+     "x": 0.04,
+     "y": 0.12,
+     "t1": 0.8,
+     "decimals": 0,
+     "t0": 19.0
+    },
+    {
+     "type": "counter",
+     "label": "ENTREPRISES",
+     "from": 0,
+     "to": 5,
+     "unit": "",
+     "x": 0.04,
+     "y": 0.3,
+     "t1": 0.8,
+     "decimals": 0,
+     "t0": 20.8
+    },
+    {
+     "type": "pill",
+     "text": "MOONFALL · 4 DRONES AU PÔLE SUD",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.5,
+     "t0": 23.7
+    },
+    {
+     "type": "label",
+     "text": "« MISSION PAR MISSION » · JARED ISAACMAN",
+     "size": 38,
+     "x": 0.35,
+     "y": 0.93,
+     "dur": 2.4,
+     "tone": "yellow",
+     "t0": 33.0
+    },
+    {
+     "type": "pill",
+     "text": "STARSHIP : CANDIDAT DE LA NASA POUR POSER LES ASTRONAUTES",
+     "size": 32,
+     "x": 0.04,
+     "y": 0.62,
+     "tone": "red",
+     "t0": 35.8
+    },
+    {
+     "type": "stamp",
+     "text": "TOUT EST LIÉ",
+     "x": 0.15,
+     "y": 0.9,
+     "size": 50,
+     "rot": -0.04,
+     "dur": 1.0,
+     "tone": "yellow",
+     "t0": 43.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 437.3,
+   "end": 457.6,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1650,
+     "y": 560,
+     "r": 230,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "label",
+     "text": "LA FRISE DE L'ANNÉE",
+     "size": 56,
+     "x": 0.4,
+     "y": 0.06,
+     "dur": 3,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "pill",
+     "text": "FÉVRIER · LE PLAN D'ARTEMIS CHANGE",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.16,
+     "t0": 1.1
+    },
+    {
+     "type": "pill",
+     "text": "AVRIL · ARTEMIS II AUTOUR DE LA LUNE",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.255,
+     "tone": "red",
+     "t0": 4.0
+    },
+    {
+     "type": "pill",
+     "text": "AOÛT · ROMAN DÉCOLLE",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.35,
+     "t0": 6.7
+    },
+    {
+     "type": "pill",
+     "text": "DÉBUT NOVEMBRE · HERA ARRIVE",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.44500000000000006,
+     "tone": "red",
+     "t0": 8.9
+    },
+    {
+     "type": "pill",
+     "text": "13–14 NOV. · STARSHIP RATTRAPÉ",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.54,
+     "t0": 10.7
+    },
+    {
+     "type": "pill",
+     "text": "21 NOV. · BEPICOLOMBO EN ORBITE",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.635,
+     "tone": "red",
+     "t0": 12.9
+    },
+    {
+     "type": "pill",
+     "text": "FIN NOV. · SR-1 FREEDOM PREND FORME",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.7300000000000001,
+     "t0": 15.6
+    },
+    {
+     "type": "stamp",
+     "text": "7 ÉTAPES · UNE SEULE LOGIQUE",
+     "x": 0.72,
+     "y": 0.85,
+     "size": 44,
+     "rot": -0.04,
+     "dur": 2.1,
+     "tone": "yellow",
+     "t0": 18.2
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 457.6,
+   "end": 483.1,
+   "els": [
+    {
+     "type": "big",
+     "text": "2027",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 25.5,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1650,
+     "y": 700,
+     "r": 220,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "label",
+     "text": "QU'EST-CE QUI NOUS ATTEND EN 2027 ?",
+     "size": 52,
+     "x": 0.4,
+     "y": 0.07,
+     "dur": 4,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "options",
+     "title": "2027 · AVEC LES RÉSERVES",
+     "sc": 1.3,
+     "x": 0.04,
+     "y": 0.2,
+     "items": [
+      {
+       "text": "JANVIER · HERA LARGUE 2 MINI-SATELLITES",
+       "at": 0.6999999999999886
+      },
+      {
+       "text": "DÉBUT 2027 · ROMAN : 1RES IMAGES SCIENTIFIQUES",
+       "at": 3.8999999999999773
+      },
+      {
+       "text": "PRINTEMPS · BEPICOLOMBO COMMENCE SES MESURES",
+       "at": 7.600000000000023
+      },
+      {
+       "text": "MI-2027 (?) · ARTEMIS III, TEST EN ORBITE TERRESTRE",
+       "at": 11.199999999999989
+      }
+     ],
+     "dur": 21,
+     "t0": 4.4
+    },
+    {
+     "type": "pill",
+     "text": "PAS CERTAIN : STARSHIP ET BLUE MOON PRÊTS À TEMPS ?",
+     "size": 36,
+     "x": 0.04,
+     "y": 0.8,
+     "tone": "red",
+     "t0": 20.4
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 483.1,
+   "end": 499.6,
+   "els": [
+    {
+     "type": "big",
+     "text": "2028",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 16.5,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 3,
+     "x": 1650,
+     "y": 700,
+     "r": 240,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "options",
+     "title": "2028",
+     "sc": 1.5,
+     "x": 0.04,
+     "y": 0.25,
+     "items": [
+      {
+       "text": "DRAGONFLY · DRONE VERS TITAN (AU PLUS TÔT)",
+       "at": 0.6000000000000227
+      },
+      {
+       "text": "SR-1 FREEDOM · VERS MARS",
+       "at": 4.900000000000034
+      },
+      {
+       "text": "ARTEMIS IV · DÉBUT 2028 · 1ER ALUNISSAGE HABITÉ",
+       "at": 7.100000000000023
+      }
+     ],
+     "dur": 16,
+     "t0": 0.1
+    },
+    {
+     "type": "label",
+     "text": "LE PREMIER DEPUIS PLUS DE 50 ANS",
+     "size": 48,
+     "x": 0.4,
+     "y": 0.8,
+     "dur": 2.4,
+     "tone": "yellow",
+     "t0": 11.4
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 499.6,
+   "end": 513.9,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1650,
+     "y": 700,
+     "r": 220,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "label",
+     "text": "CE QU'ON IGNORE ENCORE",
+     "size": 54,
+     "x": 0.4,
+     "y": 0.08,
+     "dur": 2.4,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "options",
+     "title": "3 INCERTITUDES À SURVEILLER",
+     "sc": 1.4,
+     "x": 0.04,
+     "y": 0.25,
+     "items": [
+      {
+       "text": "LA DATE D'ARTEMIS III : MI- OU FIN 2027",
+       "at": 0.6
+      },
+      {
+       "text": "STARSHIP ET BLUE MOON : PRÊTS À TEMPS ?",
+       "at": 4.5
+      },
+      {
+       "text": "LE CALENDRIER DE SR-1 FREEDOM",
+       "at": 9.0
+      }
+     ],
+     "dur": 13.9,
+     "t0": 0.4
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 513.9,
+   "end": 544.0,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1650,
+     "y": 700,
+     "r": 220,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "label",
+     "text": "LE JEU DE LA SURVIE · VERSION PARI",
+     "size": 52,
+     "x": 0.4,
+     "y": 0.06,
+     "dur": 3,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "options",
+     "title": "UN ÉVÉNEMENT QUI ARRIVE À L'HEURE EN 2027 ?",
+     "sc": 1.25,
+     "x": 0.04,
+     "y": 0.2,
+     "items": [
+      {
+       "text": "ARTEMIS III · MI-2027",
+       "at": 4.0
+      },
+      {
+       "text": "ROMAN · PREMIÈRES IMAGES",
+       "at": 8.799999999999955
+      },
+      {
+       "text": "HERA · MINI-SATELLITES EN JANVIER",
+       "at": 13.5
+      }
+     ],
+     "dur": 26,
+     "t0": 3.1
+    },
+    {
+     "type": "stamp",
+     "text": "RISQUÉ",
+     "x": 0.7,
+     "y": 0.4,
+     "size": 100,
+     "rot": -0.06,
+     "dur": 2.3,
+     "tone": "red",
+     "t0": 9.8
+    },
+    {
+     "type": "stamp",
+     "text": "PLUTÔT SOLIDE",
+     "x": 0.7,
+     "y": 0.55,
+     "size": 70,
+     "rot": 0.05,
+     "dur": 2.2,
+     "tone": "green",
+     "t0": 14.5
+    },
+    {
+     "type": "stamp",
+     "text": "SOLIDE AUSSI",
+     "x": 0.7,
+     "y": 0.7,
+     "size": 70,
+     "rot": -0.05,
+     "dur": 2.0,
+     "tone": "green",
+     "t0": 20.6
+    },
+    {
+     "type": "big",
+     "text": "UNE MACHINE DÉJÀ DANS L'ESPACE TIENT MIEUX",
+     "size": 48,
+     "x": 0.5,
+     "y": 0.9,
+     "tone": "yellow",
+     "dur": 6.5,
+     "t0": 22.8
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 544.0,
+   "end": 576.5,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1650,
+     "y": 600,
+     "r": 230,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "label",
+     "text": "UN ÉVÉNEMENT SPATIAL N'EST PAS UNE ARRIVÉE, C'EST UNE ÉTAPE",
+     "size": 40,
+     "x": 0.4,
+     "y": 0.06,
+     "dur": 5,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "options",
+     "title": "CHAQUE ÉTAPE EN PRÉPARE UNE AUTRE",
+     "sc": 1.2,
+     "x": 0.04,
+     "y": 0.15,
+     "items": [
+      {
+       "text": "ARTEMIS II  →  ARTEMIS III",
+       "at": 0.39999999999997726
+      },
+      {
+       "text": "ARTEMIS III  →  L'ALUNISSAGE",
+       "at": 2.1000000000000227
+      },
+      {
+       "text": "STARSHIP RATTRAPÉ  →  STARSHIP ATTERRISSEUR",
+       "at": 4.2999999999999545
+      },
+      {
+       "text": "HERA  →  CE QUE DART A FAIT",
+       "at": 7.2999999999999545
+      },
+      {
+       "text": "ROMAN  →  UNE DÉCENNIE DE CARTOGRAPHIE",
+       "at": 9.0
+      },
+      {
+       "text": "BEPICOLOMBO  →  UNE CARTE DE MERCURE",
+       "at": 12.5
+      },
+      {
+       "text": "SR-1  →  MARS",
+       "at": 14.899999999999977
+      }
+     ],
+     "dur": 27.5,
+     "t0": 5.0
+    },
+    {
+     "type": "big",
+     "text": "L'ANNÉE DES ÉTAPES EN PARALLÈLE",
+     "size": 80,
+     "x": 0.5,
+     "y": 0.8,
+     "tone": "yellow",
+     "dur": 5.5,
+     "t0": 22.8
+    },
+    {
+     "type": "label",
+     "text": "ET C'EST CE QUI REND 2027 ET 2028 PASSIONNANTES",
+     "size": 36,
+     "x": 0.5,
+     "y": 0.93,
+     "dur": 4.2,
+     "t0": 28.2
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 576.5,
+   "end": 581.9,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1450,
+     "y": 560,
+     "r": 300,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "sun",
+     "x": 100,
+     "y": 950,
+     "r": 40
+    },
+    {
+     "type": "astronaut",
+     "x": 800,
+     "y": 640,
+     "s": 70,
+     "vx": -10,
+     "rot": 0.3
+    },
+    {
+     "type": "label",
+     "text": "laquelle t'a le plus marqué cette année ?",
+     "size": 54,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 4,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "label",
+     "text": "dis-le en commentaire",
+     "size": 62,
+     "x": 0.4,
+     "y": 0.9,
+     "dur": 1.0,
+     "t0": 4.3
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.1,
+    "zoomTo": 1.0
+   }
+  },
+  {
+   "start": 581.9,
+   "end": 586.1,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 960,
+     "y": 960,
+     "r": 100,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "endcard",
+     "text": "MERCI D'AVOIR REGARDÉ",
+     "ask": "QUELLE ÉTAPE T'A LE PLUS MARQUÉ ?",
+     "t0": 0.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.04
+   },
+   "trans": "fade"
+  }
+ ]
+}
