@@ -1,0 +1,1927 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "fps": 30,
+ "shots": [
+  {
+   "start": 0,
+   "end": 15.5,
+   "els": [
+    {
+     "type": "sun",
+     "x": 1350,
+     "y": 540,
+     "r": 34
+    },
+    {
+     "type": "astronaut",
+     "x": 600,
+     "y": 700,
+     "s": 70,
+     "vx": 12,
+     "rot": 0.3
+    },
+    {
+     "type": "title",
+     "text": "ÉTOILE À NEUTRONS",
+     "sub": "QU'EST-CE QUI TE TUE EN PREMIER ?",
+     "dur": 3.2,
+     "t0": 0.3
+    },
+    {
+     "type": "label",
+     "text": "plus petite qu'une ville, plus lourde que le Soleil",
+     "size": 44,
+     "x": 0.5,
+     "y": 0.9,
+     "dur": 2.6,
+     "t0": 0.6
+    },
+    {
+     "type": "stamp",
+     "text": "FAUX",
+     "x": 0.35,
+     "y": 0.25,
+     "size": 150,
+     "rot": -0.06,
+     "dur": 1.8,
+     "t0": 4.9
+    },
+    {
+     "type": "label",
+     "text": "ça existe · on en connaît des milliers",
+     "size": 44,
+     "x": 0.35,
+     "y": 0.55,
+     "dur": 3.6,
+     "tone": "yellow",
+     "t0": 5.6
+    },
+    {
+     "type": "big",
+     "text": "LE PLUS EXTRÊME DE L'UNIVERS ?",
+     "size": 70,
+     "x": 0.4,
+     "y": 0.78,
+     "tone": "yellow",
+     "dur": 5.5,
+     "t0": 9.7
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1,
+    "zoomTo": 1.1,
+    "fx": 0.65
+   }
+  },
+  {
+   "start": 15.5,
+   "end": 40.0,
+   "els": [
+    {
+     "type": "sun",
+     "x": 1600,
+     "y": 600,
+     "r": 34
+    },
+    {
+     "type": "label",
+     "text": "SI TU T'APPROCHAIS D'UNE ÉTOILE À NEUTRONS…",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.08,
+     "dur": 5.5,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "options",
+     "title": "TU CROISERAS",
+     "sc": 1.4,
+     "x": 0.04,
+     "y": 0.25,
+     "items": [
+      {
+       "text": "UNE DENSITÉ ABSURDE",
+       "at": 0.8000000000000007
+      },
+      {
+       "text": "UNE GRAVITÉ ÉCRASANTE",
+       "at": 2.8000000000000007
+      },
+      {
+       "text": "UN PHARE COSMIQUE",
+       "at": 4.800000000000001
+      },
+      {
+       "text": "UN CHAMP MAGNÉTIQUE MONSTRUEUX",
+       "at": 7.199999999999999
+      },
+      {
+       "text": "UNE COLLISION QUI FABRIQUE DE L'OR",
+       "at": 8.8
+      }
+     ],
+     "dur": 15.5,
+     "t0": 8.7
+    },
+    {
+     "type": "label",
+     "text": "ET À LA FIN : DE QUOI EST FAIT SON CŒUR ?",
+     "size": 38,
+     "x": 0.4,
+     "y": 0.93,
+     "dur": 4.8,
+     "tone": "yellow",
+     "t0": 19.1
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 40.0,
+   "end": 48.1,
+   "els": [
+    {
+     "type": "sun",
+     "x": 1600,
+     "y": 600,
+     "r": 34
+    },
+    {
+     "type": "label",
+     "text": "UNE RÈGLE À RETENIR",
+     "size": 58,
+     "x": 0.4,
+     "y": 0.12,
+     "dur": 8,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "big",
+     "text": "PLUS ON COMPRIME LA MATIÈRE",
+     "size": 80,
+     "x": 0.4,
+     "y": 0.4,
+     "dur": 5.6,
+     "t0": 2.4
+    },
+    {
+     "type": "big",
+     "text": "PLUS LES CHIFFRES DEVIENNENT ABSURDES",
+     "size": 70,
+     "x": 0.4,
+     "y": 0.58,
+     "tone": "yellow",
+     "dur": 4,
+     "t0": 4.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 48.1,
+   "end": 76.0,
+   "els": [
+    {
+     "type": "tag",
+     "text": "ORIGINE",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "sun",
+     "x": 1700,
+     "y": 950,
+     "r": 30
+    },
+    {
+     "type": "label",
+     "text": "D'OÙ VIENT UNE ÉTOILE À NEUTRONS ?",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.08,
+     "dur": 2.4,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "label",
+     "text": "D'UNE ÉTOILE MASSIVE QUI MEURT",
+     "size": 42,
+     "x": 0.3,
+     "y": 0.18,
+     "dur": 2.6,
+     "t0": 2.5
+    },
+    {
+     "type": "evidence",
+     "src": "media/GSFC_20171208_Archive_e000273.jpg",
+     "credit": "NASA/ESA · Hubble",
+     "tag": "NÉBULEUSE DU CRABE · RESTE D'UNE SUPERNOVA (HUBBLE)",
+     "x": 0.64,
+     "y": 0.5,
+     "w": 700,
+     "h": 685,
+     "dur": 22.5,
+     "zoom": 0.04,
+     "t0": 4.4
+    },
+    {
+     "type": "pill",
+     "text": "PLUS DE CARBURANT : LE CŒUR S'EFFONDRE",
+     "size": 36,
+     "x": 0.04,
+     "y": 0.3,
+     "t0": 4.7
+    },
+    {
+     "type": "pill",
+     "text": "LE RESTE EXPLOSE : SUPERNOVA",
+     "size": 36,
+     "x": 0.04,
+     "y": 0.4,
+     "tone": "red",
+     "t0": 8.3
+    },
+    {
+     "type": "big",
+     "text": "POURQUOI « NEUTRONS » ?",
+     "size": 60,
+     "x": 0.35,
+     "y": 0.55,
+     "tone": "yellow",
+     "dur": 3,
+     "t0": 11.2
+    },
+    {
+     "type": "label",
+     "text": "LA MATIÈRE CHANGE DE NATURE",
+     "size": 38,
+     "x": 0.3,
+     "y": 0.65,
+     "dur": 3,
+     "t0": 12.9
+    },
+    {
+     "type": "label",
+     "text": "L'ÉTOILE DEVIENT UN AMAS DE NEUTRONS",
+     "size": 38,
+     "x": 0.3,
+     "y": 0.73,
+     "dur": 4,
+     "t0": 16.3
+    },
+    {
+     "type": "counter",
+     "label": "MASSE (NASA)",
+     "from": 0,
+     "to": 2,
+     "unit": "× le Soleil max.",
+     "x": 0.04,
+     "y": 0.86,
+     "t1": 1.2,
+     "decimals": 0,
+     "t0": 21.6
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 76.0,
+   "end": 116.4,
+   "els": [
+    {
+     "type": "big",
+     "text": "LA TAILLE",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 40.4,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "NICER",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "sun",
+     "x": 1700,
+     "y": 950,
+     "r": 30
+    },
+    {
+     "type": "label",
+     "text": "ET LA TAILLE, ON LA MESURE",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.08,
+     "dur": 2,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "evidence",
+     "src": "media/iss072e371305.jpg",
+     "credit": "NASA/JSC",
+     "tag": "NICER · TÉLESCOPE X · STATION SPATIALE INTERNATIONALE",
+     "x": 0.62,
+     "y": 0.5,
+     "w": 900,
+     "h": 506,
+     "dur": 22.0,
+     "zoom": 0.05,
+     "t0": 2.2
+    },
+    {
+     "type": "pill",
+     "text": "PULSAR J0030 (+0451)",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.2,
+     "t0": 3.5
+    },
+    {
+     "type": "counter",
+     "label": "RAYON (NICER)",
+     "from": 0,
+     "to": 13,
+     "unit": "km",
+     "x": 0.04,
+     "y": 0.35,
+     "t1": 1.2,
+     "decimals": 0,
+     "t0": 8.7
+    },
+    {
+     "type": "counter",
+     "label": "DIAMÈTRE",
+     "from": 0,
+     "to": 25,
+     "unit": "km",
+     "x": 0.04,
+     "y": 0.5,
+     "t1": 1.2,
+     "decimals": 0,
+     "t0": 12.8
+    },
+    {
+     "type": "counter",
+     "label": "DIAMÈTRE DU SOLEIL",
+     "from": 0,
+     "to": 1400000,
+     "unit": "km",
+     "x": 0.04,
+     "y": 0.65,
+     "t1": 1.8,
+     "decimals": 0,
+     "t0": 15.1
+    },
+    {
+     "type": "pill",
+     "text": "SELON LES ANALYSES : 12 À 13 KM DE RAYON",
+     "size": 34,
+     "x": 0.04,
+     "y": 0.82,
+     "tone": "red",
+     "t0": 19.3
+    },
+    {
+     "type": "big",
+     "text": "NICER A MIEUX FAIT",
+     "size": 80,
+     "x": 0.4,
+     "y": 0.2,
+     "tone": "yellow",
+     "dur": 3.4,
+     "t0": 25.8
+    },
+    {
+     "type": "label",
+     "text": "UNE PREMIÈRE CARTE DE SURFACE",
+     "size": 44,
+     "x": 0.35,
+     "y": 0.35,
+     "dur": 4.5,
+     "tone": "yellow",
+     "t0": 27.3
+    },
+    {
+     "type": "label",
+     "text": "PLUS SEULEMENT UN POINT LUMINEUX",
+     "size": 38,
+     "x": 0.35,
+     "y": 0.5,
+     "dur": 3,
+     "t0": 32.9
+    },
+    {
+     "type": "big",
+     "text": "UN MONDE DE 25 KM",
+     "size": 90,
+     "x": 0.4,
+     "y": 0.7,
+     "tone": "yellow",
+     "dur": 4,
+     "t0": 36.1
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 116.4,
+   "end": 137.0,
+   "els": [
+    {
+     "type": "big",
+     "text": "LA DENSITÉ",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 20.6,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "DENSITÉ",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "sun",
+     "x": 1500,
+     "y": 600,
+     "r": 40
+    },
+    {
+     "type": "label",
+     "text": "QUELLE DENSITÉ ?",
+     "size": 54,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 2.4,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "label",
+     "text": "L'EXEMPLE DE LA NASA",
+     "size": 40,
+     "x": 0.35,
+     "y": 0.22,
+     "dur": 2,
+     "t0": 3.1
+    },
+    {
+     "type": "counter",
+     "label": "UN SEUL SUCRE · SUR TERRE",
+     "from": 0,
+     "to": 1000,
+     "unit": "milliards de kg",
+     "x": 0.04,
+     "y": 0.35,
+     "t1": 2.4,
+     "decimals": 0,
+     "t0": 4.7
+    },
+    {
+     "type": "stamp",
+     "text": "COMME UNE MONTAGNE",
+     "x": 0.35,
+     "y": 0.65,
+     "size": 70,
+     "rot": -0.05,
+     "dur": 3,
+     "tone": "yellow",
+     "t0": 9.9
+    },
+    {
+     "type": "pill",
+     "text": "CROÛTE : ≈ 10 CM D'ÉPAISSEUR",
+     "size": 36,
+     "x": 0.04,
+     "y": 0.8,
+     "t0": 12.3
+    },
+    {
+     "type": "pill",
+     "text": "DENSITÉ COMPARABLE AU DIAMANT (CHANDRA)",
+     "size": 34,
+     "x": 0.04,
+     "y": 0.88,
+     "tone": "red",
+     "t0": 15.8
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 137.0,
+   "end": 194.6,
+   "els": [
+    {
+     "type": "big",
+     "text": "DANGER 1",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 57.6,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "GRAVITÉ",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "sun",
+     "x": 1700,
+     "y": 700,
+     "r": 36
+    },
+    {
+     "type": "astronaut",
+     "x": 1500,
+     "y": 400,
+     "s": 60,
+     "vx": -8,
+     "vy": 18,
+     "rot": 0.3
+    },
+    {
+     "type": "label",
+     "text": "MAINTENANT, TU T'APPROCHES",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.08,
+     "dur": 2.8,
+     "t0": 0.2
+    },
+    {
+     "type": "stamp",
+     "text": "LA GRAVITÉ",
+     "x": 0.3,
+     "y": 0.18,
+     "size": 80,
+     "rot": -0.05,
+     "dur": 2.8,
+     "tone": "red",
+     "t0": 6.7
+    },
+    {
+     "type": "counter",
+     "label": "GRAVITÉ DE SURFACE (NASA)",
+     "from": 0,
+     "to": 200,
+     "unit": "milliards × la Terre",
+     "x": 0.04,
+     "y": 0.32,
+     "t1": 1.8,
+     "decimals": 0,
+     "t0": 7.9
+    },
+    {
+     "type": "label",
+     "text": "À CÔTÉ, JUPITER : UNE CARESSE",
+     "size": 40,
+     "x": 0.3,
+     "y": 0.48,
+     "dur": 3,
+     "t0": 15.5
+    },
+    {
+     "type": "big",
+     "text": "VITESSE DE LIBÉRATION",
+     "size": 60,
+     "x": 0.35,
+     "y": 0.6,
+     "dur": 5,
+     "t0": 21.4
+    },
+    {
+     "type": "pill",
+     "text": "PLUS DE LA MOITIÉ DE LA VITESSE DE LA LUMIÈRE",
+     "size": 34,
+     "x": 0.04,
+     "y": 0.7,
+     "tone": "red",
+     "t0": 21.4
+    },
+    {
+     "type": "counter",
+     "label": "TERRE",
+     "from": 0,
+     "to": 11,
+     "unit": "km/s",
+     "x": 0.04,
+     "y": 0.8,
+     "t1": 0.8,
+     "decimals": 0,
+     "t0": 28.5
+    },
+    {
+     "type": "counter",
+     "label": "ÉTOILE À NEUTRONS",
+     "from": 0,
+     "to": 150000,
+     "unit": "km/s",
+     "x": 0.35,
+     "y": 0.8,
+     "t1": 1.2,
+     "decimals": 0,
+     "t0": 32.8
+    },
+    {
+     "type": "stamp",
+     "text": "TU SERAIS APLATI",
+     "x": 0.35,
+     "y": 0.3,
+     "size": 70,
+     "rot": -0.05,
+     "dur": 3.5,
+     "tone": "red",
+     "t0": 37.6
+    },
+    {
+     "type": "label",
+     "text": "LES FORCES DE MARÉE : PIEDS ≠ TÊTE",
+     "size": 38,
+     "x": 0.35,
+     "y": 0.5,
+     "dur": 4.5,
+     "tone": "yellow",
+     "t0": 44.1
+    },
+    {
+     "type": "pill",
+     "text": "GIGANTESQUE SUR 2 MÈTRES",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.65,
+     "tone": "red",
+     "t0": 50.6
+    },
+    {
+     "type": "stamp",
+     "text": "PLUS RIEN D'HUMAIN",
+     "x": 0.3,
+     "y": 0.85,
+     "size": 50,
+     "rot": -0.04,
+     "dur": 2.3,
+     "tone": "yellow",
+     "t0": 55.1
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 194.6,
+   "end": 211.3,
+   "els": [
+    {
+     "type": "big",
+     "text": "DANGER 2",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 16.7,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "PHARE",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "sun",
+     "x": 1450,
+     "y": 560,
+     "r": 30
+    },
+    {
+     "type": "stamp",
+     "text": "LE PHARE",
+     "x": 0.3,
+     "y": 0.15,
+     "size": 90,
+     "rot": -0.04,
+     "dur": 2.6,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "label",
+     "text": "ELLES TOURNENT À TOUTE VITESSE",
+     "size": 42,
+     "x": 0.35,
+     "y": 0.3,
+     "dur": 3.6,
+     "t0": 1.9
+    },
+    {
+     "type": "label",
+     "text": "UN FAISCEAU BALAIE L'ESPACE",
+     "size": 42,
+     "x": 0.35,
+     "y": 0.4,
+     "dur": 3.6,
+     "tone": "yellow",
+     "t0": 6.3
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA23863.jpg",
+     "credit": "NASA/JPL-Caltech · illustration",
+     "tag": "ILLUSTRATION · TYPES D'ÉTOILES À NEUTRONS",
+     "x": 0.66,
+     "y": 0.6,
+     "w": 800,
+     "h": 450,
+     "dur": 6.0,
+     "zoom": 0.04,
+     "t0": 10.4
+    },
+    {
+     "type": "label",
+     "text": "UNE IMPULSION SUR TERRE",
+     "size": 38,
+     "x": 0.22,
+     "y": 0.5,
+     "dur": 2.6,
+     "t0": 10.4
+    },
+    {
+     "type": "stamp",
+     "text": "UN PULSAR",
+     "x": 0.25,
+     "y": 0.8,
+     "size": 80,
+     "rot": -0.05,
+     "dur": 2.9,
+     "tone": "yellow",
+     "t0": 13.8
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 211.3,
+   "end": 247.4,
+   "els": [
+    {
+     "type": "big",
+     "text": "1967",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 36.1,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "BELL BURNELL",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "sun",
+     "x": 1700,
+     "y": 900,
+     "r": 30
+    },
+    {
+     "type": "label",
+     "text": "JOCELYN BELL BURNELL · CAMBRIDGE",
+     "size": 42,
+     "x": 0.4,
+     "y": 0.08,
+     "dur": 5,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "pill",
+     "text": "SIGNAL RADIO TRÈS RÉGULIER",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.2,
+     "t0": 5.7
+    },
+    {
+     "type": "counter",
+     "label": "PÉRIODE ≈",
+     "from": 0,
+     "to": 1.3,
+     "unit": "s",
+     "x": 0.04,
+     "y": 0.3,
+     "t1": 1.0,
+     "decimals": 1,
+     "t0": 6.9
+    },
+    {
+     "type": "pill",
+     "text": "ANTONY HEWISH L'APPELLE « LGM-1 »",
+     "size": 36,
+     "x": 0.04,
+     "y": 0.45,
+     "t0": 12.0
+    },
+    {
+     "type": "label",
+     "text": "LITTLE GREEN MEN",
+     "size": 44,
+     "x": 0.35,
+     "y": 0.55,
+     "dur": 4,
+     "tone": "yellow",
+     "t0": 15.1
+    },
+    {
+     "type": "stamp",
+     "text": "PAS D'EXTRATERRESTRES",
+     "x": 0.3,
+     "y": 0.75,
+     "size": 56,
+     "rot": -0.05,
+     "dur": 3.2,
+     "tone": "red",
+     "t0": 20.2
+    },
+    {
+     "type": "pill",
+     "text": "PUBLIÉ DANS NATURE · FÉVRIER 1968",
+     "size": 34,
+     "x": 0.04,
+     "y": 0.65,
+     "tone": "red",
+     "t0": 24.4
+    },
+    {
+     "type": "pill",
+     "text": "NOBEL 1974 : HEWISH ET RYLE",
+     "size": 34,
+     "x": 0.04,
+     "y": 0.73,
+     "t0": 28.6
+    },
+    {
+     "type": "stamp",
+     "text": "PAS ELLE",
+     "x": 0.3,
+     "y": 0.85,
+     "size": 80,
+     "rot": -0.05,
+     "dur": 2.8,
+     "tone": "red",
+     "t0": 33.1
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 247.4,
+   "end": 278.0,
+   "els": [
+    {
+     "type": "big",
+     "text": "RECORD",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 30.6,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "PSR J1748-2446AD",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "sun",
+     "x": 1450,
+     "y": 560,
+     "r": 30
+    },
+    {
+     "type": "label",
+     "text": "LE PULSAR LE PLUS RAPIDE CONNU",
+     "size": 42,
+     "x": 0.4,
+     "y": 0.08,
+     "dur": 3.8,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "pill",
+     "text": "PSR J1748-2446AD",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.2,
+     "t0": 3.1
+    },
+    {
+     "type": "counter",
+     "label": "TOURS PAR MINUTE (NASA)",
+     "from": 0,
+     "to": 43000,
+     "unit": "",
+     "x": 0.04,
+     "y": 0.35,
+     "t1": 1.8,
+     "decimals": 0,
+     "t0": 7.7
+    },
+    {
+     "type": "counter",
+     "label": "TOURS PAR SECONDE",
+     "from": 0,
+     "to": 700,
+     "unit": "+",
+     "x": 0.04,
+     "y": 0.5,
+     "t1": 1.4,
+     "decimals": 0,
+     "t0": 11.6
+    },
+    {
+     "type": "label",
+     "text": "PLUS GRAND QU'UNE VILLE… PLUS RAPIDE QU'UN MIXEUR",
+     "size": 34,
+     "x": 0.35,
+     "y": 0.68,
+     "dur": 4,
+     "tone": "yellow",
+     "t0": 13.7
+    },
+    {
+     "type": "label",
+     "text": "DES HORLOGES D'UNE RÉGULARITÉ EXTRAORDINAIRE",
+     "size": 34,
+     "x": 0.35,
+     "y": 0.78,
+     "dur": 4,
+     "t0": 18.0
+    },
+    {
+     "type": "label",
+     "text": "UN RETARD : QUELQUE CHOSE A PERTURBÉ LE TRAJET",
+     "size": 32,
+     "x": 0.35,
+     "y": 0.86,
+     "dur": 4.4,
+     "t0": 21.6
+    },
+    {
+     "type": "label",
+     "text": "UN OUTIL DE MESURE POUR LES ASTRONOMES",
+     "size": 34,
+     "x": 0.35,
+     "y": 0.94,
+     "dur": 3.6,
+     "t0": 26.7
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 278.0,
+   "end": 315.5,
+   "els": [
+    {
+     "type": "big",
+     "text": "DANGER 3",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 37.5,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "MAGNÉTAR",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "sun",
+     "x": 1600,
+     "y": 650,
+     "r": 34
+    },
+    {
+     "type": "stamp",
+     "text": "LE CHAMP MAGNÉTIQUE",
+     "x": 0.3,
+     "y": 0.13,
+     "size": 60,
+     "rot": -0.04,
+     "dur": 2.6,
+     "tone": "red",
+     "t0": 0.1
+    },
+    {
+     "type": "pill",
+     "text": "ORDINAIRE : DES MILLIARDS DE FOIS LA TERRE, VOIRE PLUS",
+     "size": 34,
+     "x": 0.04,
+     "y": 0.3,
+     "t0": 3.1
+    },
+    {
+     "type": "big",
+     "text": "LES MAGNÉTARS",
+     "size": 90,
+     "x": 0.4,
+     "y": 0.45,
+     "tone": "yellow",
+     "dur": 4.4,
+     "t0": 12.7
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA23863.jpg",
+     "credit": "NASA/JPL-Caltech · illustration",
+     "tag": "ILLUSTRATION · MAGNÉTAR ET PULSAR",
+     "x": 0.66,
+     "y": 0.6,
+     "w": 800,
+     "h": 450,
+     "dur": 10.5,
+     "zoom": 0.04,
+     "t0": 15.3
+    },
+    {
+     "type": "pill",
+     "text": "≈ 1000 × UN PULSAR ORDINAIRE (NASA)",
+     "size": 34,
+     "x": 0.04,
+     "y": 0.62,
+     "tone": "red",
+     "t0": 15.3
+    },
+    {
+     "type": "counter",
+     "label": "CHANDRA : × LE CHAMP TERRESTRE",
+     "from": 0,
+     "to": 1000000,
+     "unit": "milliards",
+     "x": 0.04,
+     "y": 0.8,
+     "t1": 2.0,
+     "decimals": 0,
+     "t0": 20.8
+    },
+    {
+     "type": "label",
+     "text": "UN CHAMP QUI N'EST PAS STABLE",
+     "size": 40,
+     "x": 0.3,
+     "y": 0.12,
+     "dur": 3.2,
+     "t0": 26.4
+    },
+    {
+     "type": "pill",
+     "text": "LA CROÛTE SE FISSURE",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.3,
+     "tone": "red",
+     "t0": 28.6
+    },
+    {
+     "type": "stamp",
+     "text": "UN SÉISME STELLAIRE",
+     "x": 0.35,
+     "y": 0.75,
+     "size": 60,
+     "rot": -0.05,
+     "dur": 2.6,
+     "tone": "red",
+     "t0": 34.9
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 315.5,
+   "end": 356.0,
+   "els": [
+    {
+     "type": "big",
+     "text": "27 DÉC. 2004",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 40.5,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "SGR 1806-20",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 800,
+     "r": 34
+    },
+    {
+     "type": "label",
+     "text": "UN CAS RESTÉ CÉLÈBRE",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.08,
+     "dur": 1.4,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "pill",
+     "text": "MAGNÉTAR SGR 1806-20",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.2,
+     "tone": "red",
+     "t0": 1.9
+    },
+    {
+     "type": "label",
+     "text": "UNE EXPLOSION DE RAYONS GAMMA",
+     "size": 42,
+     "x": 0.35,
+     "y": 0.3,
+     "dur": 4.4,
+     "t0": 6.5
+    },
+    {
+     "type": "counter",
+     "label": "ÉNERGIE VS LES 2 AUTRES SURSAUTS GÉANTS",
+     "from": 0,
+     "to": 100,
+     "unit": "×",
+     "x": 0.04,
+     "y": 0.45,
+     "t1": 1.4,
+     "decimals": 0,
+     "t0": 11.8
+    },
+    {
+     "type": "counter",
+     "label": "PREMIER PIC",
+     "from": 0,
+     "to": 1.5,
+     "unit": "s",
+     "x": 0.04,
+     "y": 0.6,
+     "t1": 1.0,
+     "decimals": 1,
+     "t0": 18.9
+    },
+    {
+     "type": "counter",
+     "label": "TRAÎNE",
+     "from": 0,
+     "to": 300,
+     "unit": "s",
+     "x": 0.04,
+     "y": 0.72,
+     "t1": 1.2,
+     "decimals": 0,
+     "t0": 21.0
+    },
+    {
+     "type": "pill",
+     "text": "PULSATION : 1 TOUTES LES 7,5 S",
+     "size": 34,
+     "x": 0.04,
+     "y": 0.84,
+     "t0": 23.3
+    },
+    {
+     "type": "stamp",
+     "text": "DES DIZAINES DE SATELLITES",
+     "x": 0.3,
+     "y": 0.3,
+     "size": 50,
+     "rot": -0.04,
+     "dur": 3.8,
+     "tone": "yellow",
+     "t0": 26.4
+    },
+    {
+     "type": "label",
+     "text": "DONT MARS ODYSSEY (NASA)",
+     "size": 36,
+     "x": 0.3,
+     "y": 0.38,
+     "dur": 3,
+     "t0": 27.3
+    },
+    {
+     "type": "label",
+     "text": "SIGNAL RESSENTI PARTOUT DANS LE SYSTÈME SOLAIRE",
+     "size": 34,
+     "x": 0.4,
+     "y": 0.93,
+     "dur": 6,
+     "t0": 31.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 356.0,
+   "end": 392.0,
+   "els": [
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 700,
+     "r": 36
+    },
+    {
+     "type": "astronaut",
+     "x": 500,
+     "y": 800,
+     "s": 70,
+     "vx": 10,
+     "rot": 0.3
+    },
+    {
+     "type": "label",
+     "text": "LE JEU DE LA SURVIE",
+     "size": 56,
+     "x": 0.4,
+     "y": 0.06,
+     "dur": 3,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "options",
+     "title": "QUEL EST TON MEILLEUR CHOIX ?",
+     "sc": 1.4,
+     "x": 0.04,
+     "y": 0.3,
+     "items": [
+      {
+       "text": "ATTERRIR À LA SURFACE  →  APLATI",
+       "at": 1.3000000000000114
+      },
+      {
+       "text": "VAISSEAU TRÈS SOLIDE  →  PIRE ENCORE",
+       "at": 4.699999999999989
+      },
+      {
+       "text": "OBSERVER À DISTANCE  →  SEUL CHOIX VIVANT",
+       "at": 12.399999999999977
+      }
+     ],
+     "dur": 19.5,
+     "t0": 4.3
+    },
+    {
+     "type": "stamp",
+     "text": "OBSERVER",
+     "x": 0.72,
+     "y": 0.35,
+     "size": 80,
+     "rot": -0.05,
+     "dur": 3.5,
+     "tone": "green",
+     "t0": 21.5
+    },
+    {
+     "type": "label",
+     "text": "X · GAMMA · RADIO · ONDES GRAVITATIONNELLES",
+     "size": 36,
+     "x": 0.4,
+     "y": 0.88,
+     "dur": 6,
+     "tone": "yellow",
+     "t0": 25.0
+    },
+    {
+     "type": "label",
+     "text": "AUCUNE SONDE N'EST ALLÉE PRÈS D'UNE ÉTOILE À NEUTRONS",
+     "size": 32,
+     "x": 0.4,
+     "y": 0.94,
+     "dur": 4.4,
+     "t0": 31.6
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 392.0,
+   "end": 402.8,
+   "els": [
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 700,
+     "r": 36
+    },
+    {
+     "type": "big",
+     "text": "VERDICT",
+     "size": 110,
+     "x": 0.4,
+     "y": 0.22,
+     "tone": "yellow",
+     "dur": 3,
+     "t0": 0.2
+    },
+    {
+     "type": "label",
+     "text": "PLUSIEURS FAÇONS À LA FOIS",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.4,
+     "dur": 2.6,
+     "t0": 3.3
+    },
+    {
+     "type": "pill",
+     "text": "PULSAR ORDINAIRE : LA GRAVITÉ",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.55,
+     "t0": 5.6
+    },
+    {
+     "type": "pill",
+     "text": "MAGNÉTAR : CHAMP MAGNÉTIQUE ET ÉRUPTIONS",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.65,
+     "tone": "red",
+     "t0": 7.7
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 402.8,
+   "end": 452.9,
+   "els": [
+    {
+     "type": "big",
+     "text": "17 AOÛT 2017",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 50.1,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "KILONOVA",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "sun",
+     "x": 1750,
+     "y": 950,
+     "r": 30
+    },
+    {
+     "type": "label",
+     "text": "ELLES NE FONT PAS QUE TUER : ELLES CRÉENT",
+     "size": 40,
+     "x": 0.4,
+     "y": 0.08,
+     "dur": 4.2,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "pill",
+     "text": "LIGO : ONDES GRAVITATIONNELLES DE 2 ÉTOILES QUI FUSIONNENT",
+     "size": 34,
+     "x": 0.04,
+     "y": 0.2,
+     "t0": 3.1
+    },
+    {
+     "type": "counter",
+     "label": "FERMI : IMPULSION GAMMA, EN SECONDES",
+     "from": 0,
+     "to": 2,
+     "unit": "",
+     "x": 0.04,
+     "y": 0.33,
+     "t1": 0.8,
+     "decimals": 0,
+     "t0": 10.1
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA21910.jpg",
+     "credit": "NASA/JPL-Caltech · Spitzer",
+     "tag": "GW170817 · FUSION D'ÉTOILES À NEUTRONS · SPITZER",
+     "x": 0.64,
+     "y": 0.55,
+     "w": 1000,
+     "h": 351,
+     "dur": 12.5,
+     "zoom": 0.04,
+     "t0": 11.7
+    },
+    {
+     "type": "pill",
+     "text": "GALAXIE NGC 4993",
+     "size": 36,
+     "x": 0.04,
+     "y": 0.5,
+     "t0": 16.6
+    },
+    {
+     "type": "counter",
+     "label": "DISTANCE",
+     "from": 0,
+     "to": 130,
+     "unit": "millions d'a.l.",
+     "x": 0.04,
+     "y": 0.6,
+     "t1": 1.4,
+     "decimals": 0,
+     "t0": 18.2
+    },
+    {
+     "type": "label",
+     "text": "HUBBLE ET CHANDRA SUIVENT LA LUEUR",
+     "size": 38,
+     "x": 0.35,
+     "y": 0.15,
+     "dur": 4.2,
+     "t0": 25.4
+    },
+    {
+     "type": "stamp",
+     "text": "UNE KILONOVA",
+     "x": 0.3,
+     "y": 0.3,
+     "size": 70,
+     "rot": -0.05,
+     "dur": 2.6,
+     "tone": "yellow",
+     "t0": 30.1
+    },
+    {
+     "type": "label",
+     "text": "SOURCE D'ÉLÉMENTS LOURDS : PLATINE, OR (NASA)",
+     "size": 36,
+     "x": 0.35,
+     "y": 0.5,
+     "dur": 6.4,
+     "tone": "yellow",
+     "t0": 32.7
+    },
+    {
+     "type": "pill",
+     "text": "COMBIEN D'OR ? LES ESTIMATIONS VARIENT BEAUCOUP",
+     "size": 34,
+     "x": 0.04,
+     "y": 0.76,
+     "tone": "red",
+     "t0": 40.0
+    },
+    {
+     "type": "big",
+     "text": "L'OR DE TA BAGUE VIENT PEUT-ÊTRE D'UNE COLLISION",
+     "size": 48,
+     "x": 0.5,
+     "y": 0.85,
+     "tone": "yellow",
+     "dur": 5,
+     "t0": 45.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 452.9,
+   "end": 490.8,
+   "els": [
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 700,
+     "r": 36
+    },
+    {
+     "type": "label",
+     "text": "CE QU'ON IGNORE ENCORE",
+     "size": 54,
+     "x": 0.4,
+     "y": 0.08,
+     "dur": 2.4,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "options",
+     "title": "2 INCONNUES",
+     "sc": 1.4,
+     "x": 0.04,
+     "y": 0.22,
+     "items": [
+      {
+       "text": "DE QUOI EST FAIT LE CŒUR ? (NICER TESTE LES MODÈLES)",
+       "at": 0.3
+      },
+      {
+       "text": "JUSQU'OÙ PEUT-ON PESER ?",
+       "at": 10.199999999999989
+      }
+     ],
+     "dur": 17,
+     "t0": 2.2
+    },
+    {
+     "type": "pill",
+     "text": "LA PLUS LOURDE : PSR J0952-0607",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.6,
+     "t0": 14.9
+    },
+    {
+     "type": "counter",
+     "label": "MASSE ≈",
+     "from": 0,
+     "to": 2.35,
+     "unit": "× le Soleil",
+     "x": 0.04,
+     "y": 0.72,
+     "t1": 1.2,
+     "decimals": 2,
+     "t0": 21.3
+    },
+    {
+     "type": "pill",
+     "text": "MARGE D'ERREUR ASSEZ GRANDE",
+     "size": 34,
+     "x": 0.04,
+     "y": 0.85,
+     "tone": "red",
+     "t0": 24.4
+    },
+    {
+     "type": "label",
+     "text": "AU-DELÀ : TROU NOIR",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.4,
+     "dur": 3.4,
+     "t0": 30.0
+    },
+    {
+     "type": "big",
+     "text": "OÙ EST LA LIMITE ? PERSONNE NE LE SAIT",
+     "size": 50,
+     "x": 0.5,
+     "y": 0.93,
+     "tone": "yellow",
+     "dur": 3.8,
+     "t0": 34.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 490.8,
+   "end": 515.6,
+   "els": [
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 700,
+     "r": 36
+    },
+    {
+     "type": "label",
+     "text": "LE RÉCAPITULATIF",
+     "size": 54,
+     "x": 0.4,
+     "y": 0.06,
+     "dur": 1.8,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "pill",
+     "text": "≈ 25 KM DE DIAMÈTRE",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.16,
+     "t0": 1.9
+    },
+    {
+     "type": "pill",
+     "text": "UN SUCRE : 1 000 MILLIARDS DE KG",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.26,
+     "tone": "red",
+     "t0": 5.1
+    },
+    {
+     "type": "pill",
+     "text": "GRAVITÉ : ≈ 200 MILLIARDS × LA TERRE",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.36,
+     "t0": 8.8
+    },
+    {
+     "type": "pill",
+     "text": "VITESSE DE LIBÉRATION > ½ c",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.4600000000000001,
+     "tone": "red",
+     "t0": 12.5
+    },
+    {
+     "type": "pill",
+     "text": "PULSARS : DES CENTAINES DE TOURS/S",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.56,
+     "t0": 16.0
+    },
+    {
+     "type": "pill",
+     "text": "MAGNÉTARS : CHAMP INIMAGINABLE",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.66,
+     "tone": "red",
+     "t0": 19.0
+    },
+    {
+     "type": "pill",
+     "text": "COLLISIONS : DE L'OR",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.7600000000000001,
+     "t0": 21.9
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 515.6,
+   "end": 531.8,
+   "els": [
+    {
+     "type": "sun",
+     "x": 1650,
+     "y": 700,
+     "r": 36
+    },
+    {
+     "type": "sun",
+     "x": 560,
+     "y": 800,
+     "r": 90
+    },
+    {
+     "type": "label",
+     "text": "LA RÈGLE DU DÉBUT",
+     "size": 56,
+     "x": 0.4,
+     "y": 0.06,
+     "dur": 2,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "big",
+     "text": "PLUS ON COMPRIME, PLUS C'EST ABSURDE",
+     "size": 64,
+     "x": 0.4,
+     "y": 0.25,
+     "dur": 4,
+     "t0": 2.2
+    },
+    {
+     "type": "label",
+     "text": "LE SOLEIL COMPRIMÉ EN UNE VILLE",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.45,
+     "dur": 4.4,
+     "t0": 6.2
+    },
+    {
+     "type": "label",
+     "text": "ENCORE PLUS COMPRIMÉ : UN TROU NOIR",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.6,
+     "dur": 4,
+     "tone": "yellow",
+     "t0": 11.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 531.8,
+   "end": 544.6,
+   "els": [
+    {
+     "type": "sun",
+     "x": 1450,
+     "y": 560,
+     "r": 34
+    },
+    {
+     "type": "astronaut",
+     "x": 700,
+     "y": 800,
+     "s": 70,
+     "vx": -10,
+     "rot": 0.3
+    },
+    {
+     "type": "big",
+     "text": "UN CADAVRE D'ÉTOILE",
+     "size": 80,
+     "x": 0.4,
+     "y": 0.25,
+     "dur": 4.2,
+     "t0": 1.1
+    },
+    {
+     "type": "label",
+     "text": "ET UN LABORATOIRE NATUREL",
+     "size": 48,
+     "x": 0.4,
+     "y": 0.4,
+     "dur": 3.4,
+     "tone": "yellow",
+     "t0": 5.9
+    },
+    {
+     "type": "label",
+     "text": "LA PHYSIQUE POUSSÉE PLUS LOIN QU'AUCUN ACCÉLÉRATEUR",
+     "size": 34,
+     "x": 0.4,
+     "y": 0.55,
+     "dur": 4.6,
+     "t0": 8.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 544.6,
+   "end": 554.4,
+   "els": [
+    {
+     "type": "sun",
+     "x": 1450,
+     "y": 560,
+     "r": 34
+    },
+    {
+     "type": "label",
+     "text": "pulsar, magnétar ou collision ?",
+     "size": 56,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 8,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "label",
+     "text": "dis-le en commentaire",
+     "size": 56,
+     "x": 0.4,
+     "y": 0.9,
+     "dur": 1.4,
+     "t0": 8.4
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.1,
+    "zoomTo": 1.0
+   }
+  },
+  {
+   "start": 554.4,
+   "end": 558.8,
+   "els": [
+    {
+     "type": "sun",
+     "x": 960,
+     "y": 960,
+     "r": 40
+    },
+    {
+     "type": "endcard",
+     "text": "MERCI D'AVOIR REGARDÉ",
+     "ask": "PULSAR, MAGNÉTAR OU COLLISION ?",
+     "t0": 0.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.04
+   },
+   "trans": "fade"
+  }
+ ]
+}
