@@ -1,0 +1,544 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "k": 1,
+ "shots": [
+  {
+   "start": 0,
+   "end": 7.6,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "neptune",
+     "seed": 4,
+     "x": 600,
+     "y": 1500,
+     "r": 640,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "astronaut",
+     "x": 300,
+     "y": 900,
+     "s": 150,
+     "vx": 8,
+     "vy": 16,
+     "rot": 0.3
+    },
+    {
+     "type": "title",
+     "text": "NEPTUNE",
+     "sub": "QU'EST-CE QUI TE TUE EN PREMIER ?",
+     "tx": 80,
+     "ty": 330,
+     "t0": 0.3,
+     "dur": 2.0
+    },
+    {
+     "type": "stamp",
+     "text": "PAS DE SOL",
+     "tone": "red",
+     "x": 0.5,
+     "y": 0.3,
+     "rot": -0.07,
+     "size": 120,
+     "t0": 2.6,
+     "dur": 2.0
+    },
+    {
+     "type": "label",
+     "text": "les vents les plus violents du système solaire",
+     "size": 40,
+     "x": 0.5,
+     "y": 0.42,
+     "tone": "yellow",
+     "t0": 3.2,
+     "dur": 2.6
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1,
+    "zoomTo": 1.08
+   }
+  },
+  {
+   "start": 7.6,
+   "end": 16.9,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "neptune",
+     "seed": 4,
+     "x": 540,
+     "y": 2050,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA02210.jpg",
+     "credit": "NASA/JPL · Voyager 2",
+     "tag": "NEPTUNE · VOYAGER 2",
+     "x": 0.5,
+     "y": 0.3,
+     "w": 760,
+     "h": 760,
+     "t0": 0.6,
+     "dur": 8.2,
+     "zoom": 0.05
+    },
+    {
+     "type": "label",
+     "text": "la planète la plus lointaine du Soleil",
+     "size": 42,
+     "x": 0.5,
+     "y": 0.58,
+     "t0": 0.4,
+     "dur": 3.0
+    },
+    {
+     "type": "label",
+     "text": "géante de gaz et de glace",
+     "size": 46,
+     "x": 0.5,
+     "y": 0.64,
+     "tone": "yellow",
+     "t0": 2.8,
+     "dur": 2.4
+    },
+    {
+     "type": "label",
+     "text": "tu tomberais, tout simplement",
+     "size": 48,
+     "x": 0.5,
+     "y": 0.7,
+     "t0": 6.2,
+     "dur": 2.6
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 16.9,
+   "end": 30.6,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "neptune",
+     "seed": 4,
+     "x": 540,
+     "y": 2050,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "astronaut",
+     "x": 800,
+     "y": 1100,
+     "s": 150,
+     "vx": -22,
+     "vy": 4,
+     "rot": 0.5
+    },
+    {
+     "type": "stamp",
+     "text": "DANGER 1 · LE VENT",
+     "tone": "red",
+     "x": 0.5,
+     "y": 0.12,
+     "rot": -0.05,
+     "size": 80,
+     "t0": 0.05,
+     "dur": 3.0
+    },
+    {
+     "type": "counter",
+     "label": "VENTS (NASA)",
+     "from": 0,
+     "to": 1300,
+     "unit": "km/h +",
+     "x": 0.06,
+     "y": 0.26,
+     "t0": 3.3,
+     "t1": 2.2
+    },
+    {
+     "type": "counter",
+     "label": "SELON D'AUTRES SOURCES",
+     "from": 0,
+     "to": 2000,
+     "unit": "km/h +",
+     "x": 0.06,
+     "y": 0.36,
+     "t0": 8.7,
+     "t1": 1.6
+    },
+    {
+     "type": "label",
+     "text": "aucun ouragan terrestre ne s'en approche",
+     "size": 38,
+     "x": 0.5,
+     "y": 0.5,
+     "tone": "yellow",
+     "t0": 10.5,
+     "dur": 2.8
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   }
+  },
+  {
+   "start": 30.6,
+   "end": 42.3,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "neptune",
+     "seed": 4,
+     "x": 540,
+     "y": 2050,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "stamp",
+     "text": "DANGER 2 · LE FROID",
+     "tone": "red",
+     "x": 0.5,
+     "y": 0.12,
+     "rot": -0.05,
+     "size": 80,
+     "t0": 0.05,
+     "dur": 3.0
+    },
+    {
+     "type": "pill",
+     "text": "TEMPÉRATURE EFFECTIVE (BRITANNICA)",
+     "size": 38,
+     "x": 0.06,
+     "y": 0.26,
+     "t0": 2.4
+    },
+    {
+     "type": "counter",
+     "label": "TEMPÉRATURE",
+     "from": 0,
+     "to": -214,
+     "unit": "°C env.",
+     "x": 0.06,
+     "y": 0.34,
+     "t0": 5.0,
+     "t1": 1.8
+    },
+    {
+     "type": "label",
+     "text": "plus haut : encore plus bas",
+     "size": 44,
+     "x": 0.5,
+     "y": 0.5,
+     "tone": "yellow",
+     "t0": 8.3,
+     "dur": 2.6
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   }
+  },
+  {
+   "start": 42.3,
+   "end": 56.0,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "neptune",
+     "seed": 4,
+     "x": 540,
+     "y": 2050,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "stamp",
+     "text": "DANGER 3 · LES TEMPÊTES",
+     "tone": "red",
+     "x": 0.5,
+     "y": 0.08,
+     "rot": -0.05,
+     "size": 64,
+     "t0": 0.05,
+     "dur": 2.4
+    },
+    {
+     "type": "big",
+     "text": "1989",
+     "size": 110,
+     "x": 0.5,
+     "y": 0.17,
+     "tone": "yellow",
+     "t0": 2.3,
+     "dur": 3.0
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA00052.jpg",
+     "credit": "NASA/JPL · Voyager 2",
+     "tag": "NEPTUNE · GRANDE TACHE SOMBRE · VOYAGER 2",
+     "x": 0.5,
+     "y": 0.43,
+     "w": 640,
+     "h": 779,
+     "t0": 3.3,
+     "dur": 10.3,
+     "zoom": 0.05
+    },
+    {
+     "type": "counter",
+     "label": "LARGEUR DE LA TEMPÊTE",
+     "from": 0,
+     "to": 13000,
+     "unit": "km env.",
+     "x": 0.06,
+     "y": 0.73,
+     "t0": 5.2,
+     "t1": 1.6
+    },
+    {
+     "type": "stamp",
+     "text": "DISPARUE EN 1994",
+     "tone": "yellow",
+     "x": 0.5,
+     "y": 0.85,
+     "rot": -0.05,
+     "size": 70,
+     "t0": 11.3,
+     "dur": 2.4
+    },
+    {
+     "type": "label",
+     "text": "(vu par Hubble)",
+     "size": 36,
+     "x": 0.5,
+     "y": 0.91,
+     "t0": 11.9,
+     "dur": 1.8
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 56.0,
+   "end": 65.5,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "neptune",
+     "seed": 4,
+     "x": 540,
+     "y": 2050,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA01994.jpg",
+     "credit": "NASA/JPL · Voyager 2",
+     "tag": "TRITON · VOYAGER 2",
+     "x": 0.5,
+     "y": 0.3,
+     "w": 760,
+     "h": 760,
+     "t0": 0.3,
+     "dur": 9.1,
+     "zoom": 0.05
+    },
+    {
+     "type": "label",
+     "text": "tourne à l'envers de la planète",
+     "size": 42,
+     "x": 0.5,
+     "y": 0.58,
+     "t0": 0.4,
+     "dur": 3.4
+    },
+    {
+     "type": "label",
+     "text": "des geysers d'azote",
+     "size": 48,
+     "x": 0.5,
+     "y": 0.64,
+     "tone": "yellow",
+     "t0": 4.4,
+     "dur": 2.4
+    },
+    {
+     "type": "counter",
+     "label": "SURFACE",
+     "from": 0,
+     "to": -235,
+     "unit": "°C env.",
+     "x": 0.06,
+     "y": 0.72,
+     "t0": 6.2,
+     "t1": 1.6
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 65.5,
+   "end": 74.2,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "neptune",
+     "seed": 4,
+     "x": 540,
+     "y": 2050,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "astronaut",
+     "x": 800,
+     "y": 1100,
+     "s": 150,
+     "vx": -22,
+     "vy": 4,
+     "rot": 0.5
+    },
+    {
+     "type": "big",
+     "text": "VERDICT",
+     "size": 120,
+     "x": 0.5,
+     "y": 0.14,
+     "tone": "yellow",
+     "t0": 0.1,
+     "dur": 2.4
+    },
+    {
+     "type": "stamp",
+     "text": "LE VENT",
+     "tone": "red",
+     "x": 0.5,
+     "y": 0.3,
+     "rot": -0.06,
+     "size": 130,
+     "t0": 2.9,
+     "dur": 3.4
+    },
+    {
+     "type": "label",
+     "text": "bien avant le froid",
+     "size": 48,
+     "x": 0.5,
+     "y": 0.44,
+     "t0": 4.1,
+     "dur": 2.2
+    },
+    {
+     "type": "label",
+     "text": "nulle part où s'abriter",
+     "size": 48,
+     "x": 0.5,
+     "y": 0.5,
+     "tone": "yellow",
+     "t0": 5.7,
+     "dur": 2.2
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   }
+  },
+  {
+   "start": 74.2,
+   "end": 81.46,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "neptune",
+     "seed": 4,
+     "x": 600,
+     "y": 1500,
+     "r": 640,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "astronaut",
+     "x": 300,
+     "y": 900,
+     "s": 150,
+     "vx": 8,
+     "vy": 16,
+     "rot": 0.3
+    },
+    {
+     "type": "label",
+     "text": "sur Neptune",
+     "size": 50,
+     "x": 0.5,
+     "y": 0.12,
+     "t0": 0.1,
+     "dur": 1.6
+    },
+    {
+     "type": "big",
+     "text": "LA TEMPÉRATURE",
+     "size": 100,
+     "x": 0.5,
+     "y": 0.2,
+     "tone": "yellow",
+     "t0": 0.7,
+     "dur": 2.6
+    },
+    {
+     "type": "label",
+     "text": "n'est jamais le seul tueur",
+     "size": 48,
+     "x": 0.5,
+     "y": 0.28,
+     "t0": 1.4,
+     "dur": 2.0
+    },
+    {
+     "type": "big",
+     "text": "ABONNE-TOI",
+     "size": 150,
+     "x": 0.5,
+     "y": 0.4,
+     "tone": "red",
+     "t0": 4.1
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.1,
+    "zoomTo": 1.0
+   },
+   "trans": "fade"
+  }
+ ]
+}
