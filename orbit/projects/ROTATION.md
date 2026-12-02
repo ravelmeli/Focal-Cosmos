@@ -9,3 +9,4 @@ Pour l'actualité, toujours vérifier par recherche l'état réel du fait avant 
 - etoile-neutrons-long : intemporel (long) — 2 déc. 2026. Prochain : actualité.
 - europa-clipper-short : actualité (Short) — 2 déc. 2026. Prochain : intemporel.
 - neptune-short : intemporel (Short) — 2 déc. 2026. Prochain : actualité.
+- terra-short : actualité (Short) — 2 déc. 2026. Prochain : intemporel.
