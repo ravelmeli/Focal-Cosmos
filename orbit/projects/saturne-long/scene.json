@@ -1,0 +1,2220 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "fps": 30,
+ "shots": [
+  {
+   "start": 0,
+   "end": 24.2,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "saturn",
+     "seed": 4,
+     "x": 1400,
+     "y": 560,
+     "r": 300,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "astronaut",
+     "x": 700,
+     "y": 700,
+     "s": 70,
+     "vx": 12,
+     "rot": 0.3
+    },
+    {
+     "type": "title",
+     "text": "SATURNE",
+     "sub": "LES 5 MONDES LES PLUS ÉTRANGES",
+     "dur": 4.2,
+     "t0": 0.3
+    },
+    {
+     "type": "stamp",
+     "text": "PAS QUE DES ANNEAUX",
+     "x": 0.3,
+     "y": 0.85,
+     "size": 60,
+     "rot": -0.05,
+     "dur": 2.4,
+     "tone": "yellow",
+     "t0": 2.2
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA12570.jpg",
+     "credit": "NASA/JPL-Caltech/Space Science Institute · NASA/JPL",
+     "tag": "UNE LUNE QUI RESSEMBLE À L'ÉTOILE DE LA MORT",
+     "x": 0.22,
+     "y": 0.55,
+     "w": 460,
+     "h": 460,
+     "dur": 3.6,
+     "zoom": 0.05,
+     "t0": 5.4
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA14580.jpg",
+     "credit": "NASA/JPL-Caltech/Space Science Institute",
+     "tag": "UNE LUNE QUI RESSEMBLE À UNE ÉPONGE",
+     "x": 0.22,
+     "y": 0.55,
+     "w": 460,
+     "h": 460,
+     "dur": 3.2,
+     "zoom": 0.05,
+     "t0": 9.4
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA12604.jpg",
+     "credit": "NASA/JPL-Caltech/Space Science Institute",
+     "tag": "UNE LUNE MOITIÉ NOIRE, MOITIÉ BLANCHE",
+     "x": 0.22,
+     "y": 0.55,
+     "w": 460,
+     "h": 460,
+     "dur": 3.2,
+     "zoom": 0.04,
+     "t0": 12.8
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA14599.jpg",
+     "credit": "NASA/JPL-Caltech/Space Science Institute",
+     "tag": "UNE LUNE QUI CRACHE DE L'EAU",
+     "x": 0.22,
+     "y": 0.55,
+     "w": 460,
+     "h": 460,
+     "dur": 3.2,
+     "zoom": 0.04,
+     "t0": 16.2
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA18420.jpg",
+     "credit": "NASA/JPL-Caltech/Space Science Institute",
+     "tag": "DE LA PLUIE, DES LACS… SANS EAU",
+     "x": 0.22,
+     "y": 0.55,
+     "w": 460,
+     "h": 460,
+     "dur": 4.4,
+     "zoom": 0.04,
+     "t0": 19.6
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1,
+    "zoomTo": 1.1,
+    "fx": 0.65
+   }
+  },
+  {
+   "start": 24.2,
+   "end": 42.9,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "saturn",
+     "seed": 4,
+     "x": 1550,
+     "y": 600,
+     "r": 280,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "UN CLASSEMENT · DU MOINS ÉTRANGE AU PLUS ÉTRANGE",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.08,
+     "dur": 6,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "options",
+     "title": "POUR CHACUN",
+     "sc": 1.4,
+     "x": 0.04,
+     "y": 0.25,
+     "items": [
+      {
+       "text": "CE QUE LES SONDES ONT VRAIMENT VU",
+       "at": 0.6
+      },
+      {
+       "text": "LES CHIFFRES DE LA NASA ET DE L'ESA",
+       "at": 3.8
+      },
+      {
+       "text": "ET À LA FIN : UN SECRET POSSIBLE",
+       "at": 7.2
+      }
+     ],
+     "dur": 10.4,
+     "t0": 8.2
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 42.9,
+   "end": 51.2,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "saturn",
+     "seed": 4,
+     "x": 1550,
+     "y": 600,
+     "r": 280,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "UNE RÈGLE À RETENIR",
+     "size": 58,
+     "x": 0.4,
+     "y": 0.12,
+     "dur": 8,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "big",
+     "text": "CE QU'ON VOIT EN SURFACE",
+     "size": 80,
+     "x": 0.4,
+     "y": 0.4,
+     "dur": 6.4,
+     "t0": 1.3
+    },
+    {
+     "type": "big",
+     "text": "N'EST PAS CE QU'IL CACHE DESSOUS",
+     "size": 80,
+     "x": 0.4,
+     "y": 0.58,
+     "tone": "yellow",
+     "dur": 4.2,
+     "t0": 3.7
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 51.2,
+   "end": 80.6,
+   "els": [
+    {
+     "type": "big",
+     "text": "CASSINI",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 29.4,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "CASSINI",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "saturn",
+     "seed": 4,
+     "x": 1600,
+     "y": 600,
+     "r": 260,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "LA SONDE QUI NOUS A TOUT APPRIS",
+     "size": 48,
+     "x": 0.4,
+     "y": 0.08,
+     "dur": 4.5,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "pill",
+     "text": "ARRIVÉE AUTOUR DE SATURNE : 2004",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.22,
+     "t0": 1.8
+    },
+    {
+     "type": "counter",
+     "label": "ANNÉES DE SURVOL",
+     "from": 0,
+     "to": 13,
+     "unit": "",
+     "x": 0.04,
+     "y": 0.32,
+     "t1": 1.2,
+     "decimals": 0,
+     "t0": 7.1
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA21439.jpg",
+     "credit": "NASA/JPL-Caltech · illustration",
+     "tag": "ILLUSTRATION · LE GRAND FINAL DE CASSINI",
+     "x": 0.62,
+     "y": 0.5,
+     "w": 1000,
+     "h": 422,
+     "dur": 12.7,
+     "zoom": 0.05,
+     "t0": 16.7
+    },
+    {
+     "type": "counter",
+     "label": "PLONGÉES ENTRE SATURNE ET LES ANNEAUX",
+     "from": 0,
+     "to": 22,
+     "unit": "",
+     "x": 0.04,
+     "y": 0.46,
+     "t1": 1.4,
+     "decimals": 0,
+     "t0": 16.7
+    },
+    {
+     "type": "stamp",
+     "text": "15 SEPT. 2017",
+     "x": 0.25,
+     "y": 0.75,
+     "size": 56,
+     "rot": -0.05,
+     "dur": 5.0,
+     "tone": "red",
+     "t0": 23.3
+    },
+    {
+     "type": "label",
+     "text": "POUR NE PAS POLLUER SES LUNES",
+     "size": 38,
+     "x": 0.35,
+     "y": 0.9,
+     "dur": 3.4,
+     "t0": 25.8
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 80.6,
+   "end": 100.6,
+   "els": [
+    {
+     "type": "big",
+     "text": "LES ANNEAUX",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 20.0,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "ANNEAUX",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "saturn",
+     "seed": 4,
+     "x": 1600,
+     "y": 600,
+     "r": 260,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA06193.jpg",
+     "credit": "NASA/JPL-Caltech/Space Science Institute",
+     "tag": "SATURNE ET SES ANNEAUX · CASSINI",
+     "x": 0.6,
+     "y": 0.5,
+     "w": 1100,
+     "h": 562,
+     "dur": 19.5,
+     "zoom": 0.04,
+     "t0": 0.2
+    },
+    {
+     "type": "label",
+     "text": "GLACE D'EAU · POUSSIÈRE · ROCHE",
+     "size": 40,
+     "x": 0.22,
+     "y": 0.12,
+     "dur": 4.5,
+     "tone": "yellow",
+     "t0": 0.4
+    },
+    {
+     "type": "label",
+     "text": "DÉBRIS DE COMÈTES, D'ASTÉROÏDES, DE LUNES BRISÉES (NASA)",
+     "size": 34,
+     "x": 0.5,
+     "y": 0.85,
+     "dur": 6,
+     "t0": 5.9
+    },
+    {
+     "type": "label",
+     "text": "LE GRAND FINAL A MESURÉ",
+     "size": 40,
+     "x": 0.22,
+     "y": 0.12,
+     "dur": 2.4,
+     "t0": 13.4
+    },
+    {
+     "type": "pill",
+     "text": "LA MASSE DES ANNEAUX",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.2,
+     "t0": 14.9
+    },
+    {
+     "type": "pill",
+     "text": "LEUR PERTE DE MATIÈRE",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.3,
+     "tone": "red",
+     "t0": 17.4
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 100.6,
+   "end": 127.4,
+   "els": [
+    {
+     "type": "big",
+     "text": "LES LUNES",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 26.8,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "saturn",
+     "seed": 4,
+     "x": 1650,
+     "y": 600,
+     "r": 240,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "COMBIEN DE LUNES ?",
+     "size": 56,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 1.4,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "counter",
+     "label": "ESA",
+     "from": 0,
+     "to": 250,
+     "unit": "+ lunes",
+     "x": 0.04,
+     "y": 0.28,
+     "t1": 1.2,
+     "decimals": 0,
+     "t0": 1.3
+    },
+    {
+     "type": "counter",
+     "label": "NASA",
+     "from": 0,
+     "to": 274,
+     "unit": "lunes",
+     "x": 0.04,
+     "y": 0.42,
+     "t1": 1.2,
+     "decimals": 0,
+     "t0": 5.3
+    },
+    {
+     "type": "counter",
+     "label": "AGENCE ALLEMANDE (DLR)",
+     "from": 0,
+     "to": 293,
+     "unit": "lunes",
+     "x": 0.04,
+     "y": 0.56,
+     "t1": 1.2,
+     "decimals": 0,
+     "t0": 8.9
+    },
+    {
+     "type": "stamp",
+     "text": "PAS UNE ERREUR",
+     "x": 0.55,
+     "y": 0.78,
+     "size": 70,
+     "rot": -0.05,
+     "dur": 3.2,
+     "tone": "green",
+     "t0": 14.2
+    },
+    {
+     "type": "label",
+     "text": "TON COURS DE SCIENCE EST DÉJÀ PÉRIMÉ",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.9,
+     "dur": 4.6,
+     "tone": "yellow",
+     "t0": 18.1
+    },
+    {
+     "type": "big",
+     "text": "5 LUNES SORTENT DU LOT",
+     "size": 80,
+     "x": 0.4,
+     "y": 0.7,
+     "dur": 3.3,
+     "t0": 23.4
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 127.4,
+   "end": 166.9,
+   "els": [
+    {
+     "type": "big",
+     "text": "N°5",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 39.5,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "MIMAS",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "saturn",
+     "seed": 4,
+     "x": 1700,
+     "y": 950,
+     "r": 220,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "stamp",
+     "text": "N°5 · MIMAS",
+     "x": 0.3,
+     "y": 0.12,
+     "size": 70,
+     "rot": -0.04,
+     "dur": 3.6,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA12570.jpg",
+     "credit": "NASA/JPL-Caltech/Space Science Institute",
+     "tag": "MIMAS · CASSINI",
+     "x": 0.65,
+     "y": 0.5,
+     "w": 780,
+     "h": 780,
+     "dur": 35.0,
+     "zoom": 0.05,
+     "t0": 4.2
+    },
+    {
+     "type": "counter",
+     "label": "CRATÈRE HERSCHEL",
+     "from": 0,
+     "to": 130,
+     "unit": "km",
+     "x": 0.04,
+     "y": 0.3,
+     "t1": 1.4,
+     "decimals": 0,
+     "t0": 6.0
+    },
+    {
+     "type": "pill",
+     "text": "≈ UN TIERS DU DIAMÈTRE DE MIMAS",
+     "size": 34,
+     "x": 0.04,
+     "y": 0.42,
+     "t0": 11.5
+    },
+    {
+     "type": "counter",
+     "label": "DIAMÈTRE DE MIMAS",
+     "from": 0,
+     "to": 390,
+     "unit": "km",
+     "x": 0.04,
+     "y": 0.58,
+     "t1": 1.4,
+     "decimals": 0,
+     "t0": 14.1
+    },
+    {
+     "type": "label",
+     "text": "UN IMPACT ÉNORME POUR UNE SI PETITE LUNE",
+     "size": 34,
+     "x": 0.22,
+     "y": 0.75,
+     "dur": 4,
+     "tone": "yellow",
+     "t0": 21.1
+    },
+    {
+     "type": "label",
+     "text": "COMME L'ÉTOILE DE LA MORT",
+     "size": 40,
+     "x": 0.22,
+     "y": 0.86,
+     "dur": 4.6,
+     "t0": 24.0
+    },
+    {
+     "type": "pill",
+     "text": "LE PLUS PETIT OBJET ARRONDI PAR SA GRAVITÉ",
+     "size": 34,
+     "x": 0.04,
+     "y": 0.15,
+     "t0": 31.2
+    },
+    {
+     "type": "stamp",
+     "text": "ÉTRANGE PAR SA CICATRICE",
+     "x": 0.25,
+     "y": 0.93,
+     "size": 44,
+     "rot": -0.04,
+     "dur": 3.5,
+     "tone": "yellow",
+     "t0": 35.8
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 166.9,
+   "end": 199.8,
+   "els": [
+    {
+     "type": "big",
+     "text": "N°4",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 32.9,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "JAPET",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "saturn",
+     "seed": 4,
+     "x": 1700,
+     "y": 950,
+     "r": 220,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "stamp",
+     "text": "N°4 · JAPET",
+     "x": 0.3,
+     "y": 0.12,
+     "size": 70,
+     "rot": -0.04,
+     "dur": 3.2,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA12604.jpg",
+     "credit": "NASA/JPL-Caltech/Space Science Institute",
+     "tag": "JAPET · CASSINI",
+     "x": 0.65,
+     "y": 0.5,
+     "w": 700,
+     "h": 700,
+     "dur": 28.0,
+     "zoom": 0.04,
+     "t0": 2.1
+    },
+    {
+     "type": "counter",
+     "label": "LARGEUR",
+     "from": 0,
+     "to": 1470,
+     "unit": "km",
+     "x": 0.04,
+     "y": 0.3,
+     "t1": 1.4,
+     "decimals": 0,
+     "t0": 2.3
+    },
+    {
+     "type": "label",
+     "text": "UN CÔTÉ SOMBRE · UN CÔTÉ CLAIR",
+     "size": 40,
+     "x": 0.22,
+     "y": 0.45,
+     "dur": 3.2,
+     "t0": 6.3
+    },
+    {
+     "type": "label",
+     "text": "LA LUNE VOISINE PHOEBÉ JOUE UN RÔLE CLÉ",
+     "size": 34,
+     "x": 0.22,
+     "y": 0.58,
+     "dur": 4.4,
+     "tone": "yellow",
+     "t0": 10.1
+    },
+    {
+     "type": "label",
+     "text": "MATIÈRE SOMBRE → LA GLACE SE RÉCHAUFFE ET SE DÉPLACE",
+     "size": 32,
+     "x": 0.22,
+     "y": 0.7,
+     "dur": 6.4,
+     "t0": 14.6
+    },
+    {
+     "type": "stamp",
+     "text": "COMME UN COOKIE",
+     "x": 0.3,
+     "y": 0.85,
+     "size": 50,
+     "rot": 0.05,
+     "dur": 3,
+     "t0": 21.3
+    },
+    {
+     "type": "label",
+     "text": "UNE CRÊTE SUIT PRESQUE L'ÉQUATEUR",
+     "size": 36,
+     "x": 0.22,
+     "y": 0.93,
+     "dur": 4.4,
+     "t0": 24.5
+    },
+    {
+     "type": "stamp",
+     "text": "ÉTRANGE PAR SON MAQUILLAGE",
+     "x": 0.25,
+     "y": 0.8,
+     "size": 44,
+     "rot": -0.04,
+     "dur": 3.2,
+     "tone": "yellow",
+     "t0": 29.5
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 199.8,
+   "end": 230.5,
+   "els": [
+    {
+     "type": "big",
+     "text": "N°3",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 30.7,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "HYPÉRION",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "saturn",
+     "seed": 4,
+     "x": 1700,
+     "y": 950,
+     "r": 220,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "stamp",
+     "text": "N°3 · HYPÉRION",
+     "x": 0.3,
+     "y": 0.12,
+     "size": 70,
+     "rot": -0.04,
+     "dur": 3.4,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA14580.jpg",
+     "credit": "NASA/JPL-Caltech/Space Science Institute",
+     "tag": "HYPÉRION · CASSINI",
+     "x": 0.65,
+     "y": 0.5,
+     "w": 780,
+     "h": 780,
+     "dur": 26.0,
+     "zoom": 0.05,
+     "t0": 4.1
+    },
+    {
+     "type": "label",
+     "text": "UNE ÉPONGE",
+     "size": 56,
+     "x": 0.22,
+     "y": 0.3,
+     "dur": 2.2,
+     "tone": "yellow",
+     "t0": 4.1
+    },
+    {
+     "type": "pill",
+     "text": "CRATÈRES PROFONDS",
+     "size": 36,
+     "x": 0.04,
+     "y": 0.42,
+     "t0": 6.1
+    },
+    {
+     "type": "pill",
+     "text": "POREUSE · PLEINE DE VIDE",
+     "size": 36,
+     "x": 0.04,
+     "y": 0.5,
+     "t0": 7.7
+    },
+    {
+     "type": "label",
+     "text": "PLUS GRANDE QUE MIMAS… MAIS PAS RONDE",
+     "size": 34,
+     "x": 0.22,
+     "y": 0.62,
+     "dur": 5,
+     "t0": 10.5
+    },
+    {
+     "type": "label",
+     "text": "FORME IRRÉGULIÈRE",
+     "size": 36,
+     "x": 0.22,
+     "y": 0.72,
+     "dur": 1.6,
+     "t0": 15.5
+    },
+    {
+     "type": "label",
+     "text": "SURFACE CONFIRMÉE CHARGÉE ÉLECTRIQUEMENT",
+     "size": 34,
+     "x": 0.22,
+     "y": 0.82,
+     "dur": 5.5,
+     "tone": "red",
+     "t0": 18.9
+    },
+    {
+     "type": "stamp",
+     "text": "UNE ÉPONGE ÉLECTRISÉE",
+     "x": 0.2,
+     "y": 0.93,
+     "size": 44,
+     "rot": -0.04,
+     "dur": 2.6,
+     "tone": "yellow",
+     "t0": 24.5
+    },
+    {
+     "type": "stamp",
+     "text": "ÉTRANGE PAR SA MATIÈRE",
+     "x": 0.6,
+     "y": 0.93,
+     "size": 44,
+     "rot": 0.04,
+     "dur": 3.3,
+     "tone": "yellow",
+     "t0": 27.2
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 230.5,
+   "end": 261.5,
+   "els": [
+    {
+     "type": "big",
+     "text": "N°2",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 31.0,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "ENCELADE",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "saturn",
+     "seed": 4,
+     "x": 1700,
+     "y": 950,
+     "r": 220,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "MAINTENANT LES DEUX MONDES QUI CHANGENT TOUT",
+     "size": 40,
+     "x": 0.4,
+     "y": 0.08,
+     "dur": 3,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "stamp",
+     "text": "N°2 · ENCELADE",
+     "x": 0.3,
+     "y": 0.18,
+     "size": 70,
+     "rot": -0.04,
+     "dur": 3.8,
+     "tone": "yellow",
+     "t0": 3.8
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA14599.jpg",
+     "credit": "NASA/JPL-Caltech/Space Science Institute",
+     "tag": "ENCELADE · PANACHE · CASSINI",
+     "x": 0.65,
+     "y": 0.5,
+     "w": 780,
+     "h": 780,
+     "dur": 23.0,
+     "zoom": 0.05,
+     "t0": 7.7
+    },
+    {
+     "type": "label",
+     "text": "ELLE CRACHE DE L'EAU",
+     "size": 48,
+     "x": 0.22,
+     "y": 0.3,
+     "dur": 2.8,
+     "t0": 7.7
+    },
+    {
+     "type": "pill",
+     "text": "PANACHES REPÉRÉS EN 2005",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.42,
+     "t0": 10.8
+    },
+    {
+     "type": "label",
+     "text": "ILS CONTIENNENT DE LA GLACE D'EAU",
+     "size": 34,
+     "x": 0.22,
+     "y": 0.55,
+     "dur": 2.2,
+     "t0": 15.1
+    },
+    {
+     "type": "label",
+     "text": "FISSURES DANS LA CROÛTE · OCÉAN CACHÉ",
+     "size": 36,
+     "x": 0.22,
+     "y": 0.65,
+     "dur": 4.8,
+     "tone": "yellow",
+     "t0": 19.7
+    },
+    {
+     "type": "stamp",
+     "text": "UN OCÉAN SOUS LA GLACE",
+     "x": 0.25,
+     "y": 0.85,
+     "size": 56,
+     "rot": -0.04,
+     "dur": 3.8,
+     "tone": "yellow",
+     "t0": 25.5
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 261.5,
+   "end": 293.3,
+   "els": [
+    {
+     "type": "big",
+     "text": "2023",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 31.8,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "ENCELADE",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "saturn",
+     "seed": 4,
+     "x": 1700,
+     "y": 950,
+     "r": 220,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA14599.jpg",
+     "credit": "NASA/JPL-Caltech/Space Science Institute",
+     "tag": "ENCELADE · CASSINI",
+     "x": 0.65,
+     "y": 0.5,
+     "w": 700,
+     "h": 700,
+     "dur": 30.0,
+     "zoom": 0.04,
+     "t0": 0.5
+    },
+    {
+     "type": "label",
+     "text": "DONNÉES DE CASSINI RÉEXAMINÉES",
+     "size": 38,
+     "x": 0.22,
+     "y": 0.1,
+     "dur": 2.8,
+     "t0": 0.1
+    },
+    {
+     "type": "label",
+     "text": "PHOSPHATES DE SODIUM DANS LES GRAINS DE GLACE",
+     "size": 34,
+     "x": 0.22,
+     "y": 0.2,
+     "dur": 4.5,
+     "tone": "yellow",
+     "t0": 2.8
+    },
+    {
+     "type": "label",
+     "text": "LE PHOSPHORE : UN INGRÉDIENT DE LA VIE SUR TERRE",
+     "size": 32,
+     "x": 0.22,
+     "y": 0.3,
+     "dur": 3,
+     "t0": 6.3
+    },
+    {
+     "type": "counter",
+     "label": "PHOSPHATES VS OCÉANS TERRESTRES (LABO)",
+     "from": 0,
+     "to": 100,
+     "unit": "× plus",
+     "x": 0.04,
+     "y": 0.45,
+     "t1": 1.6,
+     "decimals": 0,
+     "t0": 9.7
+    },
+    {
+     "type": "stamp",
+     "text": "PAS UNE PREUVE DE VIE",
+     "x": 0.2,
+     "y": 0.7,
+     "size": 56,
+     "rot": -0.05,
+     "dur": 3,
+     "tone": "red",
+     "t0": 16.3
+    },
+    {
+     "type": "label",
+     "text": "SEULEMENT : LES INGRÉDIENTS SONT PEUT-ÊTRE RÉUNIS",
+     "size": 32,
+     "x": 0.22,
+     "y": 0.8,
+     "dur": 3.4,
+     "t0": 18.5
+    },
+    {
+     "type": "label",
+     "text": "OCÉAN RICHE EN COMPOSÉS ORGANIQUES",
+     "size": 34,
+     "x": 0.22,
+     "y": 0.88,
+     "dur": 4.8,
+     "t0": 22.1
+    },
+    {
+     "type": "stamp",
+     "text": "ÉTRANGE PAR CE QU'ELLE CACHE",
+     "x": 0.22,
+     "y": 0.55,
+     "size": 44,
+     "rot": -0.04,
+     "dur": 3.2,
+     "tone": "yellow",
+     "t0": 28.3
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 293.3,
+   "end": 332.6,
+   "els": [
+    {
+     "type": "big",
+     "text": "N°1",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 39.3,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "TITAN",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "saturn",
+     "seed": 4,
+     "x": 1700,
+     "y": 950,
+     "r": 220,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "stamp",
+     "text": "N°1 · TITAN",
+     "x": 0.3,
+     "y": 0.12,
+     "size": 80,
+     "rot": -0.04,
+     "dur": 3.8,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "label",
+     "text": "LA PLUS GRANDE LUNE DE SATURNE",
+     "size": 38,
+     "x": 0.22,
+     "y": 0.22,
+     "dur": 3,
+     "t0": 2.3
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA11526.jpg",
+     "credit": "NASA/JPL-Caltech/Space Science Institute",
+     "tag": "TITAN · BRUME ORANGÉE · CASSINI",
+     "x": 0.65,
+     "y": 0.5,
+     "w": 760,
+     "h": 760,
+     "dur": 14.0,
+     "zoom": 0.05,
+     "t0": 8.1
+    },
+    {
+     "type": "pill",
+     "text": "AZOTE ≈ 95 %",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.7,
+     "t0": 8.1
+    },
+    {
+     "type": "pill",
+     "text": "MÉTHANE ≈ 5 %",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.78,
+     "t0": 10.3
+    },
+    {
+     "type": "label",
+     "text": "UNE BRUME ORANGÉE",
+     "size": 40,
+     "x": 0.22,
+     "y": 0.9,
+     "dur": 1.8,
+     "t0": 15.0
+    },
+    {
+     "type": "counter",
+     "label": "PRESSION AU SOL (× TERRE)",
+     "from": 0,
+     "to": 1.5,
+     "unit": "×",
+     "x": 0.04,
+     "y": 0.22,
+     "t1": 1.2,
+     "decimals": 1,
+     "t0": 23.3
+    },
+    {
+     "type": "counter",
+     "label": "TEMPÉRATURE",
+     "from": 0,
+     "to": -179,
+     "unit": "°C",
+     "x": 0.04,
+     "y": 0.4,
+     "t1": 1.4,
+     "decimals": 0,
+     "t0": 26.5
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA17159.jpg",
+     "credit": "NASA/JPL-Caltech/Space Science Institute",
+     "tag": "TITAN · CASSINI",
+     "x": 0.65,
+     "y": 0.5,
+     "w": 700,
+     "h": 617,
+     "dur": 9.6,
+     "zoom": 0.05,
+     "t0": 29.7
+    },
+    {
+     "type": "label",
+     "text": "IL Y PLEUT",
+     "size": 56,
+     "x": 0.22,
+     "y": 0.6,
+     "dur": 1.4,
+     "tone": "yellow",
+     "t0": 29.7
+    },
+    {
+     "type": "label",
+     "text": "NUAGES · RIVIÈRES · LACS · MERS",
+     "size": 36,
+     "x": 0.22,
+     "y": 0.72,
+     "dur": 3.8,
+     "t0": 31.5
+    },
+    {
+     "type": "stamp",
+     "text": "PAS D'EAU",
+     "x": 0.25,
+     "y": 0.86,
+     "size": 70,
+     "rot": -0.05,
+     "dur": 1.8,
+     "tone": "red",
+     "t0": 35.9
+    },
+    {
+     "type": "label",
+     "text": "MÉTHANE ET ÉTHANE LIQUIDES",
+     "size": 36,
+     "x": 0.22,
+     "y": 0.93,
+     "dur": 2.4,
+     "t0": 36.9
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 332.6,
+   "end": 373.2,
+   "els": [
+    {
+     "type": "big",
+     "text": "TITAN",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 40.6,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "TITAN",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "saturn",
+     "seed": 4,
+     "x": 1700,
+     "y": 950,
+     "r": 220,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA17655.jpg",
+     "credit": "NASA/JPL-Caltech/Space Science Institute · carte radar",
+     "tag": "TITAN · LACS DU PÔLE NORD · RADAR DE CASSINI",
+     "x": 0.65,
+     "y": 0.5,
+     "w": 760,
+     "h": 744,
+     "dur": 18.4,
+     "zoom": 0.04,
+     "t0": 0.7
+    },
+    {
+     "type": "label",
+     "text": "CERTAINS LACS : AUSSI GRANDS QUE LES GRANDS LACS AMÉRICAINS",
+     "size": 32,
+     "x": 0.22,
+     "y": 0.15,
+     "dur": 3.4,
+     "t0": 0.7
+    },
+    {
+     "type": "label",
+     "text": "UN CYCLE COMME CELUI DE L'EAU · MAIS AVEC DES HYDROCARBURES",
+     "size": 32,
+     "x": 0.22,
+     "y": 0.27,
+     "dur": 5.2,
+     "tone": "yellow",
+     "t0": 4.1
+    },
+    {
+     "type": "label",
+     "text": "ÉVAPORATION → PLUIE → RIVIÈRES → LACS",
+     "size": 32,
+     "x": 0.3,
+     "y": 0.4,
+     "dur": 8.4,
+     "t0": 10.1
+    },
+    {
+     "type": "label",
+     "text": "SEULE LUNE À L'ATMOSPHÈRE VRAIMENT ÉPAISSE",
+     "size": 34,
+     "x": 0.22,
+     "y": 0.52,
+     "dur": 6,
+     "tone": "yellow",
+     "t0": 19.2
+    },
+    {
+     "type": "options",
+     "title": "PRESSION AU SOL",
+     "sc": 1.3,
+     "x": 0.04,
+     "y": 0.62,
+     "items": [
+      {
+       "text": "MARS · MOINS DE 1/100 DE LA TERRE",
+       "at": 0.0
+      },
+      {
+       "text": "VÉNUS · ≈ 90 FOIS LA TERRE",
+       "at": 3.9
+      },
+      {
+       "text": "TITAN · ≈ 1,5 FOIS LA TERRE",
+       "at": 7.3
+      }
+     ],
+     "dur": 14.7,
+     "t0": 25.9
+    },
+    {
+     "type": "label",
+     "text": "LA PLUS PROCHE DE LA NÔTRE",
+     "size": 36,
+     "x": 0.22,
+     "y": 0.5,
+     "dur": 4.2,
+     "t0": 35.8
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 373.2,
+   "end": 400.2,
+   "els": [
+    {
+     "type": "big",
+     "text": "HUYGENS",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 27.0,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "TITAN",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "saturn",
+     "seed": 4,
+     "x": 1700,
+     "y": 950,
+     "r": 220,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "LE SEUL PROBLÈME : LE RESTE",
+     "size": 46,
+     "x": 0.4,
+     "y": 0.08,
+     "dur": 2.2,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "pill",
+     "text": "HUYGENS (ESA) · 14 JANVIER 2005",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.2,
+     "t0": 2.6
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA06173.jpg",
+     "credit": "NASA/JPL-Caltech/Space Science Institute · ESA",
+     "tag": "HUYGENS · DESCENTE SUR TITAN · 14 JANV. 2005",
+     "x": 0.66,
+     "y": 0.5,
+     "w": 840,
+     "h": 671,
+     "dur": 19.0,
+     "zoom": 0.04,
+     "t0": 3.8
+    },
+    {
+     "type": "counter",
+     "label": "DESCENTE SOUS PARACHUTE",
+     "from": 0,
+     "to": 2.5,
+     "unit": "h",
+     "x": 0.04,
+     "y": 0.38,
+     "t1": 1.2,
+     "decimals": 1,
+     "t0": 8.9
+    },
+    {
+     "type": "stamp",
+     "text": "1ER ATTERRISSAGE SYSTÈME SOLAIRE EXTÉRIEUR",
+     "x": 0.22,
+     "y": 0.58,
+     "size": 34,
+     "rot": -0.04,
+     "dur": 2.8,
+     "tone": "green",
+     "t0": 11.7
+    },
+    {
+     "type": "label",
+     "text": "SOL : NEIGE TASSÉE OU SABLE MOUILLÉ",
+     "size": 34,
+     "x": 0.22,
+     "y": 0.72,
+     "dur": 5.2,
+     "t0": 15.1
+    },
+    {
+     "type": "label",
+     "text": "≈ −180 °C",
+     "size": 50,
+     "x": 0.22,
+     "y": 0.85,
+     "dur": 2.8,
+     "t0": 20.8
+    },
+    {
+     "type": "label",
+     "text": "MAIS LE PLUS FOU : CE QU'IL Y A DESSOUS",
+     "size": 40,
+     "x": 0.3,
+     "y": 0.93,
+     "dur": 2.9,
+     "tone": "yellow",
+     "t0": 24.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 400.2,
+   "end": 427.7,
+   "els": [
+    {
+     "type": "big",
+     "text": "SOUS LA GLACE",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 27.5,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "TITAN",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "saturn",
+     "seed": 4,
+     "x": 1700,
+     "y": 950,
+     "r": 220,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "LA ROTATION DE TITAN CHANGE DANS LE TEMPS (CASSINI)",
+     "size": 38,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 5.5,
+     "t0": 0.1
+    },
+    {
+     "type": "label",
+     "text": "INDICE D'UN OCÉAN SOUS LA CROÛTE",
+     "size": 40,
+     "x": 0.4,
+     "y": 0.2,
+     "dur": 2.2,
+     "tone": "yellow",
+     "t0": 4.8
+    },
+    {
+     "type": "label",
+     "text": "SA DÉFORMATION SOUS L'ATTRACTION DE SATURNE VA DANS LE MÊME SENS",
+     "size": 30,
+     "x": 0.4,
+     "y": 0.32,
+     "dur": 3.6,
+     "t0": 7.0
+    },
+    {
+     "type": "label",
+     "text": "UN LIQUIDE · PEUT-ÊTRE EAU + AMMONIAC",
+     "size": 40,
+     "x": 0.4,
+     "y": 0.45,
+     "dur": 2.8,
+     "t0": 10.9
+    },
+    {
+     "type": "pill",
+     "text": "PROFONDEUR : INCONNUE",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.58,
+     "tone": "red",
+     "t0": 14.4
+    },
+    {
+     "type": "pill",
+     "text": "QUELQUES DIZAINES DE KM, PEUT-ÊTRE PLUS",
+     "size": 34,
+     "x": 0.04,
+     "y": 0.66,
+     "t0": 16.5
+    },
+    {
+     "type": "stamp",
+     "text": "UNE COUCHE LIQUIDE : OUI",
+     "x": 0.35,
+     "y": 0.8,
+     "size": 50,
+     "rot": -0.04,
+     "dur": 2.4,
+     "tone": "green",
+     "t0": 18.9
+    },
+    {
+     "type": "stamp",
+     "text": "ÉTRANGE : IL RESSEMBLE À LA TERRE ET N'A RIEN D'UNE TERRE",
+     "x": 0.4,
+     "y": 0.92,
+     "size": 34,
+     "rot": -0.03,
+     "dur": 5.2,
+     "tone": "yellow",
+     "t0": 21.2
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 427.7,
+   "end": 463.1,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "saturn",
+     "seed": 4,
+     "x": 1650,
+     "y": 700,
+     "r": 240,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "astronaut",
+     "x": 500,
+     "y": 800,
+     "s": 70,
+     "vx": 10,
+     "rot": 0.3
+    },
+    {
+     "type": "label",
+     "text": "LE JEU DE LA SURVIE",
+     "size": 56,
+     "x": 0.4,
+     "y": 0.06,
+     "dur": 3,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "label",
+     "text": "TU AS UNE COMBINAISON PARFAITE",
+     "size": 40,
+     "x": 0.4,
+     "y": 0.14,
+     "dur": 2.4,
+     "t0": 4.5
+    },
+    {
+     "type": "label",
+     "text": "LA QUESTION : LEQUEL VAUT LE VOYAGE ?",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.22,
+     "dur": 5.4,
+     "tone": "yellow",
+     "t0": 6.9
+    },
+    {
+     "type": "options",
+     "title": "LEQUEL VAUT LE VOYAGE ?",
+     "sc": 1.4,
+     "x": 0.04,
+     "y": 0.34,
+     "items": [
+      {
+       "text": "MIMAS · UN CRATÈRE GÉANT",
+       "at": 0.3
+      },
+      {
+       "text": "JAPET · UN PAYSAGE NOIR, UN BLANC",
+       "at": 3.7
+      },
+      {
+       "text": "HYPÉRION · UNE ÉPONGE ÉLECTRISÉE",
+       "at": 7.2
+      },
+      {
+       "text": "ENCELADE · DES GEYSERS",
+       "at": 10.8
+      },
+      {
+       "text": "TITAN · PLUIE DE MÉTHANE, LACS D'HYDROCARBURES",
+       "at": 12.7
+      }
+     ],
+     "dur": 23,
+     "t0": 12.3
+    },
+    {
+     "type": "stamp",
+     "text": "MON CHOIX : TITAN",
+     "x": 0.7,
+     "y": 0.3,
+     "size": 60,
+     "rot": -0.05,
+     "dur": 4,
+     "tone": "green",
+     "t0": 28.2
+    },
+    {
+     "type": "label",
+     "text": "LE SEUL MONDE DE LA LISTE OÙ ON A POSÉ UNE SONDE",
+     "size": 34,
+     "x": 0.4,
+     "y": 0.93,
+     "dur": 4.8,
+     "t0": 30.3
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 463.1,
+   "end": 501.4,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "saturn",
+     "seed": 4,
+     "x": 1650,
+     "y": 700,
+     "r": 240,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "CE QU'ON IGNORE ENCORE",
+     "size": 54,
+     "x": 0.4,
+     "y": 0.08,
+     "dur": 3,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "options",
+     "title": "3 INCONNUES",
+     "sc": 1.4,
+     "x": 0.04,
+     "y": 0.2,
+     "items": [
+      {
+       "text": "PROFONDEUR DE L'OCÉAN DE TITAN : 10 KM ? 100 ?",
+       "at": 0.1
+      },
+      {
+       "text": "VIE SUR ENCELADE : RIEN NE LE PROUVE, RIEN NE L'EXCLUT",
+       "at": 4.0
+      },
+      {
+       "text": "NOMBRE DE LUNES : 250, 274, 293…",
+       "at": 12.0
+      }
+     ],
+     "dur": 15.4,
+     "t0": 0.4
+    },
+    {
+     "type": "label",
+     "text": "SAVOIR QU'ON NE SAIT PAS : C'EST LÀ QUE ÇA DEVIENT INTÉRESSANT",
+     "size": 34,
+     "x": 0.4,
+     "y": 0.72,
+     "dur": 5,
+     "tone": "yellow",
+     "t0": 15.6
+    },
+    {
+     "type": "big",
+     "text": "DRAGONFLY",
+     "size": 100,
+     "x": 0.4,
+     "y": 0.3,
+     "tone": "yellow",
+     "dur": 4.9,
+     "t0": 21.7
+    },
+    {
+     "type": "label",
+     "text": "DRONE À ROTORS · TITAN · ARRIVÉE EN 2034",
+     "size": 40,
+     "x": 0.4,
+     "y": 0.48,
+     "dur": 4.6,
+     "t0": 22.1
+    },
+    {
+     "type": "label",
+     "text": "PLUSIEURS ENDROITS · PRÈS DE L'ÉQUATEUR",
+     "size": 36,
+     "x": 0.4,
+     "y": 0.6,
+     "dur": 5.4,
+     "t0": 27.2
+    },
+    {
+     "type": "pill",
+     "text": "LANCEMENT : 2028 AU PLUS TÔT",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.75,
+     "t0": 33.3
+    },
+    {
+     "type": "pill",
+     "text": "≈ 6 ANS DE VOYAGE",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.85,
+     "tone": "red",
+     "t0": 36.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 501.4,
+   "end": 539.6,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "saturn",
+     "seed": 4,
+     "x": 1650,
+     "y": 700,
+     "r": 240,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "LES 5 MONDES",
+     "size": 56,
+     "x": 0.4,
+     "y": 0.06,
+     "dur": 2.2,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "pill",
+     "text": "5 · MIMAS · CRATÈRE GÉANT (⅓ DU DIAMÈTRE)",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.2,
+     "t0": 2.0
+    },
+    {
+     "type": "pill",
+     "text": "4 · JAPET · DEUX TONS (MATIÈRE DE PHOEBÉ)",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.30000000000000004,
+     "tone": "red",
+     "t0": 5.4
+    },
+    {
+     "type": "pill",
+     "text": "3 · HYPÉRION · ÉPONGE POREUSE ÉLECTRISÉE",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.4,
+     "t0": 8.9
+    },
+    {
+     "type": "pill",
+     "text": "2 · ENCELADE · GEYSERS · OCÉAN CACHÉ",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.5,
+     "tone": "red",
+     "t0": 12.0
+    },
+    {
+     "type": "pill",
+     "text": "1 · TITAN · PLUIE DE MÉTHANE · OCÉAN CACHÉ ?",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.6000000000000001,
+     "t0": 15.5
+    },
+    {
+     "type": "stamp",
+     "text": "LES DEUX DU HAUT : UN OCÉAN CACHÉ",
+     "x": 0.35,
+     "y": 0.78,
+     "size": 50,
+     "rot": -0.04,
+     "dur": 5,
+     "tone": "yellow",
+     "t0": 20.9
+    },
+    {
+     "type": "label",
+     "text": "EUROPE (JUPITER) AUSSI : UN OCÉAN SOUS LA GLACE (NASA)",
+     "size": 34,
+     "x": 0.4,
+     "y": 0.9,
+     "dur": 4,
+     "t0": 26.0
+    },
+    {
+     "type": "label",
+     "text": "EUROPA CLIPPER : ≈ 50 SURVOLS",
+     "size": 34,
+     "x": 0.4,
+     "y": 0.95,
+     "dur": 3.2,
+     "t0": 30.0
+    },
+    {
+     "type": "big",
+     "text": "POUR COMPRENDRE UN MONDE, REGARDE SOUS SA SURFACE",
+     "size": 48,
+     "x": 0.5,
+     "y": 0.86,
+     "tone": "yellow",
+     "dur": 4.7,
+     "t0": 33.5
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 539.6,
+   "end": 567.2,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "saturn",
+     "seed": 4,
+     "x": 1650,
+     "y": 600,
+     "r": 240,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "LA RÈGLE DU DÉBUT",
+     "size": 56,
+     "x": 0.4,
+     "y": 0.06,
+     "dur": 2,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "options",
+     "title": "CE QU'ON VOIT ≠ CE QU'IL Y A DESSOUS",
+     "sc": 1.3,
+     "x": 0.04,
+     "y": 0.2,
+     "items": [
+      {
+       "text": "MIMAS · UNE LUNE QUI A ENCAISSÉ UN CHOC",
+       "at": 4.199999999999932
+      },
+      {
+       "text": "JAPET · DE LA POUSSIÈRE DÉPOSÉE",
+       "at": 7.899999999999977
+      },
+      {
+       "text": "HYPÉRION · UN TAS DE ROCHES POREUX",
+       "at": 11.699999999999932
+      },
+      {
+       "text": "ENCELADE ET TITAN · UN OCÉAN CACHÉ",
+       "at": 15.299999999999955
+      }
+     ],
+     "dur": 25.5,
+     "t0": 2.1
+    },
+    {
+     "type": "big",
+     "text": "UN OCÉAN POURRAIT-IL ABRITER AUTRE CHOSE QUE DE L'EAU ?",
+     "size": 44,
+     "x": 0.5,
+     "y": 0.9,
+     "tone": "yellow",
+     "dur": 4,
+     "t0": 23.6
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 567.2,
+   "end": 579.8,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "saturn",
+     "seed": 4,
+     "x": 1450,
+     "y": 560,
+     "r": 300,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "astronaut",
+     "x": 800,
+     "y": 800,
+     "s": 70,
+     "vx": -10,
+     "rot": 0.3
+    },
+    {
+     "type": "big",
+     "text": "SATURNE, C'EST PLUS QUE DES ANNEAUX",
+     "size": 64,
+     "x": 0.5,
+     "y": 0.2,
+     "dur": 3.4,
+     "t0": 1.5
+    },
+    {
+     "type": "label",
+     "text": "UN LABORATOIRE DE MONDES ÉTRANGES",
+     "size": 48,
+     "x": 0.4,
+     "y": 0.35,
+     "dur": 3,
+     "tone": "yellow",
+     "t0": 4.2
+    },
+    {
+     "type": "label",
+     "text": "CASSINI · HUYGENS · BIENTÔT DRAGONFLY",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.5,
+     "dur": 5.6,
+     "t0": 6.7
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 579.8,
+   "end": 586.4,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "saturn",
+     "seed": 4,
+     "x": 1450,
+     "y": 560,
+     "r": 300,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "lequel mettrais-tu en numéro 1 ?",
+     "size": 56,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 4,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "label",
+     "text": "dis-le en commentaire",
+     "size": 62,
+     "x": 0.4,
+     "y": 0.9,
+     "dur": 1.3,
+     "t0": 5.2
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.1,
+    "zoomTo": 1.0
+   }
+  },
+  {
+   "start": 586.4,
+   "end": 591.25,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "saturn",
+     "seed": 4,
+     "x": 960,
+     "y": 960,
+     "r": 100,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "endcard",
+     "text": "MERCI D'AVOIR REGARDÉ",
+     "ask": "LEQUEL EST TON N°1 ?",
+     "t0": 0.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.04
+   },
+   "trans": "fade"
+  }
+ ]
+}
