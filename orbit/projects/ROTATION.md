@@ -6,3 +6,4 @@ A chaque "sujet suivant" : alterner sujet d'ACTUALITE et sujet INTEMPOREL.
 4. suivant : actualité
 Pour l'actualité, toujours vérifier par recherche l'état réel du fait avant d'écrire le script.
 - gaia-short : actualité (Short) — 2 déc. 2026. Prochain : intemporel.
+- etoile-neutrons-long : intemporel (long) — 2 déc. 2026. Prochain : actualité.
