@@ -1,0 +1,536 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "k": 1,
+ "shots": [
+  {
+   "start": 0,
+   "end": 8.6,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 560,
+     "y": 1500,
+     "r": 640,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "rocket",
+     "x": 260,
+     "y": 1050,
+     "s": 160,
+     "rot": 0.7,
+     "vx": 20,
+     "vy": 14
+    },
+    {
+     "type": "title",
+     "text": "EUROPA CLIPPER",
+     "sub": "SURVOL DE LA TERRE",
+     "tx": 80,
+     "ty": 330,
+     "t0": 0.3,
+     "dur": 2.0
+    },
+    {
+     "type": "label",
+     "text": "demain · une sonde de la NASA",
+     "size": 50,
+     "x": 0.5,
+     "y": 0.17,
+     "t0": 2.4,
+     "dur": 2.4
+    },
+    {
+     "type": "counter",
+     "label": "ALTITUDE AU PLUS PRÈS",
+     "from": 0,
+     "to": 3000,
+     "unit": "km env.",
+     "x": 0.06,
+     "y": 0.27,
+     "t0": 3.0,
+     "t1": 1.6
+    },
+    {
+     "type": "label",
+     "text": "elle ne revient pas pour dire bonjour",
+     "size": 44,
+     "x": 0.5,
+     "y": 0.38,
+     "tone": "yellow",
+     "t0": 6.2,
+     "dur": 2.4
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1,
+    "zoomTo": 1.08
+   }
+  },
+  {
+   "start": 8.6,
+   "end": 16.3,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "jupiter",
+     "seed": 3,
+     "x": 540,
+     "y": 2050,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "tag",
+     "text": "EUROPA CLIPPER · NASA",
+     "x": 0.05,
+     "y": 0.1,
+     "t0": 0.1
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA26445.jpg",
+     "credit": "NASA/JPL-Caltech · illustration",
+     "tag": "ILLUSTRATION · EUROPA CLIPPER ET EUROPE",
+     "x": 0.5,
+     "y": 0.3,
+     "w": 860,
+     "h": 860,
+     "t0": 1.8,
+     "dur": 5.9,
+     "zoom": 0.05
+    },
+    {
+     "type": "big",
+     "text": "EUROPE",
+     "size": 130,
+     "x": 0.5,
+     "y": 0.6,
+     "tone": "yellow",
+     "t0": 3.8
+    },
+    {
+     "type": "label",
+     "text": "une lune de Jupiter · un océan sous la glace",
+     "size": 38,
+     "x": 0.5,
+     "y": 0.68,
+     "t0": 4.4,
+     "dur": 3.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 16.3,
+   "end": 26.6,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 540,
+     "y": 2150,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "big",
+     "text": "3 DÉCEMBRE 2026",
+     "size": 96,
+     "x": 0.5,
+     "y": 0.15,
+     "tone": "yellow",
+     "t0": 0.6,
+     "dur": 3.4
+    },
+    {
+     "type": "label",
+     "text": "jeudi · elle repasse près de la Terre",
+     "size": 44,
+     "x": 0.5,
+     "y": 0.24,
+     "t0": 1.5,
+     "dur": 2.4
+    },
+    {
+     "type": "pill",
+     "text": "PLUS PROCHE ≈ 15 H 14 (CÔTE EST USA)",
+     "size": 40,
+     "x": 0.06,
+     "y": 0.36,
+     "t0": 4.0
+    },
+    {
+     "type": "pill",
+     "text": "AU-DESSUS DE L'AFRIQUE DE L'OUEST",
+     "size": 40,
+     "tone": "red",
+     "x": 0.06,
+     "y": 0.44,
+     "t0": 6.7
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 26.6,
+   "end": 41.9,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 540,
+     "y": 2150,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "rocket",
+     "x": 200,
+     "y": 1150,
+     "s": 160,
+     "rot": 0.6,
+     "vx": 26,
+     "vy": 18
+    },
+    {
+     "type": "label",
+     "text": "pourquoi revenir sur Terre ?",
+     "size": 50,
+     "x": 0.5,
+     "y": 0.1,
+     "tone": "yellow",
+     "t0": 0.04,
+     "dur": 3.0
+    },
+    {
+     "type": "big",
+     "text": "UN RACCOURCI",
+     "size": 120,
+     "x": 0.5,
+     "y": 0.22,
+     "tone": "yellow",
+     "t0": 3.1,
+     "dur": 2.0
+    },
+    {
+     "type": "label",
+     "text": "la gravité de la Terre comme une fronde",
+     "size": 40,
+     "x": 0.5,
+     "y": 0.32,
+     "t0": 5.0,
+     "dur": 2.7
+    },
+    {
+     "type": "pill",
+     "text": "ELLE NE DÉPENSE PRESQUE RIEN",
+     "size": 40,
+     "x": 0.06,
+     "y": 0.42,
+     "t0": 8.0
+    },
+    {
+     "type": "pill",
+     "text": "ELLE GAGNE DE L'ÉNERGIE",
+     "size": 40,
+     "tone": "red",
+     "x": 0.06,
+     "y": 0.5,
+     "t0": 10.0
+    },
+    {
+     "type": "stamp",
+     "text": "2E ET DERNIER PASSAGE",
+     "tone": "yellow",
+     "x": 0.5,
+     "y": 0.66,
+     "rot": -0.06,
+     "size": 62,
+     "t0": 12.4,
+     "dur": 2.8
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   }
+  },
+  {
+   "start": 41.9,
+   "end": 53.1,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 540,
+     "y": 2150,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "label",
+     "text": "pas qu'un détour",
+     "size": 58,
+     "x": 0.5,
+     "y": 0.08,
+     "tone": "yellow",
+     "t0": 0.06,
+     "dur": 1.2
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA26433.jpg",
+     "credit": "NASA/JPL-Caltech · illustration",
+     "tag": "ILLUSTRATION · LA PLUS GRANDE SONDE PLANÉTAIRE DE LA NASA",
+     "x": 0.5,
+     "y": 0.25,
+     "w": 940,
+     "h": 529,
+     "t0": 1.1,
+     "dur": 10.0,
+     "zoom": 0.05
+    },
+    {
+     "type": "counter",
+     "label": "INSTRUMENTS ACTIFS",
+     "from": 0,
+     "to": 9,
+     "unit": "",
+     "x": 0.06,
+     "y": 0.5,
+     "t0": 1.7,
+     "t1": 0.8
+    },
+    {
+     "type": "label",
+     "text": "calibration du magnétomètre",
+     "size": 44,
+     "x": 0.5,
+     "y": 0.63,
+     "t0": 5.3,
+     "dur": 3.2
+    },
+    {
+     "type": "label",
+     "text": "avec le champ magnétique de la Terre",
+     "size": 38,
+     "x": 0.5,
+     "y": 0.69,
+     "tone": "yellow",
+     "t0": 7.1,
+     "dur": 3.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 53.1,
+   "end": 63.2,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "jupiter",
+     "seed": 3,
+     "x": 540,
+     "y": 2050,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "label",
+     "text": "ensuite : direction Jupiter",
+     "size": 50,
+     "x": 0.5,
+     "y": 0.1,
+     "t0": 0.1,
+     "dur": 2.4
+    },
+    {
+     "type": "big",
+     "text": "AVRIL 2030",
+     "size": 120,
+     "x": 0.5,
+     "y": 0.22,
+     "tone": "yellow",
+     "t0": 1.9,
+     "dur": 3.4
+    },
+    {
+     "type": "label",
+     "text": "arrivée prévue",
+     "size": 46,
+     "x": 0.5,
+     "y": 0.3,
+     "t0": 2.9,
+     "dur": 2.0
+    },
+    {
+     "type": "counter",
+     "label": "SURVOLS D'EUROPE",
+     "from": 0,
+     "to": 50,
+     "unit": "env.",
+     "x": 0.06,
+     "y": 0.42,
+     "t0": 5.3,
+     "t1": 1.4
+    },
+    {
+     "type": "label",
+     "text": "son océan pourrait-il être habitable ?",
+     "size": 42,
+     "x": 0.5,
+     "y": 0.56,
+     "tone": "yellow",
+     "t0": 6.9,
+     "dur": 3.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.06
+   }
+  },
+  {
+   "start": 63.2,
+   "end": 70.5,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 540,
+     "y": 2150,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "stamp",
+     "text": "À VÉRIFIER",
+     "tone": "yellow",
+     "x": 0.5,
+     "y": 0.15,
+     "rot": -0.06,
+     "size": 100,
+     "t0": 0.2,
+     "dur": 3.4
+    },
+    {
+     "type": "label",
+     "text": "altitude et heure : varient selon les sources",
+     "size": 38,
+     "x": 0.5,
+     "y": 0.3,
+     "t0": 1.0,
+     "dur": 3.2
+    },
+    {
+     "type": "label",
+     "text": "vérifie sur la page de la NASA",
+     "size": 46,
+     "x": 0.5,
+     "y": 0.38,
+     "tone": "yellow",
+     "t0": 4.6,
+     "dur": 2.4
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 70.5,
+   "end": 79.76,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 560,
+     "y": 1500,
+     "r": 640,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "rocket",
+     "x": 260,
+     "y": 1050,
+     "s": 160,
+     "rot": 0.7,
+     "vx": 20,
+     "vy": 14
+    },
+    {
+     "type": "label",
+     "text": "ce qu'il faut retenir",
+     "size": 52,
+     "x": 0.5,
+     "y": 0.12,
+     "tone": "yellow",
+     "t0": 0.1,
+     "dur": 1.6
+    },
+    {
+     "type": "label",
+     "text": "pour aller très loin",
+     "size": 54,
+     "x": 0.5,
+     "y": 0.2,
+     "t0": 1.6,
+     "dur": 1.4
+    },
+    {
+     "type": "big",
+     "text": "REVENIR PRÈS",
+     "size": 120,
+     "x": 0.5,
+     "y": 0.3,
+     "tone": "yellow",
+     "t0": 2.9,
+     "dur": 2.4
+    },
+    {
+     "type": "big",
+     "text": "ABONNE-TOI",
+     "size": 150,
+     "x": 0.5,
+     "y": 0.42,
+     "tone": "red",
+     "t0": 6.5
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.1,
+    "zoomTo": 1.0
+   },
+   "trans": "fade"
+  }
+ ]
+}
