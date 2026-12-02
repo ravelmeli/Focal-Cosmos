@@ -4,7 +4,7 @@
 - Année ≈ 165 ans : NASA Goddard.
 - Voyager 2, 1989 : tempête ≈ 13 000 km (Grande Tache sombre) ; absente sur images Hubble 1994 (Sky at Night).
 - Triton : orbite rétrograde, geysers d'azote vus par Voyager 2 ; ≈ 38 K ≈ −235 °C (conversion). Source énergie des geysers débattue (non reprise).
-- Pluie de diamants : hypothèse, jamais observée (Smithsonian).
+- Pluie de diamants : hypothèse (Smithsonian), non reprise dans le script court.
 ## Non repris
 - Découverte 1846 par calcul (non confirmée par la recherche), aurores/anneaux JWST.
 ## À revérifier
