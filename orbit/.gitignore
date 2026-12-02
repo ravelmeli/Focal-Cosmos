@@ -3,3 +3,5 @@
 bin/
 mix.wav
 node_modules/
+render.log
+vo_original.wav
