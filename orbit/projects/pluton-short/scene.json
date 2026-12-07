@@ -1,0 +1,572 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "k": 1,
+ "shots": [
+  {
+   "start": 0,
+   "end": 8.4,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 7,
+     "x": 600,
+     "y": 1500,
+     "r": 640,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "astronaut",
+     "x": 300,
+     "y": 950,
+     "s": 150,
+     "vx": 8,
+     "vy": 16,
+     "rot": 0.3
+    },
+    {
+     "type": "title",
+     "text": "PLUTON",
+     "sub": "QU'EST-CE QUI TE TUE EN PREMIER ?",
+     "tx": 80,
+     "ty": 330,
+     "t0": 0.3,
+     "dur": 2.2
+    },
+    {
+     "type": "label",
+     "text": "une plaine de glace sans cratères",
+     "size": 46,
+     "x": 0.5,
+     "y": 0.17,
+     "t0": 2.6,
+     "dur": 3.4
+    },
+    {
+     "type": "label",
+     "text": "au bout du système solaire",
+     "size": 46,
+     "x": 0.5,
+     "y": 0.24,
+     "tone": "yellow",
+     "t0": 4.4,
+     "dur": 3.4
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1,
+    "zoomTo": 1.08
+   }
+  },
+  {
+   "start": 8.4,
+   "end": 18.5,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 7,
+     "x": 540,
+     "y": 2150,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA20202.jpg",
+     "credit": "NASA/JHUAPL/SwRI · New Horizons",
+     "tag": "PLUTON · NEW HORIZONS · 2015",
+     "x": 0.5,
+     "y": 0.24,
+     "w": 940,
+     "h": 529,
+     "t0": 1.0,
+     "dur": 9.0,
+     "zoom": 0.05
+    },
+    {
+     "type": "label",
+     "text": "un seul vaisseau est allé la voir de près",
+     "size": 38,
+     "x": 0.5,
+     "y": 0.5,
+     "t0": 1.2,
+     "dur": 3.6
+    },
+    {
+     "type": "big",
+     "text": "14 JUILLET 2015",
+     "size": 92,
+     "x": 0.5,
+     "y": 0.6,
+     "tone": "yellow",
+     "t0": 5.2,
+     "dur": 3.2
+    },
+    {
+     "type": "label",
+     "text": "il a changé ce qu'on croyait savoir",
+     "size": 40,
+     "x": 0.5,
+     "y": 0.68,
+     "t0": 7.0,
+     "dur": 3.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 18.5,
+   "end": 31.3,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 7,
+     "x": 540,
+     "y": 2150,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "stamp",
+     "text": "DANGER 1 · LE FROID",
+     "tone": "red",
+     "x": 0.5,
+     "y": 0.1,
+     "rot": -0.05,
+     "size": 80,
+     "t0": 0.05,
+     "dur": 3.0
+    },
+    {
+     "type": "counter",
+     "label": "SURFACE (SELON LES SOURCES)",
+     "from": 0,
+     "to": -230,
+     "unit": "°C env.",
+     "x": 0.06,
+     "y": 0.24,
+     "t0": 2.4,
+     "t1": 2.0
+    },
+    {
+     "type": "label",
+     "text": "les chiffres varient d'une mesure à l'autre",
+     "size": 36,
+     "x": 0.5,
+     "y": 0.38,
+     "t0": 6.1,
+     "dur": 2.8
+    },
+    {
+     "type": "big",
+     "text": "L'AZOTE GÈLE",
+     "size": 110,
+     "x": 0.5,
+     "y": 0.5,
+     "tone": "yellow",
+     "t0": 8.8,
+     "dur": 3.4
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 31.3,
+   "end": 46.3,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 7,
+     "x": 540,
+     "y": 2150,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "stamp",
+     "text": "DANGER 2 · L'AIR",
+     "tone": "red",
+     "x": 0.5,
+     "y": 0.07,
+     "rot": -0.05,
+     "size": 80,
+     "t0": 0.05,
+     "dur": 2.4
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA19931.jpg",
+     "credit": "NASA/JHUAPL/SwRI · New Horizons",
+     "tag": "PLUTON · BRUME ATMOSPHÉRIQUE · NEW HORIZONS",
+     "x": 0.5,
+     "y": 0.27,
+     "w": 640,
+     "h": 549,
+     "t0": 1.1,
+     "dur": 12.0,
+     "zoom": 0.04
+    },
+    {
+     "type": "pill",
+     "text": "ATMOSPHÈRE : AZOTE ET MÉTHANE",
+     "size": 36,
+     "x": 0.06,
+     "y": 0.52,
+     "t0": 2.3
+    },
+    {
+     "type": "counter",
+     "label": "PRESSION AU SOL (NEW HORIZONS)",
+     "from": 0,
+     "to": 10,
+     "unit": "microbars",
+     "x": 0.06,
+     "y": 0.6,
+     "t0": 6.1,
+     "t1": 1.4
+    },
+    {
+     "type": "counter",
+     "label": "MOINS QUE SUR TERRE",
+     "from": 0,
+     "to": 100000,
+     "unit": "× env.",
+     "x": 0.06,
+     "y": 0.7,
+     "t0": 9.6,
+     "t1": 1.6
+    },
+    {
+     "type": "label",
+     "text": "presque rien à respirer",
+     "size": 46,
+     "x": 0.5,
+     "y": 0.82,
+     "tone": "yellow",
+     "t0": 12.2,
+     "dur": 2.6
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 46.3,
+   "end": 55.6,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 7,
+     "x": 540,
+     "y": 2150,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "stamp",
+     "text": "DANGER 3 · LA DISTANCE",
+     "tone": "red",
+     "x": 0.5,
+     "y": 0.1,
+     "rot": -0.05,
+     "size": 70,
+     "t0": 0.05,
+     "dur": 2.4
+    },
+    {
+     "type": "counter",
+     "label": "UN AN SUR PLUTON",
+     "from": 0,
+     "to": 248,
+     "unit": "ans terrestres",
+     "x": 0.06,
+     "y": 0.24,
+     "t0": 2.1,
+     "t1": 2.2
+    },
+    {
+     "type": "label",
+     "text": "si tu y vas, tu ne reverras jamais",
+     "size": 40,
+     "x": 0.5,
+     "y": 0.4,
+     "t0": 5.6,
+     "dur": 3.0
+    },
+    {
+     "type": "label",
+     "text": "la Terre telle qu'elle est",
+     "size": 46,
+     "x": 0.5,
+     "y": 0.46,
+     "tone": "yellow",
+     "t0": 6.9,
+     "dur": 2.4
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 55.6,
+   "end": 73.8,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 7,
+     "x": 540,
+     "y": 2150,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "stamp",
+     "text": "PAS UN MONDE MORT",
+     "tone": "green",
+     "x": 0.5,
+     "y": 0.07,
+     "rot": -0.05,
+     "size": 64,
+     "t0": 0.05,
+     "dur": 2.6
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA19841.jpg",
+     "credit": "NASA/JHUAPL/SwRI · New Horizons",
+     "tag": "SPUTNIK PLANITIA · PLAINE D'AZOTE GELÉ · NEW HORIZONS",
+     "x": 0.5,
+     "y": 0.27,
+     "w": 960,
+     "h": 540,
+     "t0": 2.9,
+     "dur": 15.2,
+     "zoom": 0.05
+    },
+    {
+     "type": "label",
+     "text": "son cœur de glace : Sputnik Planitia",
+     "size": 38,
+     "x": 0.5,
+     "y": 0.5,
+     "t0": 2.9,
+     "dur": 3.0
+    },
+    {
+     "type": "pill",
+     "text": "SANS CRATÈRES D'IMPACT → SURFACE JEUNE",
+     "size": 36,
+     "x": 0.06,
+     "y": 0.58,
+     "t0": 6.1
+    },
+    {
+     "type": "counter",
+     "label": "ÉPAISSEUR DE GLACE",
+     "from": 0,
+     "to": 4,
+     "unit": "km minimum",
+     "x": 0.06,
+     "y": 0.66,
+     "t0": 11.8,
+     "t1": 1.0
+    },
+    {
+     "type": "label",
+     "text": "quelque chose la renouvelle",
+     "size": 48,
+     "x": 0.5,
+     "y": 0.8,
+     "tone": "yellow",
+     "t0": 15.2,
+     "dur": 2.8
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 73.8,
+   "end": 82.8,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 7,
+     "x": 540,
+     "y": 2150,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "big",
+     "text": "VERDICT",
+     "size": 120,
+     "x": 0.5,
+     "y": 0.12,
+     "tone": "yellow",
+     "t0": 0.1,
+     "dur": 2.4
+    },
+    {
+     "type": "stamp",
+     "text": "LE FROID",
+     "tone": "red",
+     "x": 0.5,
+     "y": 0.26,
+     "rot": -0.06,
+     "size": 110,
+     "t0": 3.7,
+     "dur": 2.4
+    },
+    {
+     "type": "label",
+     "text": "ou le manque d'air",
+     "size": 50,
+     "x": 0.5,
+     "y": 0.38,
+     "t0": 4.6,
+     "dur": 1.8
+    },
+    {
+     "type": "label",
+     "text": "tu ne tiendrais pas longtemps",
+     "size": 46,
+     "x": 0.5,
+     "y": 0.46,
+     "tone": "yellow",
+     "t0": 6.2,
+     "dur": 2.6
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 82.8,
+   "end": 92.11,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 7,
+     "x": 600,
+     "y": 1500,
+     "r": 640,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "label",
+     "text": "ce qu'il faut retenir",
+     "size": 52,
+     "x": 0.5,
+     "y": 0.1,
+     "tone": "yellow",
+     "t0": 0.1,
+     "dur": 1.5
+    },
+    {
+     "type": "big",
+     "text": "FROID, PAS MORT",
+     "size": 96,
+     "x": 0.5,
+     "y": 0.22,
+     "tone": "yellow",
+     "t0": 1.7,
+     "dur": 3.4
+    },
+    {
+     "type": "big",
+     "text": "ABONNE-TOI",
+     "size": 150,
+     "x": 0.5,
+     "y": 0.4,
+     "tone": "red",
+     "t0": 7.2
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.1,
+    "zoomTo": 1.0
+   },
+   "trans": "fade"
+  }
+ ]
+}
