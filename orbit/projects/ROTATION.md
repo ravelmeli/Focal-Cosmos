@@ -11,3 +11,4 @@ Pour l'actualité, toujours vérifier par recherche l'état réel du fait avant 
 - neptune-short : intemporel (Short) — 2 déc. 2026. Prochain : actualité.
 - terra-short : actualité (Short) — 2 déc. 2026. Prochain : intemporel.
 - pluton-short : intemporel (Short) — 7 déc. 2026. Prochain : actualité.
+- roman-short : actualité (Short) — 7 déc. 2026. Prochain : intemporel.
