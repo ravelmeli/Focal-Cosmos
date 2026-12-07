@@ -46,6 +46,7 @@ const PRESET = {
   jupiter:{ base: '#d9b48a', pal: ['#f2dcbc', '#c08a5c', '#a86a44', '#e9cfa8', '#8c5634'], atmo: '#f5d8ae', style: 'bands', spot: '#c4552e' },
   saturn: { base: '#e2c992', pal: ['#f0dcae', '#cfb07a', '#bb9a64', '#e8d29e'], atmo: '#f3e0b0', style: 'bands', rings: true },
   neptune:{ base: '#3f66d9', pal: ['#5b82ee', '#2f4fbf', '#7aa0ff', '#2a44a8'], atmo: '#8ab4ff', style: 'bands', spot: '#1d2f80' },
+  uranus: { base: '#9fe0e6', pal: ['#b4eef2', '#8ed3da', '#c6f4f6', '#7fc4cd'], atmo: '#c8f6f8', style: 'bands' },
   earth:  { base: '#1f5fae', pal: ['#2f8a4a', '#c9a96a', '#ffffff'], atmo: '#7fc4ff', style: 'earth' },
   moon:   { base: '#9a9a96', pal: ['#bdbdb8', '#7d7d79', '#cfcfca'], atmo: '#ffffff', style: 'cratered', glow: 1.15 },
   mercury:{ base: '#8f877e', pal: ['#ada59b', '#6f6860', '#c2bab0'], atmo: '#ffffff', style: 'cratered', glow: 1.1 },
