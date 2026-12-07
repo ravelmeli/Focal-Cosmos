@@ -1,0 +1,477 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "k": 1,
+ "shots": [
+  {
+   "start": 0,
+   "end": 6.3,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 3,
+     "x": 600,
+     "y": 1500,
+     "r": 640,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "astronaut",
+     "x": 300,
+     "y": 950,
+     "s": 150,
+     "vx": 8,
+     "vy": 16,
+     "rot": 0.3
+    },
+    {
+     "type": "title",
+     "text": "ROMAN",
+     "sub": "LE TÉLESCOPE QUI OUVRE LA PORTE",
+     "tx": 80,
+     "ty": 330,
+     "t0": 0.3,
+     "dur": 2.2
+    },
+    {
+     "type": "label",
+     "text": "premières images dévoilées aujourd'hui",
+     "size": 40,
+     "x": 0.5,
+     "y": 0.17,
+     "t0": 2.8,
+     "dur": 3.2
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1,
+    "zoomTo": 1.08
+   }
+  },
+  {
+   "start": 6.3,
+   "end": 17.4,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 3,
+     "x": 540,
+     "y": 2150,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "evidence",
+     "src": "media/NHQ202608300013-2.jpg",
+     "credit": "NASA/Joel Kowsky",
+     "tag": "FALCON HEAVY · 30 AOÛT 2026",
+     "x": 0.5,
+     "y": 0.24,
+     "w": 940,
+     "h": 514,
+     "t0": 0.6,
+     "dur": 10.0,
+     "zoom": 0.05
+    },
+    {
+     "type": "big",
+     "text": "30 AOÛT 2026",
+     "size": 92,
+     "x": 0.5,
+     "y": 0.5,
+     "tone": "yellow",
+     "t0": 2.4,
+     "dur": 3.0
+    },
+    {
+     "type": "counter",
+     "label": "DISTANCE DE LA TERRE",
+     "from": 0,
+     "to": 1.5,
+     "unit": "million de km",
+     "decimals": 1,
+     "x": 0.06,
+     "y": 0.6,
+     "t0": 4.7,
+     "t1": 1.8
+    },
+    {
+     "type": "pill",
+     "text": "POINT DE LAGRANGE L2 · COMME WEBB",
+     "size": 34,
+     "x": 0.06,
+     "y": 0.72,
+     "t0": 7.7
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 17.4,
+   "end": 26.8,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 3,
+     "x": 540,
+     "y": 2150,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "stamp",
+     "text": "PAS UN 2e WEBB",
+     "tone": "red",
+     "x": 0.5,
+     "y": 0.1,
+     "rot": -0.05,
+     "size": 80,
+     "t0": 0.05,
+     "dur": 2.6
+    },
+    {
+     "type": "counter",
+     "label": "MIROIR (COMME HUBBLE)",
+     "from": 0,
+     "to": 2.4,
+     "unit": "mètres",
+     "decimals": 1,
+     "x": 0.06,
+     "y": 0.26,
+     "t0": 2.0,
+     "t1": 1.4
+    },
+    {
+     "type": "label",
+     "text": "même netteté que Hubble",
+     "size": 44,
+     "x": 0.5,
+     "y": 0.4,
+     "t0": 4.5,
+     "dur": 2.4
+    },
+    {
+     "type": "counter",
+     "label": "CHAMP DE VISION (AU MOINS)",
+     "from": 0,
+     "to": 100,
+     "unit": "× Hubble",
+     "x": 0.06,
+     "y": 0.52,
+     "t0": 6.6,
+     "t1": 1.6
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 26.8,
+   "end": 37.5,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 5,
+     "x": 540,
+     "y": 2150,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "label",
+     "text": "une seule image de Roman",
+     "size": 44,
+     "x": 0.5,
+     "y": 0.1,
+     "t0": 0.6,
+     "dur": 3.0
+    },
+    {
+     "type": "big",
+     "text": "> PLEINE LUNE",
+     "size": 110,
+     "x": 0.5,
+     "y": 0.2,
+     "tone": "yellow",
+     "t0": 2.6,
+     "dur": 3.2
+    },
+    {
+     "type": "counter",
+     "label": "CAMÉRA (SELON LES SOURCES)",
+     "from": 0,
+     "to": 300,
+     "unit": "mégapixels env.",
+     "x": 0.06,
+     "y": 0.36,
+     "t0": 4.4,
+     "t1": 1.8
+    },
+    {
+     "type": "counter",
+     "label": "BALAYAGE DU CIEL (NASA)",
+     "from": 0,
+     "to": 1000,
+     "unit": "× plus vite",
+     "x": 0.06,
+     "y": 0.5,
+     "t0": 7.0,
+     "t1": 1.8
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 37.5,
+   "end": 54.8,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 3,
+     "x": 540,
+     "y": 2150,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "label",
+     "text": "Hubble : l'univers par un trou de serrure",
+     "size": 36,
+     "x": 0.5,
+     "y": 0.1,
+     "t0": 1.5,
+     "dur": 3.0
+    },
+    {
+     "type": "big",
+     "text": "ROMAN OUVRE LA PORTE",
+     "size": 80,
+     "x": 0.5,
+     "y": 0.2,
+     "tone": "yellow",
+     "t0": 4.0,
+     "dur": 3.8
+    },
+    {
+     "type": "pill",
+     "text": "DES CENTAINES DE MILLIONS DE GALAXIES",
+     "size": 34,
+     "x": 0.06,
+     "y": 0.34,
+     "t0": 6.3
+    },
+    {
+     "type": "pill",
+     "text": "DES MILLIERS DE PLANÈTES À TROUVER",
+     "size": 34,
+     "x": 0.06,
+     "y": 0.42,
+     "t0": 8.7
+    },
+    {
+     "type": "pill",
+     "text": "L'ÉNERGIE NOIRE : ON NE SAIT PAS CE QUE C'EST",
+     "size": 32,
+     "x": 0.06,
+     "y": 0.5,
+     "t0": 11.1
+    },
+    {
+     "type": "label",
+     "text": "l'expansion de l'univers accélère",
+     "size": 40,
+     "x": 0.5,
+     "y": 0.62,
+     "tone": "yellow",
+     "t0": 13.5,
+     "dur": 3.4
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 54.8,
+   "end": 63.2,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 3,
+     "x": 540,
+     "y": 2150,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "stamp",
+     "text": "À VÉRIFIER",
+     "tone": "yellow",
+     "x": 0.5,
+     "y": 0.1,
+     "rot": -0.05,
+     "size": 90,
+     "t0": 0.1,
+     "dur": 2.6
+    },
+    {
+     "type": "evidence",
+     "src": "media/KSC-20260824-PH-SER02_0001.jpg",
+     "credit": "NASA/Sydney Rohde",
+     "tag": "ROMAN SOUS SA COIFFE · 24 AOÛT 2026",
+     "x": 0.5,
+     "y": 0.28,
+     "w": 520,
+     "h": 693,
+     "t0": 0.8,
+     "dur": 7.0,
+     "zoom": 0.04
+    },
+    {
+     "type": "pill",
+     "text": "MISE EN SERVICE EN COURS",
+     "size": 36,
+     "x": 0.06,
+     "y": 0.6,
+     "t0": 3.0
+    },
+    {
+     "type": "label",
+     "text": "pas encore en pleine opération scientifique",
+     "size": 34,
+     "x": 0.5,
+     "y": 0.68,
+     "t0": 4.4,
+     "dur": 3.6
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 63.2,
+   "end": 72.4,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 3,
+     "x": 600,
+     "y": 1500,
+     "r": 640,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "label",
+     "text": "ce qu'il faut retenir",
+     "size": 52,
+     "x": 0.5,
+     "y": 0.1,
+     "tone": "yellow",
+     "t0": 0.1,
+     "dur": 1.8
+    },
+    {
+     "type": "label",
+     "text": "Hubble : de magnifiques photos",
+     "size": 44,
+     "x": 0.5,
+     "y": 0.2,
+     "t0": 1.0,
+     "dur": 2.2
+    },
+    {
+     "type": "big",
+     "text": "ROMAN : LA CARTE",
+     "size": 96,
+     "x": 0.5,
+     "y": 0.3,
+     "tone": "yellow",
+     "t0": 3.1,
+     "dur": 3.4
+    },
+    {
+     "type": "big",
+     "text": "ABONNE-TOI",
+     "size": 150,
+     "x": 0.5,
+     "y": 0.45,
+     "tone": "red",
+     "t0": 7.1
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.1,
+    "zoomTo": 1.0
+   },
+   "trans": "fade"
+  }
+ ]
+}
