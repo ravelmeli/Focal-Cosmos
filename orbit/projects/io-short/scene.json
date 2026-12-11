@@ -1,0 +1,583 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "k": 1,
+ "shots": [
+  {
+   "start": 0,
+   "end": 9.7,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "io",
+     "seed": 6,
+     "x": 600,
+     "y": 1500,
+     "r": 640,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "astronaut",
+     "x": 300,
+     "y": 950,
+     "s": 150,
+     "vx": 8,
+     "vy": 16,
+     "rot": 0.3
+    },
+    {
+     "type": "title",
+     "text": "IO",
+     "sub": "QU'EST-CE QUI TE TUE EN PREMIER ?",
+     "tx": 80,
+     "ty": 330,
+     "t0": 0.3,
+     "dur": 2.2
+    },
+    {
+     "type": "label",
+     "text": "une lune de Jupiter",
+     "size": 46,
+     "x": 0.5,
+     "y": 0.17,
+     "t0": 2.8,
+     "dur": 2.6
+    },
+    {
+     "type": "label",
+     "text": "le sol change sous tes yeux",
+     "size": 44,
+     "x": 0.5,
+     "y": 0.24,
+     "tone": "yellow",
+     "t0": 6.4,
+     "dur": 3.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1,
+    "zoomTo": 1.08
+   }
+  },
+  {
+   "start": 9.7,
+   "end": 23.2,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "io",
+     "seed": 6,
+     "x": 540,
+     "y": 2150,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA26484.jpg",
+     "credit": "NASA/JPL · Juno",
+     "tag": "IO · JUNOCAM · HÉMISPHÈRE NORD",
+     "x": 0.5,
+     "y": 0.24,
+     "w": 940,
+     "h": 607,
+     "t0": 0.5,
+     "dur": 12.6,
+     "zoom": 0.05
+    },
+    {
+     "type": "label",
+     "text": "le monde le plus volcanique du système solaire",
+     "size": 32,
+     "x": 0.5,
+     "y": 0.46,
+     "t0": 0.7,
+     "dur": 2.6
+    },
+    {
+     "type": "counter",
+     "label": "VOLCANS ACTIFS (PLUS DE)",
+     "from": 0,
+     "to": 400,
+     "unit": "",
+     "x": 0.06,
+     "y": 0.54,
+     "t0": 3.3,
+     "t1": 1.6
+    },
+    {
+     "type": "pill",
+     "text": "SECOUÉE PAR JUPITER ET SES VOISINES",
+     "size": 34,
+     "x": 0.06,
+     "y": 0.66,
+     "t0": 5.5
+    },
+    {
+     "type": "pill",
+     "text": "CHAUFFAGE DE MARÉE",
+     "size": 40,
+     "x": 0.06,
+     "y": 0.74,
+     "tone": "yellow",
+     "t0": 10.5
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 23.2,
+   "end": 33.2,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "io",
+     "seed": 6,
+     "x": 540,
+     "y": 2150,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "stamp",
+     "text": "DANGER 1 · LA LAVE",
+     "tone": "red",
+     "x": 0.5,
+     "y": 0.08,
+     "rot": -0.05,
+     "size": 78,
+     "t0": 0.05,
+     "dur": 2.6
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA03885.jpg",
+     "credit": "NASA/JPL · Galileo",
+     "tag": "IO · RÉGION CULANN-TOHIL · GALILEO",
+     "x": 0.5,
+     "y": 0.3,
+     "w": 420,
+     "h": 651,
+     "t0": 0.8,
+     "dur": 9.0,
+     "zoom": 0.04
+    },
+    {
+     "type": "counter",
+     "label": "LAVE (DANS CERTAINS VOLCANS)",
+     "from": 0,
+     "to": 1000,
+     "unit": "°C +",
+     "x": 0.06,
+     "y": 0.58,
+     "t0": 3.2,
+     "t1": 1.4
+    },
+    {
+     "type": "counter",
+     "label": "PANACHES (ENV.)",
+     "from": 0,
+     "to": 200,
+     "unit": "km",
+     "x": 0.06,
+     "y": 0.7,
+     "t0": 6.0,
+     "t1": 1.6
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 33.2,
+   "end": 42.3,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "io",
+     "seed": 6,
+     "x": 540,
+     "y": 2150,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "stamp",
+     "text": "DANGER 2 · LE FROID",
+     "tone": "red",
+     "x": 0.5,
+     "y": 0.1,
+     "rot": -0.05,
+     "size": 78,
+     "t0": 0.05,
+     "dur": 2.6
+    },
+    {
+     "type": "counter",
+     "label": "SURFACE MOYENNE (ENV.)",
+     "from": 0,
+     "to": -130,
+     "unit": "°C",
+     "x": 0.06,
+     "y": 0.26,
+     "t0": 2.0,
+     "t1": 1.6
+    },
+    {
+     "type": "label",
+     "text": "du feu et de la glace, côte à côte",
+     "size": 40,
+     "x": 0.5,
+     "y": 0.42,
+     "tone": "yellow",
+     "t0": 6.2,
+     "dur": 2.6
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 42.3,
+   "end": 49.6,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "io",
+     "seed": 6,
+     "x": 540,
+     "y": 2150,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "stamp",
+     "text": "DANGER 3 · L'AIR",
+     "tone": "red",
+     "x": 0.5,
+     "y": 0.1,
+     "rot": -0.05,
+     "size": 78,
+     "t0": 0.05,
+     "dur": 2.4
+    },
+    {
+     "type": "pill",
+     "text": "ATMOSPHÈRE : DIOXYDE DE SOUFRE",
+     "size": 36,
+     "x": 0.06,
+     "y": 0.24,
+     "t0": 1.9
+    },
+    {
+     "type": "label",
+     "text": "presque rien · tu ne peux pas respirer",
+     "size": 38,
+     "x": 0.5,
+     "y": 0.38,
+     "tone": "yellow",
+     "t0": 4.5,
+     "dur": 2.6
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 49.6,
+   "end": 61.7,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "io",
+     "seed": 6,
+     "x": 540,
+     "y": 2150,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "stamp",
+     "text": "DANGER 4 · JUPITER",
+     "tone": "red",
+     "x": 0.5,
+     "y": 0.1,
+     "rot": -0.05,
+     "size": 78,
+     "t0": 0.05,
+     "dur": 2.4
+    },
+    {
+     "type": "pill",
+     "text": "UNE DES CEINTURES DE RADIATIONS LES PLUS INTENSES",
+     "size": 28,
+     "x": 0.06,
+     "y": 0.24,
+     "t0": 2.4
+    },
+    {
+     "type": "counter",
+     "label": "DOSE (WIKIPEDIA)",
+     "from": 0,
+     "to": 3600,
+     "unit": "rems / jour env.",
+     "x": 0.06,
+     "y": 0.36,
+     "t0": 7.0,
+     "t1": 1.8
+    },
+    {
+     "type": "label",
+     "text": "mortelle en quelques heures",
+     "size": 44,
+     "x": 0.5,
+     "y": 0.52,
+     "tone": "yellow",
+     "t0": 10.3,
+     "dur": 1.8
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 61.7,
+   "end": 67.5,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "io",
+     "seed": 6,
+     "x": 540,
+     "y": 2150,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "big",
+     "text": "VERDICT",
+     "size": 120,
+     "x": 0.5,
+     "y": 0.12,
+     "tone": "yellow",
+     "t0": 0.1,
+     "dur": 2.0
+    },
+    {
+     "type": "stamp",
+     "text": "LES RADIATIONS",
+     "tone": "red",
+     "x": 0.5,
+     "y": 0.26,
+     "rot": -0.06,
+     "size": 90,
+     "t0": 1.7,
+     "dur": 2.6
+    },
+    {
+     "type": "label",
+     "text": "bien avant la lave",
+     "size": 48,
+     "x": 0.5,
+     "y": 0.38,
+     "t0": 2.8,
+     "dur": 1.6
+    },
+    {
+     "type": "label",
+     "text": "sans que tu les voies",
+     "size": 46,
+     "x": 0.5,
+     "y": 0.46,
+     "tone": "yellow",
+     "t0": 3.9,
+     "dur": 1.8
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 67.5,
+   "end": 73.4,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "io",
+     "seed": 6,
+     "x": 540,
+     "y": 2150,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "stamp",
+     "text": "À VÉRIFIER",
+     "tone": "yellow",
+     "x": 0.5,
+     "y": 0.1,
+     "rot": -0.05,
+     "size": 90,
+     "t0": 0.1,
+     "dur": 2.6
+    },
+    {
+     "type": "pill",
+     "text": "CHIFFRE DE RADIATION : UNE SEULE SOURCE",
+     "size": 30,
+     "x": 0.06,
+     "y": 0.24,
+     "t0": 1.7
+    },
+    {
+     "type": "pill",
+     "text": "HAUTEUR DES PANACHES : VARIABLE",
+     "size": 34,
+     "x": 0.06,
+     "y": 0.32,
+     "t0": 3.7
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 73.4,
+   "end": 80.9,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "io",
+     "seed": 6,
+     "x": 600,
+     "y": 1500,
+     "r": 640,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "label",
+     "text": "ce qu'il faut retenir",
+     "size": 52,
+     "x": 0.5,
+     "y": 0.1,
+     "tone": "yellow",
+     "t0": 0.1,
+     "dur": 1.8
+    },
+    {
+     "type": "big",
+     "text": "LE PLUS GRAND DANGER",
+     "size": 84,
+     "x": 0.5,
+     "y": 0.2,
+     "tone": "yellow",
+     "t0": 1.2,
+     "dur": 2.4
+    },
+    {
+     "type": "big",
+     "text": "EST INVISIBLE",
+     "size": 96,
+     "x": 0.5,
+     "y": 0.28,
+     "tone": "yellow",
+     "t0": 2.2,
+     "dur": 1.8
+    },
+    {
+     "type": "big",
+     "text": "ABONNE-TOI",
+     "size": 150,
+     "x": 0.5,
+     "y": 0.44,
+     "tone": "red",
+     "t0": 5.6
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.1,
+    "zoomTo": 1.0
+   },
+   "trans": "fade"
+  }
+ ]
+}

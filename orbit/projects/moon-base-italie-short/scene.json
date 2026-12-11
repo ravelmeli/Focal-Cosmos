@@ -1,0 +1,545 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "k": 1,
+ "shots": [
+  {
+   "start": 0,
+   "end": 4.9,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 9,
+     "x": 600,
+     "y": 1500,
+     "r": 640,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "astronaut",
+     "x": 300,
+     "y": 950,
+     "s": 150,
+     "vx": 8,
+     "vy": 16,
+     "rot": 0.3
+    },
+    {
+     "type": "title",
+     "text": "MOON BASE",
+     "sub": "LE PREMIER HABITAT SERA ITALIEN",
+     "tx": 80,
+     "ty": 330,
+     "t0": 0.3,
+     "dur": 2.2
+    },
+    {
+     "type": "label",
+     "text": "sur la Lune",
+     "size": 46,
+     "x": 0.5,
+     "y": 0.17,
+     "t0": 2.8,
+     "dur": 2.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1,
+    "zoomTo": 1.08
+   }
+  },
+  {
+   "start": 4.9,
+   "end": 17.9,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 9,
+     "x": 540,
+     "y": 2150,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "evidence",
+     "src": "media/NHQ202612080001.jpg",
+     "credit": "NASA/Aubrey Gemignani",
+     "tag": "SIGNATURE · 8 DÉC. 2026 · AMBASSADE D'ITALIE",
+     "x": 0.5,
+     "y": 0.24,
+     "w": 940,
+     "h": 587,
+     "t0": 0.5,
+     "dur": 12.2,
+     "zoom": 0.05
+    },
+    {
+     "type": "big",
+     "text": "8 DÉC. 2026",
+     "size": 96,
+     "x": 0.5,
+     "y": 0.46,
+     "tone": "yellow",
+     "t0": 0.7,
+     "dur": 3.4
+    },
+    {
+     "type": "pill",
+     "text": "JARED ISAACMAN · NASA",
+     "size": 36,
+     "x": 0.06,
+     "y": 0.56,
+     "t0": 3.7
+    },
+    {
+     "type": "pill",
+     "text": "MARIO COSPITO · ASI",
+     "size": 36,
+     "x": 0.06,
+     "y": 0.64,
+     "t0": 7.1
+    },
+    {
+     "type": "label",
+     "text": "à l'ambassade d'Italie, Washington",
+     "size": 38,
+     "x": 0.5,
+     "y": 0.76,
+     "tone": "yellow",
+     "t0": 9.9,
+     "dur": 2.8
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 17.9,
+   "end": 31.6,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 9,
+     "x": 540,
+     "y": 2150,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "label",
+     "text": "Moon Base : la base lunaire de la NASA",
+     "size": 38,
+     "x": 0.5,
+     "y": 0.1,
+     "t0": 0.4,
+     "dur": 3.6
+    },
+    {
+     "type": "pill",
+     "text": "PRÈS DU PÔLE SUD DE LA LUNE",
+     "size": 38,
+     "x": 0.06,
+     "y": 0.22,
+     "t0": 4.3
+    },
+    {
+     "type": "big",
+     "text": "MPH",
+     "size": 160,
+     "x": 0.5,
+     "y": 0.38,
+     "tone": "yellow",
+     "t0": 11.1,
+     "dur": 2.4
+    },
+    {
+     "type": "label",
+     "text": "Multi-Purpose Habitation",
+     "size": 44,
+     "x": 0.5,
+     "y": 0.3,
+     "t0": 9.3,
+     "dur": 4.0
+    },
+    {
+     "type": "label",
+     "text": "sa première pièce maîtresse",
+     "size": 40,
+     "x": 0.5,
+     "y": 0.48,
+     "tone": "yellow",
+     "t0": 6.7,
+     "dur": 2.4
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 31.6,
+   "end": 40.4,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 9,
+     "x": 540,
+     "y": 2150,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "stamp",
+     "text": "LE PARTAGE",
+     "tone": "green",
+     "x": 0.5,
+     "y": 0.08,
+     "rot": -0.05,
+     "size": 80,
+     "t0": 0.05,
+     "dur": 2.4
+    },
+    {
+     "type": "evidence",
+     "src": "media/NHQ202612080003.jpg",
+     "credit": "NASA/Aubrey Gemignani",
+     "tag": "POIGNÉE DE MAIN · 8 DÉC. 2026",
+     "x": 0.5,
+     "y": 0.27,
+     "w": 840,
+     "h": 547,
+     "t0": 0.4,
+     "dur": 8.2,
+     "zoom": 0.04
+    },
+    {
+     "type": "pill",
+     "text": "ITALIE : CONÇOIT ET FABRIQUE",
+     "size": 34,
+     "x": 0.06,
+     "y": 0.52,
+     "t0": 2.1
+    },
+    {
+     "type": "pill",
+     "text": "NASA : INTÈGRE, LANCE, DÉPOSE",
+     "size": 34,
+     "x": 0.06,
+     "y": 0.6,
+     "t0": 4.6
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 40.4,
+   "end": 54.3,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 9,
+     "x": 540,
+     "y": 2150,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "counter",
+     "label": "SÉJOUR POSSIBLE (UNIVERSE TODAY)",
+     "from": 0,
+     "to": 30,
+     "unit": "jours",
+     "x": 0.06,
+     "y": 0.14,
+     "t0": 3.2,
+     "t1": 1.4
+    },
+    {
+     "type": "pill",
+     "text": "SORTIES PLUS LONGUES ET PLUS LOINTAINES",
+     "size": 32,
+     "x": 0.06,
+     "y": 0.28,
+     "t0": 5.2
+    },
+    {
+     "type": "counter",
+     "label": "EN ÉCHANGE POUR L'ITALIE",
+     "from": 0,
+     "to": 2,
+     "unit": "vols d'astronautes",
+     "x": 0.06,
+     "y": 0.4,
+     "t0": 9.4,
+     "t1": 1.0
+    },
+    {
+     "type": "label",
+     "text": "sans date fixée",
+     "size": 48,
+     "x": 0.5,
+     "y": 0.55,
+     "tone": "yellow",
+     "t0": 12.0,
+     "dur": 1.8
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 54.3,
+   "end": 63.8,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 9,
+     "x": 540,
+     "y": 2150,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "label",
+     "text": "pas une idée de dernière minute",
+     "size": 42,
+     "x": 0.5,
+     "y": 0.1,
+     "t0": 0.5,
+     "dur": 2.6
+    },
+    {
+     "type": "big",
+     "text": "DÈS 2023",
+     "size": 130,
+     "x": 0.5,
+     "y": 0.22,
+     "tone": "yellow",
+     "t0": 2.5,
+     "dur": 3.6
+    },
+    {
+     "type": "pill",
+     "text": "ASI + THALES ALENIA SPACE ITALIA",
+     "size": 34,
+     "x": 0.06,
+     "y": 0.36,
+     "t0": 4.1
+    },
+    {
+     "type": "label",
+     "text": "premiers travaux sur ce module",
+     "size": 42,
+     "x": 0.5,
+     "y": 0.48,
+     "t0": 6.7,
+     "dur": 2.6
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 63.8,
+   "end": 72.9,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 9,
+     "x": 540,
+     "y": 2150,
+     "r": 900,
+     "light": -1.6,
+     "spin": 0.02
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "stamp",
+     "text": "À VÉRIFIER",
+     "tone": "yellow",
+     "x": 0.5,
+     "y": 0.1,
+     "rot": -0.05,
+     "size": 90,
+     "t0": 0.1,
+     "dur": 2.6
+    },
+    {
+     "type": "pill",
+     "text": "AUCUN CALENDRIER ANNONCÉ",
+     "size": 36,
+     "x": 0.06,
+     "y": 0.24,
+     "t0": 1.8
+    },
+    {
+     "type": "pill",
+     "text": "PAS DE DATE DE LANCEMENT",
+     "size": 36,
+     "x": 0.06,
+     "y": 0.32,
+     "t0": 3.6
+    },
+    {
+     "type": "pill",
+     "text": "PAS D'ÉQUIPAGE DÉSIGNÉ",
+     "size": 36,
+     "x": 0.06,
+     "y": 0.4,
+     "t0": 5.0
+    },
+    {
+     "type": "pill",
+     "text": "PLANNINGS À DÉFINIR",
+     "size": 36,
+     "x": 0.06,
+     "y": 0.48,
+     "t0": 6.4
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 72.9,
+   "end": 82.79,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "moon",
+     "seed": 9,
+     "x": 600,
+     "y": 1500,
+     "r": 640,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "sun",
+     "x": 90,
+     "y": 1780,
+     "r": 18
+    },
+    {
+     "type": "label",
+     "text": "ce qu'il faut retenir",
+     "size": 52,
+     "x": 0.5,
+     "y": 0.1,
+     "tone": "yellow",
+     "t0": 0.1,
+     "dur": 1.8
+    },
+    {
+     "type": "label",
+     "text": "sur la Lune, la première maison",
+     "size": 42,
+     "x": 0.5,
+     "y": 0.2,
+     "t0": 0.9,
+     "dur": 3.0
+    },
+    {
+     "type": "big",
+     "text": "SERA ITALIENNE",
+     "size": 96,
+     "x": 0.5,
+     "y": 0.3,
+     "tone": "yellow",
+     "t0": 3.9,
+     "dur": 2.8
+    },
+    {
+     "type": "label",
+     "text": "(la NASA la lance)",
+     "size": 40,
+     "x": 0.5,
+     "y": 0.38,
+     "t0": 4.9,
+     "dur": 2.2
+    },
+    {
+     "type": "big",
+     "text": "ABONNE-TOI",
+     "size": 150,
+     "x": 0.5,
+     "y": 0.5,
+     "tone": "red",
+     "t0": 7.7
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.1,
+    "zoomTo": 1.0
+   },
+   "trans": "fade"
+  }
+ ]
+}
