@@ -14,3 +14,4 @@ Pour l'actualité, toujours vérifier par recherche l'état réel du fait avant 
 - roman-short : actualité (Short) — 7 déc. 2026. Prochain : intemporel.
 - uranus-short : intemporel (Short) — 7 déc. 2026. Prochain : actualité.
 - euclid-comete-short : actualité (Short) — 11 déc. 2026. Prochain : intemporel.
+- soleil-short : intemporel (Short) — 11 déc. 2026. Prochain : actualité.
