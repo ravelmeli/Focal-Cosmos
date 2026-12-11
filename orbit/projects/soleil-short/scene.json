@@ -1,0 +1,552 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "k": 1,
+ "shots": [
+  {
+   "start": 0,
+   "end": 6.1,
+   "els": [
+    {
+     "type": "sun",
+     "x": 600,
+     "y": 1650,
+     "r": 560,
+     "surface": true
+    },
+    {
+     "type": "astronaut",
+     "x": 300,
+     "y": 1000,
+     "s": 150,
+     "vx": 8,
+     "vy": 16,
+     "rot": 0.3
+    },
+    {
+     "type": "title",
+     "text": "LE SOLEIL",
+     "sub": "QU'EST-CE QUI TE TUE EN PREMIER ?",
+     "tx": 80,
+     "ty": 330,
+     "t0": 0.3,
+     "dur": 2.2
+    },
+    {
+     "type": "label",
+     "text": "tu te laisses tomber vers lui",
+     "size": 44,
+     "x": 0.5,
+     "y": 0.17,
+     "t0": 2.8,
+     "dur": 3.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1,
+    "zoomTo": 1.08
+   }
+  },
+  {
+   "start": 6.1,
+   "end": 13.9,
+   "els": [
+    {
+     "type": "sun",
+     "x": 540,
+     "y": 2250,
+     "r": 800,
+     "surface": true
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA26681.jpg",
+     "credit": "NASA/SDO",
+     "tag": "LE SOLEIL · SDO · 10 SEPT. 2025",
+     "x": 0.5,
+     "y": 0.27,
+     "w": 600,
+     "h": 600,
+     "t0": 0.4,
+     "dur": 7.2,
+     "zoom": 0.05
+    },
+    {
+     "type": "pill",
+     "text": "PAS DE SOL : UNE BOULE DE GAZ",
+     "size": 36,
+     "x": 0.06,
+     "y": 0.52,
+     "t0": 1.3
+    },
+    {
+     "type": "counter",
+     "label": "LA LUMIÈRE MET",
+     "from": 0,
+     "to": 8,
+     "unit": "minutes env.",
+     "x": 0.06,
+     "y": 0.6,
+     "t0": 3.3,
+     "t1": 1.4
+    },
+    {
+     "type": "label",
+     "text": "toi, tu fonces dessus",
+     "size": 46,
+     "x": 0.5,
+     "y": 0.74,
+     "tone": "yellow",
+     "t0": 5.7,
+     "dur": 2.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 13.9,
+   "end": 25.4,
+   "els": [
+    {
+     "type": "sun",
+     "x": 540,
+     "y": 2250,
+     "r": 800,
+     "surface": true
+    },
+    {
+     "type": "stamp",
+     "text": "DANGER 1 · LA COURONNE",
+     "tone": "red",
+     "x": 0.5,
+     "y": 0.07,
+     "rot": -0.05,
+     "size": 70,
+     "t0": 0.05,
+     "dur": 3.0
+    },
+    {
+     "type": "evidence",
+     "src": "media/GSFC_20171208_Archive_e002054.jpg",
+     "credit": "NASA/GSFC",
+     "tag": "COURONNE SOLAIRE · ÉCLIPSE 2010 + IMAGES NASA",
+     "x": 0.5,
+     "y": 0.27,
+     "w": 640,
+     "h": 584,
+     "t0": 2.1,
+     "dur": 9.0,
+     "zoom": 0.04
+    },
+    {
+     "type": "counter",
+     "label": "TEMPÉRATURE (ENV.)",
+     "from": 0,
+     "to": 1000000,
+     "unit": "°C",
+     "x": 0.06,
+     "y": 0.52,
+     "t0": 5.1,
+     "t1": 1.6
+    },
+    {
+     "type": "label",
+     "text": "plus chaude que la surface elle-même",
+     "size": 36,
+     "x": 0.5,
+     "y": 0.64,
+     "tone": "yellow",
+     "t0": 7.1,
+     "dur": 2.4
+    },
+    {
+     "type": "label",
+     "text": "on cherche encore pourquoi",
+     "size": 40,
+     "x": 0.5,
+     "y": 0.7,
+     "t0": 9.3,
+     "dur": 2.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 25.4,
+   "end": 32.3,
+   "els": [
+    {
+     "type": "sun",
+     "x": 540,
+     "y": 2250,
+     "r": 800,
+     "surface": true
+    },
+    {
+     "type": "stamp",
+     "text": "DANGER 2 · LA SURFACE",
+     "tone": "red",
+     "x": 0.5,
+     "y": 0.1,
+     "rot": -0.05,
+     "size": 74,
+     "t0": 0.05,
+     "dur": 2.6
+    },
+    {
+     "type": "counter",
+     "label": "SURFACE (ENV.)",
+     "from": 0,
+     "to": 5500,
+     "unit": "°C",
+     "x": 0.06,
+     "y": 0.26,
+     "t0": 1.6,
+     "t1": 1.6
+    },
+    {
+     "type": "label",
+     "text": "aucun matériau n'y survit",
+     "size": 44,
+     "x": 0.5,
+     "y": 0.42,
+     "tone": "yellow",
+     "t0": 4.6,
+     "dur": 2.2
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 32.3,
+   "end": 42.0,
+   "els": [
+    {
+     "type": "sun",
+     "x": 540,
+     "y": 2250,
+     "r": 800,
+     "surface": true
+    },
+    {
+     "type": "stamp",
+     "text": "DANGER 3 · L'INVISIBLE",
+     "tone": "red",
+     "x": 0.5,
+     "y": 0.07,
+     "rot": -0.05,
+     "size": 70,
+     "t0": 0.05,
+     "dur": 2.6
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA21958.jpg",
+     "credit": "NASA/SDO",
+     "tag": "ÉRUPTION SOLAIRE X8 · 10 SEPT. 2017",
+     "x": 0.5,
+     "y": 0.26,
+     "w": 700,
+     "h": 622,
+     "t0": 0.9,
+     "dur": 8.4,
+     "zoom": 0.04
+    },
+    {
+     "type": "pill",
+     "text": "RAYONNEMENT · PARTICULES · ÉRUPTIONS",
+     "size": 32,
+     "x": 0.06,
+     "y": 0.5,
+     "t0": 2.7
+    },
+    {
+     "type": "label",
+     "text": "bien plus que de la lumière",
+     "size": 44,
+     "x": 0.5,
+     "y": 0.6,
+     "tone": "yellow",
+     "t0": 6.1,
+     "dur": 3.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 42.0,
+   "end": 46.7,
+   "els": [
+    {
+     "type": "sun",
+     "x": 540,
+     "y": 2250,
+     "r": 800,
+     "surface": true
+    },
+    {
+     "type": "label",
+     "text": "au cœur du Soleil",
+     "size": 48,
+     "x": 0.5,
+     "y": 0.1,
+     "t0": 0.1,
+     "dur": 2.0
+    },
+    {
+     "type": "counter",
+     "label": "CŒUR (PLUS DE)",
+     "from": 0,
+     "to": 15000000,
+     "unit": "°C",
+     "x": 0.06,
+     "y": 0.22,
+     "t0": 1.0,
+     "t1": 1.6
+    },
+    {
+     "type": "pill",
+     "text": "LA FUSION FABRIQUE L'ÉNERGIE",
+     "size": 34,
+     "x": 0.06,
+     "y": 0.34,
+     "t0": 2.9
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 46.7,
+   "end": 60.0,
+   "els": [
+    {
+     "type": "sun",
+     "x": 540,
+     "y": 2250,
+     "r": 800,
+     "surface": true
+    },
+    {
+     "type": "pill",
+     "text": "SEUL OBJET À S'EN APPROCHER",
+     "size": 36,
+     "x": 0.06,
+     "y": 0.1,
+     "t0": 0.3
+    },
+    {
+     "type": "big",
+     "text": "PARKER SOLAR PROBE",
+     "size": 76,
+     "x": 0.5,
+     "y": 0.2,
+     "tone": "yellow",
+     "t0": 1.8,
+     "dur": 3.0
+    },
+    {
+     "type": "counter",
+     "label": "VITESSE (NASA)",
+     "from": 0,
+     "to": 692000,
+     "unit": "km/h",
+     "x": 0.06,
+     "y": 0.32,
+     "t0": 4.2,
+     "t1": 1.8
+    },
+    {
+     "type": "counter",
+     "label": "BOUCLIER THERMIQUE (ENV.)",
+     "from": 0,
+     "to": 1400,
+     "unit": "°C",
+     "x": 0.06,
+     "y": 0.46,
+     "t0": 11.1,
+     "t1": 1.2
+    },
+    {
+     "type": "label",
+     "text": "l'intérieur reste supportable",
+     "size": 40,
+     "x": 0.5,
+     "y": 0.6,
+     "t0": 7.5,
+     "dur": 3.4
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 60.0,
+   "end": 66.6,
+   "els": [
+    {
+     "type": "sun",
+     "x": 540,
+     "y": 2250,
+     "r": 800,
+     "surface": true
+    },
+    {
+     "type": "big",
+     "text": "VERDICT",
+     "size": 120,
+     "x": 0.5,
+     "y": 0.12,
+     "tone": "yellow",
+     "t0": 0.1,
+     "dur": 2.0
+    },
+    {
+     "type": "stamp",
+     "text": "LA COURONNE",
+     "tone": "red",
+     "x": 0.5,
+     "y": 0.26,
+     "rot": -0.06,
+     "size": 100,
+     "t0": 2.0,
+     "dur": 2.6
+    },
+    {
+     "type": "label",
+     "text": "bien avant la surface",
+     "size": 48,
+     "x": 0.5,
+     "y": 0.38,
+     "tone": "yellow",
+     "t0": 3.4,
+     "dur": 2.6
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 66.6,
+   "end": 73.2,
+   "els": [
+    {
+     "type": "sun",
+     "x": 540,
+     "y": 2250,
+     "r": 800,
+     "surface": true
+    },
+    {
+     "type": "stamp",
+     "text": "À VÉRIFIER",
+     "tone": "yellow",
+     "x": 0.5,
+     "y": 0.1,
+     "rot": -0.05,
+     "size": 90,
+     "t0": 0.1,
+     "dur": 2.6
+    },
+    {
+     "type": "pill",
+     "text": "1 MILLION DE °C = GAZ TRÈS PEU DENSES",
+     "size": 32,
+     "x": 0.06,
+     "y": 0.24,
+     "t0": 1.8
+    },
+    {
+     "type": "label",
+     "text": "ce n'est pas comme plonger dans un four",
+     "size": 36,
+     "x": 0.5,
+     "y": 0.36,
+     "tone": "yellow",
+     "t0": 4.8,
+     "dur": 1.8
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 73.2,
+   "end": 81.56,
+   "els": [
+    {
+     "type": "sun",
+     "x": 600,
+     "y": 1650,
+     "r": 560,
+     "surface": true
+    },
+    {
+     "type": "label",
+     "text": "ce qu'il faut retenir",
+     "size": 52,
+     "x": 0.5,
+     "y": 0.1,
+     "tone": "yellow",
+     "t0": 0.1,
+     "dur": 1.8
+    },
+    {
+     "type": "big",
+     "text": "PLUS CHAUD EN HAUT",
+     "size": 84,
+     "x": 0.5,
+     "y": 0.2,
+     "tone": "yellow",
+     "t0": 1.2,
+     "dur": 2.4
+    },
+    {
+     "type": "big",
+     "text": "QU'EN BAS",
+     "size": 96,
+     "x": 0.5,
+     "y": 0.28,
+     "tone": "yellow",
+     "t0": 2.0,
+     "dur": 1.8
+    },
+    {
+     "type": "big",
+     "text": "ABONNE-TOI",
+     "size": 150,
+     "x": 0.5,
+     "y": 0.44,
+     "tone": "red",
+     "t0": 6.4
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.1,
+    "zoomTo": 1.0
+   },
+   "trans": "fade"
+  }
+ ]
+}
