@@ -19,3 +19,5 @@ Pour l'actualité, toujours vérifier par recherche l'état réel du fait avant 
 - io-short : intemporel (Short) — déc. 2026. Prochain : actualité.
 - storm58-exolunes-short : actualité (Short) — 12 déc. 2026. Prochain : intemporel.
 - titan-short : intemporel (Short) — script prêt depuis le 2 déc., repris le 12 déc. Prochain : actualité.
+- voyager1-silence-short : actualité (Short) — 12 déc. 2026. Prochain : intemporel.
+- triton-short : intemporel (Short) — 12 déc. 2026. Prochain : actualité.
