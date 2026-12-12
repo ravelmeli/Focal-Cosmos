@@ -17,3 +17,5 @@ Pour l'actualité, toujours vérifier par recherche l'état réel du fait avant 
 - soleil-short : intemporel (Short) — 11 déc. 2026. Prochain : actualité.
 - moon-base-italie-short : actualité (Short) — déc. 2026. Prochain : intemporel.
 - io-short : intemporel (Short) — déc. 2026. Prochain : actualité.
+- storm58-exolunes-short : actualité (Short) — 12 déc. 2026. Prochain : intemporel.
+- titan-short : intemporel (Short) — script prêt depuis le 2 déc., repris le 12 déc. Prochain : actualité.
