@@ -21,3 +21,4 @@ Pour l'actualité, toujours vérifier par recherche l'état réel du fait avant 
 - titan-short : intemporel (Short) — script prêt depuis le 2 déc., repris le 12 déc. Prochain : actualité.
 - voyager1-silence-short : actualité (Short) — 12 déc. 2026. Prochain : intemporel.
 - triton-short : intemporel (Short) — 12 déc. 2026. Prochain : actualité.
+- plato-long : actualité (long) — 13 déc. 2026. Prochain : intemporel.

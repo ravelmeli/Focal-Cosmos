@@ -1,0 +1,51 @@
+Depuis trente ans, on a trouvé plus de six mille planètes autour d'autres étoiles. Donc on a forcément déjà trouvé une seconde Terre. Faux, ou plutôt : pas vraiment. Parce que parmi toutes ces planètes, presque aucune n'est vraiment comme la nôtre. Et pour la trouver, l'Europe prépare une machine avec vingt-six yeux.
+
+Dans cette vidéo, on va comprendre pourquoi trouver une vraie jumelle de la Terre est si difficile, comment le télescope PLATO de l'Agence spatiale européenne compte s'y prendre, et où il en est, aujourd'hui, avant son lancement. Avec les vrais chiffres de l'ESA, de la NASA et des missions précédentes. Et à la fin, je te dirai ce que PLATO ne pourra pas faire.
+
+Mais d'abord, une règle. Retiens cette phrase : trouver une planète, ce n'est pas la même chose que trouver une Terre. On y reviendra.
+
+Commençons par le début. Le six octobre mille neuf cent quatre-vingt-quinze, deux astronomes suisses, Michel Mayor et Didier Queloz, annoncent la découverte d'une planète autour d'une étoile semblable au Soleil. Elle s'appelle cinquante et un Pégase b. C'est une géante de gaz collée à son étoile, qui fait le tour de celle-ci en quatre jours seulement. Ce n'était pas la toute première planète hors du système solaire, des planètes avaient déjà été repérées autour d'étoiles mortes, des pulsars. Mais c'était la première autour d'une étoile comme la nôtre. Et en deux mille dix-neuf, ils en ont reçu le prix Nobel de physique.
+
+Depuis, la liste s'est allongée à toute vitesse. En septembre deux mille vingt-cinq, la NASA a annoncé que le cap des six mille planètes confirmées était franchi. Et l'archive de la NASA affichait six mille quatre cent quarante-cinq planètes en octobre deux mille vingt-six. Elle continue de grossir chaque semaine.
+
+Alors pourquoi je dis qu'on n'a pas trouvé de seconde Terre ? Parce que la plupart de ces planètes sont faciles à repérer, justement parce qu'elles sont extrêmes. Des géantes énormes. Des mondes collés à leur étoile, brûlants. Ce que les astronomes cherchent, c'est autre chose : une planète de la taille de la Terre, qui tourne autour d'une étoile comme le Soleil, à la bonne distance pour que de l'eau liquide puisse exister à sa surface. Les astronomes appellent cette zone la zone habitable. Et ça, c'est le plus difficile de tous les cas.
+
+Pourquoi ? Voyons comment on repère une planète.
+
+La méthode principale s'appelle le transit. Une planète passe devant son étoile, vue depuis nous, et elle en cache une toute petite partie. La lumière baisse très légèrement, puis remonte. C'est tout. Si ça se répète à intervalles réguliers, c'est qu'une planète est en orbite.
+
+Maintenant, imagine un observateur lointain qui regarderait le Soleil. La Terre, en passant devant, cacherait environ huit millièmes de pour cent de sa lumière. C'est un chiffre approximatif que je n'ai pas pu vérifier à la source, mais l'ordre de grandeur est celui-là : presque rien. Et ce petit passage n'arrive qu'une fois par an. Pour être sûr qu'il est réel, il faut en voir plusieurs. Autrement dit, il faut regarder la même étoile, sans interruption, pendant des années, avec une précision extrême.
+
+C'est exactement ce qu'a fait le télescope Kepler de la NASA. Lancé le six mars deux mille neuf, il a observé plus de cinq cent mille étoiles, d'après Wikipédia, et conduit à la découverte de plus de deux mille six cents planètes, selon une page de la NASA. C'est énorme. Mais Kepler regardait une petite zone du ciel, avec beaucoup d'étoiles faibles, donc lointaines. Pour ces étoiles-là, mesurer la masse de la planète ou étudier son atmosphère depuis la Terre devient presque impossible.
+
+Ensuite est venu TESS, lancé par la NASA le dix-huit avril deux mille dix-huit. Il utilise la même technique, mais sur des étoiles brillantes et proches. Une très bonne idée. Mais TESS ne regarde pas chaque morceau du ciel assez longtemps pour attraper un transit annuel comme celui de la Terre. Il est plus efficace pour les planètes qui tournent vite.
+
+Il manquait donc un télescope qui fasse les deux : regarder des étoiles brillantes, comme le Soleil, et les regarder très longtemps. Voilà le travail de PLATO.
+
+PLATO, c'est une mission de l'ESA, sélectionnée en deux mille quatorze. Son nom veut dire planetary transits and oscillations of stars. Transits de planètes, et oscillations d'étoiles. Retiens ces deux mots, parce que c'est là que la mission devient vraiment originale.
+
+Voyons la machine. Elle porte vingt-six caméras. Vingt-quatre caméras normales, qui lisent leur image toutes les vingt-cinq secondes, et deux caméras rapides, qui la lisent toutes les deux secondes et demie. Les vingt-quatre normales sont rangées en quatre groupes de six. Chaque caméra a un diamètre de pupille de cent vingt millimètres et un champ de mille cent degrés carrés. Mises ensemble, elles couvrent environ deux mille deux cent cinquante degrés carrés du ciel en même temps. À titre de comparaison, c'est une zone gigantesque, des milliers de fois la taille de la pleine Lune.
+
+La sonde pèse environ deux mille cinq cents kilos au lancement. Une fois repliée, elle mesure à peu près trois mètres et demi sur trois mètres et demi. Une fois déployée, ses panneaux solaires s'étendent sur environ neuf mètres, et elle produit environ trois mille watts. Le maître d'œuvre est l'entreprise allemande OHB.
+
+Où va-t-elle se placer ? Au point de Lagrange L2, derrière la Terre, du côté opposé au Soleil. C'est la même région que le télescope spatial James Webb. Pourquoi là ? Parce que c'est un endroit stable et calme, où la Terre et le Soleil restent du même côté, ce qui permet de regarder les étoiles de façon continue. Le trajet jusque-là prend environ trente jours.
+
+Et combien de temps va-t-elle observer ? Là, il y a un détail à signaler : l'ESA parle d'une mission de quatre ans et demi, et d'une capacité à fonctionner jusqu'à huit ans et demi. Une autre page parle de quatre ans d'opérations scientifiques après trois mois de mise en service. Ces chiffres ne se contredisent pas vraiment, mais ils ne sont pas présentés pareil. Je te dis donc : environ quatre à cinq ans prévus, et jusqu'à huit ans et demi possibles.
+
+Maintenant, la partie la plus étonnante. Les oscillations d'étoiles. Les étoiles ne sont pas immobiles. Elles vibrent, comme une cloche, à cause d'ondes qui se propagent à l'intérieur. En mesurant ces minuscules variations de luminosité, on peut deviner la taille de l'étoile, sa masse, et surtout son âge. Cette science s'appelle l'astérosismologie.
+
+Et pourquoi c'est crucial ? Parce que l'âge d'une planète est celui de son étoile. Si PLATO trouve une planète de la taille de la Terre autour d'une étoile âgée de quelques milliards d'années, c'est un monde qui a eu le temps de se transformer. Trouver une planète est une chose. Savoir quel âge elle a, c'en est une autre.
+
+Autre point important : PLATO ne mesure que la taille de la planète, par le transit. Pour connaître sa masse, il faut des télescopes au sol, qui mesurent le léger balancement de l'étoile. Taille plus masse, ça donne la densité, donc la nature du monde : rocheux, gazeux, aquatique. Et pour étudier l'atmosphère, il faudra d'autres instruments. L'ESA cite notamment James Webb et le futur très grand télescope européen.
+
+Alors, où en est la mission, aujourd'hui ? D'après la page de suivi de l'ESA, mise à jour le vingt-deux octobre deux mille vingt-six, le satellite a passé ses essais mécaniques fin deux mille vingt-cinq, puis ses essais d'environnement en juillet deux mille vingt-six, au centre technique de l'ESA aux Pays-Bas. Le transfert vers la base de Kourou, en Guyane, est prévu entre décembre deux mille vingt-six et janvier deux mille vingt-sept. Et le lancement est annoncé pour avril deux mille vingt-sept.
+
+Attention, à vérifier. Ce calendrier a déjà bougé. Il y a un an, la mission était annoncée pour fin deux mille vingt-six, et une autre page de l'ESA parlait d'une fenêtre de janvier à mars deux mille vingt-sept. Retiens donc : début deux mille vingt-sept, probablement avril, d'après la page la plus récente que j'ai pu lire. Et le lanceur prévu, Ariane 6 depuis Kourou, vient d'annonces plus anciennes, que cette page ne reprend pas. Autre chiffre à vérifier : on lit que PLATO surveillera environ deux cent mille étoiles. Je n'ai pas pu le recouper sur une page de l'ESA, alors prends-le comme un ordre de grandeur.
+
+Et surtout, soyons honnêtes sur ce que PLATO ne fera pas. Il ne prendra pas de photo d'une planète. Il ne dira pas s'il y a de la vie. Il ne trouvera même pas à coup sûr une jumelle de la Terre : ça dépendra de ce qui existe réellement autour des étoiles qu'il regarde. Ce qu'il fera, c'est dresser un catalogue de planètes de petite taille, dont on connaîtra la taille, la masse, et l'âge. Un catalogue de candidats, bien mesurés, pour les télescopes qui suivront.
+
+Résumons. PLATO, c'est vingt-six caméras, un champ de plus de deux mille degrés carrés, une position derrière la Terre, et plusieurs années de regard continu. Son but : repérer des planètes de la taille de la Terre autour d'étoiles comme le Soleil, et connaître leur âge grâce aux oscillations de leur étoile.
+
+Voilà la vérité. On n'a pas encore trouvé de seconde Terre. Mais on sait enfin comment la chercher correctement : longtemps, sur des étoiles brillantes, et avec leur âge en prime.
+
+Maintenant, c'est ton tour. Si PLATO trouvait une planète de la taille de la Terre autour d'une étoile comme le Soleil, qu'est-ce que tu voudrais savoir en premier ? Dis-le en commentaire. Et si tu veux la prochaine descente dans l'espace, abonne-toi à Focal Cosmos.
