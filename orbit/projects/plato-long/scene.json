@@ -1,0 +1,2116 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "fps": 30,
+ "shots": [
+  {
+   "start": 0,
+   "end": 20.6,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1450,
+     "y": 600,
+     "r": 300,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "astronaut",
+     "x": 700,
+     "y": 700,
+     "s": 70,
+     "vx": 12,
+     "rot": 0.3
+    },
+    {
+     "type": "title",
+     "text": "PLATO",
+     "sub": "LA CHASSE À LA SECONDE TERRE",
+     "dur": 4.4,
+     "t0": 0.3
+    },
+    {
+     "type": "counter",
+     "label": "PLANÈTES CONFIRMÉES",
+     "from": 0,
+     "to": 6000,
+     "unit": "+",
+     "x": 0.04,
+     "y": 0.45,
+     "t1": 3.0,
+     "decimals": 0,
+     "t0": 1.6
+    },
+    {
+     "type": "stamp",
+     "text": "PAS VRAIMENT",
+     "x": 0.3,
+     "y": 0.75,
+     "size": 70,
+     "rot": -0.05,
+     "dur": 3.0,
+     "tone": "red",
+     "t0": 8.7
+    },
+    {
+     "type": "big",
+     "text": "26 YEUX",
+     "size": 110,
+     "x": 0.4,
+     "y": 0.3,
+     "tone": "yellow",
+     "dur": 4.4,
+     "t0": 15.9
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1,
+    "zoomTo": 1.1,
+    "fx": 0.65
+   }
+  },
+  {
+   "start": 20.6,
+   "end": 40.6,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1550,
+     "y": 600,
+     "r": 280,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "label",
+     "text": "AU PROGRAMME",
+     "size": 50,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 4,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "options",
+     "title": "DANS CETTE VIDÉO",
+     "sc": 1.4,
+     "x": 0.04,
+     "y": 0.25,
+     "items": [
+      {
+       "text": "POURQUOI UNE JUMELLE DE LA TERRE EST SI DURE À TROUVER",
+       "at": 0.8
+      },
+      {
+       "text": "COMMENT PLATO S'Y PREND",
+       "at": 6.0
+      },
+      {
+       "text": "OÙ EN EST LA MISSION",
+       "at": 10.0
+      },
+      {
+       "text": "CE QU'IL NE POURRA PAS FAIRE",
+       "at": 14.0
+      }
+     ],
+     "dur": 17.0,
+     "t0": 2.4
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 40.6,
+   "end": 48.3,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1550,
+     "y": 600,
+     "r": 280,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "label",
+     "text": "UNE RÈGLE À RETENIR",
+     "size": 58,
+     "x": 0.4,
+     "y": 0.12,
+     "dur": 5,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "big",
+     "text": "TROUVER UNE PLANÈTE",
+     "size": 76,
+     "x": 0.4,
+     "y": 0.4,
+     "dur": 4.5,
+     "t0": 2.8
+    },
+    {
+     "type": "big",
+     "text": "≠ TROUVER UNE TERRE",
+     "size": 76,
+     "x": 0.4,
+     "y": 0.58,
+     "tone": "yellow",
+     "dur": 2.7,
+     "t0": 4.8
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 48.3,
+   "end": 80.3,
+   "els": [
+    {
+     "type": "big",
+     "text": "1995",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 32.0,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "51 PÉGASE b",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "sun",
+     "x": 1550,
+     "y": 560,
+     "r": 230,
+     "surface": true
+    },
+    {
+     "type": "planet",
+     "kind": "jupiter",
+     "seed": 3,
+     "x": 1130,
+     "y": 560,
+     "r": 38,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "COMMENÇONS PAR LE DÉBUT",
+     "size": 46,
+     "x": 0.4,
+     "y": 0.12,
+     "dur": 3,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "stamp",
+     "text": "6 OCT. 1995",
+     "x": 0.3,
+     "y": 0.75,
+     "size": 66,
+     "rot": -0.05,
+     "dur": 3.5,
+     "tone": "red",
+     "t0": 1.6
+    },
+    {
+     "type": "pill",
+     "text": "MICHEL MAYOR · DIDIER QUELOZ",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.24,
+     "t0": 3.7
+    },
+    {
+     "type": "pill",
+     "text": "51 PÉGASE b",
+     "size": 44,
+     "x": 0.04,
+     "y": 0.34,
+     "tone": "red",
+     "t0": 10.9
+    },
+    {
+     "type": "counter",
+     "label": "UN TOUR DE SON ÉTOILE",
+     "from": 0,
+     "to": 4,
+     "unit": "jours",
+     "x": 0.04,
+     "y": 0.46,
+     "t1": 1.4,
+     "decimals": 0,
+     "t0": 14.1
+    },
+    {
+     "type": "pill",
+     "text": "AVANT : PLANÈTES AUTOUR DE PULSARS",
+     "size": 36,
+     "x": 0.04,
+     "y": 0.6,
+     "t0": 22.7
+    },
+    {
+     "type": "pill",
+     "text": "1RE AUTOUR D'UNE ÉTOILE COMME LE SOLEIL",
+     "size": 36,
+     "x": 0.04,
+     "y": 0.7,
+     "t0": 26.0
+    },
+    {
+     "type": "stamp",
+     "text": "NOBEL DE PHYSIQUE 2019",
+     "x": 0.3,
+     "y": 0.88,
+     "size": 54,
+     "rot": -0.04,
+     "dur": 3.0,
+     "tone": "green",
+     "t0": 28.9
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 80.3,
+   "end": 98.9,
+   "els": [
+    {
+     "type": "big",
+     "text": "6 445",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 18.6,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "EXOPLANÈTES",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1700,
+     "y": 1000,
+     "r": 300,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "label",
+     "text": "LA LISTE S'ALLONGE",
+     "size": 48,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 2.4,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "pill",
+     "text": "SEPT. 2025 · LE CAP DES 6 000",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.22,
+     "t0": 2.9
+    },
+    {
+     "type": "counter",
+     "label": "ARCHIVE NASA · OCT. 2026",
+     "from": 0,
+     "to": 6445,
+     "unit": "planètes",
+     "x": 0.04,
+     "y": 0.36,
+     "t1": 2.0,
+     "decimals": 0,
+     "t0": 7.7
+    },
+    {
+     "type": "label",
+     "text": "ELLE GROSSIT CHAQUE SEMAINE",
+     "size": 40,
+     "x": 0.4,
+     "y": 0.6,
+     "dur": 2.4,
+     "t0": 13.1
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 98.9,
+   "end": 111.2,
+   "els": [
+    {
+     "type": "tag",
+     "text": "EXOPLANÈTES",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1700,
+     "y": 1000,
+     "r": 300,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "label",
+     "text": "FACILES À REPÉRER : ELLES SONT EXTRÊMES",
+     "size": 40,
+     "x": 0.4,
+     "y": 0.12,
+     "dur": 4.5,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "pill",
+     "text": "GÉANTES ÉNORMES",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.3,
+     "t0": 4.7
+    },
+    {
+     "type": "pill",
+     "text": "MONDES BRÛLANTS COLLÉS À LEUR ÉTOILE",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.42,
+     "tone": "red",
+     "t0": 7.1
+    },
+    {
+     "type": "label",
+     "text": "CE QUE LES ASTRONOMES CHERCHENT, C'EST AUTRE CHOSE",
+     "size": 34,
+     "x": 0.4,
+     "y": 0.7,
+     "dur": 2.3,
+     "tone": "yellow",
+     "t0": 10.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 111.2,
+   "end": 126.4,
+   "els": [
+    {
+     "type": "tag",
+     "text": "ZONE HABITABLE",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1700,
+     "y": 1000,
+     "r": 300,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA19827.jpg",
+     "credit": "NASA/JPL",
+     "tag": "PETITES PLANÈTES DE LA ZONE HABITABLE · KEPLER",
+     "x": 0.68,
+     "y": 0.5,
+     "w": 780,
+     "h": 585,
+     "dur": 14.5,
+     "zoom": 0.04,
+     "t0": 0.2
+    },
+    {
+     "type": "pill",
+     "text": "TAILLE DE LA TERRE",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.22,
+     "t0": 0.4
+    },
+    {
+     "type": "pill",
+     "text": "ÉTOILE COMME LE SOLEIL",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.32,
+     "t0": 2.6
+    },
+    {
+     "type": "pill",
+     "text": "EAU LIQUIDE POSSIBLE",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.42,
+     "t0": 5.2
+    },
+    {
+     "type": "stamp",
+     "text": "ZONE HABITABLE",
+     "x": 0.2,
+     "y": 0.62,
+     "size": 60,
+     "rot": -0.04,
+     "dur": 3.0,
+     "tone": "yellow",
+     "t0": 8.7
+    },
+    {
+     "type": "stamp",
+     "text": "LE CAS LE PLUS DIFFICILE",
+     "x": 0.2,
+     "y": 0.78,
+     "size": 48,
+     "rot": -0.05,
+     "dur": 3.2,
+     "tone": "red",
+     "t0": 11.9
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 126.4,
+   "end": 145.2,
+   "els": [
+    {
+     "type": "tag",
+     "text": "LE TRANSIT",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "sun",
+     "x": 1450,
+     "y": 560,
+     "r": 270,
+     "surface": true
+    },
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1450,
+     "y": 560,
+     "r": 13,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "label",
+     "text": "COMMENT REPÈRE-T-ON UNE PLANÈTE ?",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 2.4,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "big",
+     "text": "LE TRANSIT",
+     "size": 100,
+     "x": 0.4,
+     "y": 0.25,
+     "tone": "yellow",
+     "dur": 3.0,
+     "t0": 3.2
+    },
+    {
+     "type": "pill",
+     "text": "UNE PLANÈTE PASSE DEVANT SON ÉTOILE",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.4,
+     "t0": 5.5
+    },
+    {
+     "type": "pill",
+     "text": "LA LUMIÈRE BAISSE… PUIS REMONTE",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.5,
+     "t0": 11.3
+    },
+    {
+     "type": "pill",
+     "text": "RÉGULIER = UNE PLANÈTE EN ORBITE",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.6,
+     "tone": "red",
+     "t0": 15.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 145.2,
+   "end": 172.1,
+   "els": [
+    {
+     "type": "tag",
+     "text": "LE TRANSIT",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "sun",
+     "x": 1450,
+     "y": 560,
+     "r": 270,
+     "surface": true
+    },
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1450,
+     "y": 560,
+     "r": 13,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "label",
+     "text": "LA TERRE VUE DE LOIN",
+     "size": 40,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 3.6,
+     "t0": 0.1
+    },
+    {
+     "type": "counter",
+     "label": "LUMIÈRE CACHÉE (ENV.)",
+     "from": 0,
+     "to": 0.008,
+     "unit": "%",
+     "x": 0.04,
+     "y": 0.25,
+     "t1": 1.6,
+     "decimals": 3,
+     "t0": 3.8
+    },
+    {
+     "type": "label",
+     "text": "ORDRE DE GRANDEUR, NON VÉRIFIÉ",
+     "size": 32,
+     "x": 0.4,
+     "y": 0.45,
+     "dur": 4.0,
+     "tone": "yellow",
+     "t0": 8.8
+    },
+    {
+     "type": "stamp",
+     "text": "1 FOIS PAR AN",
+     "x": 0.3,
+     "y": 0.62,
+     "size": 64,
+     "rot": -0.05,
+     "dur": 3.0,
+     "tone": "red",
+     "t0": 13.6
+    },
+    {
+     "type": "label",
+     "text": "IL FAUT EN VOIR PLUSIEURS",
+     "size": 42,
+     "x": 0.4,
+     "y": 0.75,
+     "dur": 2.2,
+     "t0": 17.3
+    },
+    {
+     "type": "big",
+     "text": "DES ANNÉES D'OBSERVATION",
+     "size": 64,
+     "x": 0.4,
+     "y": 0.88,
+     "tone": "yellow",
+     "dur": 6.5,
+     "t0": 19.8
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 172.1,
+   "end": 198.9,
+   "els": [
+    {
+     "type": "big",
+     "text": "KEPLER",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 26.8,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "KEPLER · NASA",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1700,
+     "y": 1000,
+     "r": 280,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA11825.jpg",
+     "credit": "NASA/JPL · illustration",
+     "tag": "ILLUSTRATION · LE TÉLESCOPE KEPLER",
+     "x": 0.72,
+     "y": 0.5,
+     "w": 330,
+     "h": 586,
+     "dur": 25.5,
+     "zoom": 0.04,
+     "t0": 0.4
+    },
+    {
+     "type": "stamp",
+     "text": "LANCÉ LE 6 MARS 2009",
+     "x": 0.3,
+     "y": 0.22,
+     "size": 54,
+     "rot": -0.04,
+     "dur": 4.0,
+     "tone": "yellow",
+     "t0": 3.5
+    },
+    {
+     "type": "counter",
+     "label": "ÉTOILES OBSERVÉES (WIKIPÉDIA)",
+     "from": 0,
+     "to": 500000,
+     "unit": "+",
+     "x": 0.04,
+     "y": 0.38,
+     "t1": 2.0,
+     "decimals": 0,
+     "t0": 5.9
+    },
+    {
+     "type": "counter",
+     "label": "PLANÈTES (NASA)",
+     "from": 0,
+     "to": 2600,
+     "unit": "+",
+     "x": 0.04,
+     "y": 0.52,
+     "t1": 2.0,
+     "decimals": 0,
+     "t0": 9.3
+    },
+    {
+     "type": "label",
+     "text": "C'EST ÉNORME",
+     "size": 46,
+     "x": 0.4,
+     "y": 0.66,
+     "dur": 1.0,
+     "tone": "green",
+     "t0": 13.7
+    },
+    {
+     "type": "label",
+     "text": "MAIS : PETITE ZONE DU CIEL, ÉTOILES FAIBLES",
+     "size": 34,
+     "x": 0.4,
+     "y": 0.8,
+     "dur": 4.5,
+     "t0": 15.4
+    },
+    {
+     "type": "label",
+     "text": "MASSE, ATMOSPHÈRE : PRESQUE IMPOSSIBLE",
+     "size": 34,
+     "x": 0.4,
+     "y": 0.9,
+     "dur": 5.5,
+     "tone": "yellow",
+     "t0": 20.5
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 198.9,
+   "end": 227.4,
+   "els": [
+    {
+     "type": "big",
+     "text": "TESS",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 28.5,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "TESS · NASA",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1700,
+     "y": 1000,
+     "r": 280,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "evidence",
+     "src": "media/KSC0135.jpg",
+     "credit": "NASA/KSC/Ben Smegelsky",
+     "tag": "TESS ARRIVE À KENNEDY · 2018",
+     "x": 0.66,
+     "y": 0.5,
+     "w": 780,
+     "h": 520,
+     "dur": 26,
+     "zoom": 0.03,
+     "t0": 0.1
+    },
+    {
+     "type": "stamp",
+     "text": "18 AVRIL 2018",
+     "x": 0.3,
+     "y": 0.2,
+     "size": 54,
+     "rot": -0.04,
+     "dur": 3.6,
+     "tone": "yellow",
+     "t0": 0.3
+    },
+    {
+     "type": "pill",
+     "text": "MÊME TECHNIQUE",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.35,
+     "t0": 4.6
+    },
+    {
+     "type": "pill",
+     "text": "ÉTOILES BRILLANTES ET PROCHES",
+     "size": 36,
+     "x": 0.04,
+     "y": 0.45,
+     "t0": 6.1
+    },
+    {
+     "type": "stamp",
+     "text": "MAIS PAS ASSEZ LONGTEMPS",
+     "x": 0.3,
+     "y": 0.62,
+     "size": 46,
+     "rot": -0.04,
+     "dur": 4.0,
+     "tone": "red",
+     "t0": 9.5
+    },
+    {
+     "type": "label",
+     "text": "PLUS EFFICACE POUR LES PLANÈTES RAPIDES",
+     "size": 34,
+     "x": 0.4,
+     "y": 0.78,
+     "dur": 3.0,
+     "t0": 15.9
+    },
+    {
+     "type": "label",
+     "text": "IL MANQUAIT UN TÉLESCOPE QUI FASSE LES DEUX",
+     "size": 36,
+     "x": 0.4,
+     "y": 0.88,
+     "dur": 4.0,
+     "tone": "yellow",
+     "t0": 18.7
+    },
+    {
+     "type": "pill",
+     "text": "ÉTOILES BRILLANTES",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.7,
+     "t0": 21.4
+    },
+    {
+     "type": "pill",
+     "text": "TRÈS LONGTEMPS",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.8,
+     "tone": "red",
+     "t0": 24.1
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 227.4,
+   "end": 242.0,
+   "els": [
+    {
+     "type": "big",
+     "text": "PLATO",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 14.6,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "PLATO · ESA",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "sun",
+     "x": 1500,
+     "y": 560,
+     "r": 240,
+     "surface": true
+    },
+    {
+     "type": "stamp",
+     "text": "ESA · SÉLECTIONNÉE EN 2014",
+     "x": 0.3,
+     "y": 0.2,
+     "size": 52,
+     "rot": -0.04,
+     "dur": 3.4,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "big",
+     "text": "PLANETARY TRANSITS",
+     "size": 64,
+     "x": 0.4,
+     "y": 0.42,
+     "dur": 3.0,
+     "t0": 4.0
+    },
+    {
+     "type": "big",
+     "text": "AND OSCILLATIONS OF STARS",
+     "size": 64,
+     "x": 0.4,
+     "y": 0.52,
+     "dur": 3.8,
+     "t0": 6.4
+    },
+    {
+     "type": "pill",
+     "text": "TRANSITS DE PLANÈTES",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.66,
+     "t0": 7.6
+    },
+    {
+     "type": "pill",
+     "text": "OSCILLATIONS D'ÉTOILES",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.76,
+     "tone": "red",
+     "t0": 9.2
+    },
+    {
+     "type": "label",
+     "text": "C'EST LÀ QU'ELLE DEVIENT ORIGINALE",
+     "size": 36,
+     "x": 0.4,
+     "y": 0.9,
+     "dur": 3.4,
+     "tone": "yellow",
+     "t0": 10.8
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 242.0,
+   "end": 269.8,
+   "els": [
+    {
+     "type": "big",
+     "text": "LA MACHINE",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 27.8,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "PLATO · CAMÉRAS",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1700,
+     "y": 1000,
+     "r": 280,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "label",
+     "text": "VOYONS LA MACHINE",
+     "size": 46,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 1.6,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "counter",
+     "label": "CAMÉRAS",
+     "from": 0,
+     "to": 26,
+     "unit": "",
+     "x": 0.04,
+     "y": 0.2,
+     "t1": 1.2,
+     "decimals": 0,
+     "t0": 1.1
+    },
+    {
+     "type": "counter",
+     "label": "NORMALES · LECTURE TOUTES LES 25 s",
+     "from": 0,
+     "to": 24,
+     "unit": "",
+     "x": 0.04,
+     "y": 0.35,
+     "t1": 1.2,
+     "decimals": 0,
+     "t0": 3.8
+    },
+    {
+     "type": "counter",
+     "label": "RAPIDES · LECTURE TOUTES LES 2,5 s",
+     "from": 0,
+     "to": 2,
+     "unit": "",
+     "x": 0.04,
+     "y": 0.5,
+     "t1": 1.0,
+     "decimals": 0,
+     "t0": 6.6
+    },
+    {
+     "type": "pill",
+     "text": "4 GROUPES DE 6",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.66,
+     "t0": 10.0
+    },
+    {
+     "type": "counter",
+     "label": "PUPILLE PAR CAMÉRA",
+     "from": 0,
+     "to": 120,
+     "unit": "mm",
+     "x": 0.04,
+     "y": 0.78,
+     "t1": 1.0,
+     "decimals": 0,
+     "t0": 12.6
+    },
+    {
+     "type": "counter",
+     "label": "CHAMP PAR CAMÉRA",
+     "from": 0,
+     "to": 1100,
+     "unit": "deg²",
+     "x": 0.5,
+     "y": 0.2,
+     "t1": 1.2,
+     "decimals": 0,
+     "t0": 14.6
+    },
+    {
+     "type": "counter",
+     "label": "CHAMP TOTAL",
+     "from": 0,
+     "to": 2250,
+     "unit": "deg²",
+     "x": 0.5,
+     "y": 0.38,
+     "t1": 1.6,
+     "decimals": 0,
+     "t0": 17.7
+    },
+    {
+     "type": "label",
+     "text": "DES MILLIERS DE FOIS LA PLEINE LUNE",
+     "size": 36,
+     "x": 0.72,
+     "y": 0.62,
+     "dur": 4.5,
+     "tone": "yellow",
+     "t0": 22.6
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 269.8,
+   "end": 284.0,
+   "els": [
+    {
+     "type": "tag",
+     "text": "PLATO · SONDE",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1700,
+     "y": 1000,
+     "r": 280,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "counter",
+     "label": "MASSE AU LANCEMENT (ENV.)",
+     "from": 0,
+     "to": 2500,
+     "unit": "kg",
+     "x": 0.04,
+     "y": 0.2,
+     "t1": 1.4,
+     "decimals": 0,
+     "t0": 0.1
+    },
+    {
+     "type": "counter",
+     "label": "REPLIÉE (ENV.)",
+     "from": 0,
+     "to": 3.5,
+     "unit": "m",
+     "x": 0.04,
+     "y": 0.36,
+     "t1": 1.2,
+     "decimals": 1,
+     "t0": 3.1
+    },
+    {
+     "type": "counter",
+     "label": "DÉPLOYÉE (ENV.)",
+     "from": 0,
+     "to": 9,
+     "unit": "m",
+     "x": 0.04,
+     "y": 0.52,
+     "t1": 1.2,
+     "decimals": 0,
+     "t0": 6.6
+    },
+    {
+     "type": "counter",
+     "label": "PUISSANCE (ENV.)",
+     "from": 0,
+     "to": 3000,
+     "unit": "W",
+     "x": 0.04,
+     "y": 0.68,
+     "t1": 1.2,
+     "decimals": 0,
+     "t0": 9.0
+    },
+    {
+     "type": "pill",
+     "text": "MAÎTRE D'ŒUVRE : OHB (ALLEMAGNE)",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.86,
+     "t0": 11.7
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 284.0,
+   "end": 303.9,
+   "els": [
+    {
+     "type": "tag",
+     "text": "POINT L2",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "sun",
+     "x": 260,
+     "y": 560,
+     "r": 110,
+     "surface": true
+    },
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1000,
+     "y": 560,
+     "r": 70,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1250,
+     "y": 560,
+     "r": 8,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "label",
+     "text": "OÙ VA-T-ELLE ?",
+     "size": 48,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 1.4,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "stamp",
+     "text": "POINT DE LAGRANGE L2",
+     "x": 0.3,
+     "y": 0.25,
+     "size": 56,
+     "rot": -0.04,
+     "dur": 4.2,
+     "tone": "yellow",
+     "t0": 1.5
+    },
+    {
+     "type": "label",
+     "text": "DERRIÈRE LA TERRE, CÔTÉ OPPOSÉ AU SOLEIL",
+     "size": 36,
+     "x": 0.4,
+     "y": 0.85,
+     "dur": 3.6,
+     "t0": 2.0
+    },
+    {
+     "type": "pill",
+     "text": "COMME LE TÉLESCOPE JAMES WEBB",
+     "size": 38,
+     "x": 0.3,
+     "y": 0.38,
+     "t0": 5.9
+    },
+    {
+     "type": "label",
+     "text": "L2",
+     "size": 40,
+     "x": 0.65,
+     "y": 0.6,
+     "dur": 17.0,
+     "tone": "yellow",
+     "t0": 2.0
+    },
+    {
+     "type": "label",
+     "text": "POURQUOI LÀ ?",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.5,
+     "dur": 1.4,
+     "tone": "yellow",
+     "t0": 8.7
+    },
+    {
+     "type": "label",
+     "text": "STABLE, CALME, REGARD CONTINU",
+     "size": 38,
+     "x": 0.4,
+     "y": 0.6,
+     "dur": 5.5,
+     "t0": 9.9
+    },
+    {
+     "type": "counter",
+     "label": "TRAJET (ENV.)",
+     "from": 0,
+     "to": 30,
+     "unit": "jours",
+     "x": 0.04,
+     "y": 0.74,
+     "t1": 1.2,
+     "decimals": 0,
+     "t0": 17.4
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 303.9,
+   "end": 325.8,
+   "els": [
+    {
+     "type": "tag",
+     "text": "DURÉE",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1700,
+     "y": 1000,
+     "r": 280,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "label",
+     "text": "COMBIEN DE TEMPS ?",
+     "size": 48,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 2,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "counter",
+     "label": "MISSION NOMINALE (PAGE ESA)",
+     "from": 0,
+     "to": 4.5,
+     "unit": "ans",
+     "x": 0.04,
+     "y": 0.24,
+     "t1": 1.2,
+     "decimals": 1,
+     "t0": 4.0
+    },
+    {
+     "type": "counter",
+     "label": "CAPACITÉ MAXIMALE",
+     "from": 0,
+     "to": 8.5,
+     "unit": "ans",
+     "x": 0.04,
+     "y": 0.38,
+     "t1": 1.2,
+     "decimals": 1,
+     "t0": 6.1
+    },
+    {
+     "type": "label",
+     "text": "AUTRE PAGE : 4 ANS APRÈS 3 MOIS DE MISE EN SERVICE",
+     "size": 32,
+     "x": 0.4,
+     "y": 0.55,
+     "dur": 4.4,
+     "tone": "yellow",
+     "t0": 8.9
+    },
+    {
+     "type": "stamp",
+     "text": "PAS PRÉSENTÉ PAREIL",
+     "x": 0.3,
+     "y": 0.7,
+     "size": 50,
+     "rot": -0.04,
+     "dur": 3.0,
+     "tone": "red",
+     "t0": 13.8
+    },
+    {
+     "type": "big",
+     "text": "≈ 4 À 5 ANS PRÉVUS",
+     "size": 64,
+     "x": 0.4,
+     "y": 0.84,
+     "tone": "yellow",
+     "dur": 4.4,
+     "t0": 17.4
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 325.8,
+   "end": 360.7,
+   "els": [
+    {
+     "type": "big",
+     "text": "ÂGE",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 34.9,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "OSCILLATIONS",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "sun",
+     "x": 1550,
+     "y": 560,
+     "r": 260,
+     "surface": true
+    },
+    {
+     "type": "big",
+     "text": "LES OSCILLATIONS D'ÉTOILES",
+     "size": 60,
+     "x": 0.4,
+     "y": 0.14,
+     "dur": 3.4,
+     "t0": 2.4
+    },
+    {
+     "type": "label",
+     "text": "LES ÉTOILES VIBRENT, COMME UNE CLOCHE",
+     "size": 38,
+     "x": 0.4,
+     "y": 0.3,
+     "dur": 5.0,
+     "t0": 4.3
+    },
+    {
+     "type": "pill",
+     "text": "TAILLE DE L'ÉTOILE",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.44,
+     "t0": 10.3
+    },
+    {
+     "type": "pill",
+     "text": "MASSE",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.53,
+     "t0": 12.8
+    },
+    {
+     "type": "pill",
+     "text": "ÂGE",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.62,
+     "tone": "red",
+     "t0": 14.6
+    },
+    {
+     "type": "stamp",
+     "text": "ASTÉROSISMOLOGIE",
+     "x": 0.3,
+     "y": 0.78,
+     "size": 60,
+     "rot": -0.04,
+     "dur": 3.8,
+     "tone": "yellow",
+     "t0": 17.3
+    },
+    {
+     "type": "big",
+     "text": "ÂGE DE LA PLANÈTE = ÂGE DE SON ÉTOILE",
+     "size": 48,
+     "x": 0.4,
+     "y": 0.9,
+     "tone": "yellow",
+     "dur": 7.5,
+     "t0": 21.2
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 360.7,
+   "end": 382.4,
+   "els": [
+    {
+     "type": "tag",
+     "text": "TAILLE + MASSE",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1700,
+     "y": 1000,
+     "r": 280,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "label",
+     "text": "PLATO MESURE LA TAILLE",
+     "size": 46,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 3.4,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "pill",
+     "text": "TÉLESCOPES AU SOL : LA MASSE",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.24,
+     "t0": 4.4
+    },
+    {
+     "type": "pill",
+     "text": "TAILLE + MASSE = DENSITÉ",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.36,
+     "t0": 9.1
+    },
+    {
+     "type": "pill",
+     "text": "ROCHEUX · GAZEUX · AQUATIQUE",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.48,
+     "tone": "red",
+     "t0": 11.9
+    },
+    {
+     "type": "label",
+     "text": "L'ATMOSPHÈRE : D'AUTRES INSTRUMENTS",
+     "size": 40,
+     "x": 0.4,
+     "y": 0.64,
+     "dur": 2.6,
+     "t0": 15.3
+    },
+    {
+     "type": "pill",
+     "text": "JAMES WEBB · TRÈS GRAND TÉLESCOPE EUROPÉEN",
+     "size": 36,
+     "x": 0.04,
+     "y": 0.76,
+     "t0": 18.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 382.4,
+   "end": 405.3,
+   "els": [
+    {
+     "type": "big",
+     "text": "2027",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 22.9,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "STATUT",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1700,
+     "y": 1000,
+     "r": 280,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "label",
+     "text": "PAGE DE SUIVI ESA · 22 OCT. 2026",
+     "size": 40,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 4,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "pill",
+     "text": "ESSAIS MÉCANIQUES · FIN 2025",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.24,
+     "t0": 2.6
+    },
+    {
+     "type": "pill",
+     "text": "ESSAIS D'ENVIRONNEMENT · JUILLET 2026",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.34,
+     "t0": 7.6
+    },
+    {
+     "type": "pill",
+     "text": "TRANSFERT À KOUROU · DÉC. 2026 – JAN. 2027",
+     "size": 36,
+     "x": 0.04,
+     "y": 0.46,
+     "tone": "red",
+     "t0": 13.2
+    },
+    {
+     "type": "big",
+     "text": "LANCEMENT : AVRIL 2027",
+     "size": 70,
+     "x": 0.4,
+     "y": 0.7,
+     "tone": "yellow",
+     "dur": 3.2,
+     "t0": 19.7
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 405.3,
+   "end": 436.9,
+   "els": [
+    {
+     "type": "tag",
+     "text": "À VÉRIFIER",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1700,
+     "y": 1000,
+     "r": 280,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "stamp",
+     "text": "À VÉRIFIER",
+     "x": 0.3,
+     "y": 0.14,
+     "size": 90,
+     "rot": -0.05,
+     "dur": 3.0,
+     "tone": "yellow",
+     "t0": 0.0
+    },
+    {
+     "type": "label",
+     "text": "CE CALENDRIER A DÉJÀ BOUGÉ",
+     "size": 42,
+     "x": 0.4,
+     "y": 0.28,
+     "dur": 3.0,
+     "t0": 1.7
+    },
+    {
+     "type": "pill",
+     "text": "FIN 2026 (IL Y A UN AN)",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.4,
+     "t0": 3.6
+    },
+    {
+     "type": "pill",
+     "text": "JANVIER – MARS 2027 (AUTRE PAGE ESA)",
+     "size": 36,
+     "x": 0.04,
+     "y": 0.5,
+     "t0": 6.5
+    },
+    {
+     "type": "pill",
+     "text": "DÉBUT 2027 · PROBABLEMENT AVRIL",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.6,
+     "tone": "red",
+     "t0": 10.8
+    },
+    {
+     "type": "label",
+     "text": "LANCEUR : ARIANE 6 (ANNONCES PLUS ANCIENNES)",
+     "size": 34,
+     "x": 0.4,
+     "y": 0.75,
+     "dur": 5.2,
+     "t0": 16.6
+    },
+    {
+     "type": "label",
+     "text": "≈ 200 000 ÉTOILES : NON RECOUPÉ",
+     "size": 36,
+     "x": 0.4,
+     "y": 0.85,
+     "dur": 6.5,
+     "tone": "yellow",
+     "t0": 22.5
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 436.9,
+   "end": 460.3,
+   "els": [
+    {
+     "type": "tag",
+     "text": "LIMITES",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1700,
+     "y": 1000,
+     "r": 280,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "label",
+     "text": "CE QUE PLATO NE FERA PAS",
+     "size": 52,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 2.4,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "pill",
+     "text": "PAS DE PHOTO D'UNE PLANÈTE",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.24,
+     "tone": "red",
+     "t0": 2.9
+    },
+    {
+     "type": "pill",
+     "text": "PAS DE PREUVE DE VIE",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.34,
+     "tone": "red",
+     "t0": 4.9
+    },
+    {
+     "type": "pill",
+     "text": "PAS DE JUMELLE GARANTIE",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.44,
+     "tone": "red",
+     "t0": 6.6
+    },
+    {
+     "type": "label",
+     "text": "ÇA DÉPEND DE CE QUI EXISTE",
+     "size": 38,
+     "x": 0.4,
+     "y": 0.56,
+     "dur": 2.8,
+     "t0": 9.5
+    },
+    {
+     "type": "big",
+     "text": "UN CATALOGUE DE CANDIDATS",
+     "size": 62,
+     "x": 0.4,
+     "y": 0.7,
+     "tone": "yellow",
+     "dur": 4.5,
+     "t0": 12.4
+    },
+    {
+     "type": "label",
+     "text": "TAILLE · MASSE · ÂGE",
+     "size": 46,
+     "x": 0.4,
+     "y": 0.86,
+     "dur": 4.0,
+     "tone": "green",
+     "t0": 17.1
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 460.3,
+   "end": 476.3,
+   "els": [
+    {
+     "type": "tag",
+     "text": "RÉSUMÉ",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "sun",
+     "x": 1550,
+     "y": 560,
+     "r": 220,
+     "surface": true
+    },
+    {
+     "type": "label",
+     "text": "PLATO EN BREF",
+     "size": 52,
+     "x": 0.4,
+     "y": 0.08,
+     "dur": 2.2,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "pill",
+     "text": "26 CAMÉRAS",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.2,
+     "t0": 1.7
+    },
+    {
+     "type": "pill",
+     "text": "PLUS DE 2 000 DEG² DE CIEL",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.3,
+     "t0": 3.3
+    },
+    {
+     "type": "pill",
+     "text": "DERRIÈRE LA TERRE (L2)",
+     "size": 40,
+     "x": 0.04,
+     "y": 0.4,
+     "t0": 5.1
+    },
+    {
+     "type": "pill",
+     "text": "PLUSIEURS ANNÉES DE REGARD CONTINU",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.5,
+     "t0": 6.9
+    },
+    {
+     "type": "big",
+     "text": "PLANÈTES DE LA TAILLE DE LA TERRE",
+     "size": 48,
+     "x": 0.4,
+     "y": 0.7,
+     "dur": 4,
+     "t0": 8.6
+    },
+    {
+     "type": "big",
+     "text": "+ L'ÂGE DE LEUR ÉTOILE",
+     "size": 48,
+     "x": 0.4,
+     "y": 0.82,
+     "tone": "yellow",
+     "dur": 3.6,
+     "t0": 12.2
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 476.3,
+   "end": 487.0,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1450,
+     "y": 560,
+     "r": 300,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "astronaut",
+     "x": 800,
+     "y": 800,
+     "s": 70,
+     "vx": -10,
+     "rot": 0.3
+    },
+    {
+     "type": "big",
+     "text": "PAS ENCORE DE SECONDE TERRE",
+     "size": 64,
+     "x": 0.5,
+     "y": 0.2,
+     "dur": 4.0,
+     "t0": 0.2
+    },
+    {
+     "type": "label",
+     "text": "MAIS ON SAIT ENFIN COMMENT LA CHERCHER",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.38,
+     "dur": 3.6,
+     "tone": "yellow",
+     "t0": 3.7
+    },
+    {
+     "type": "label",
+     "text": "LONGTEMPS · ÉTOILES BRILLANTES · AVEC LEUR ÂGE",
+     "size": 38,
+     "x": 0.4,
+     "y": 0.55,
+     "dur": 4.0,
+     "t0": 6.5
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 487.0,
+   "end": 496.7,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 1450,
+     "y": 560,
+     "r": 300,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "label",
+     "text": "ta première question sur une seconde Terre ?",
+     "size": 52,
+     "x": 0.4,
+     "y": 0.12,
+     "dur": 6,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "label",
+     "text": "dis-le en commentaire",
+     "size": 62,
+     "x": 0.4,
+     "y": 0.9,
+     "dur": 1.6,
+     "t0": 8.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.1,
+    "zoomTo": 1.0
+   }
+  },
+  {
+   "start": 496.7,
+   "end": 501.81,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 960,
+     "y": 960,
+     "r": 100,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "endcard",
+     "text": "MERCI D'AVOIR REGARDÉ",
+     "ask": "TA 1RE QUESTION SUR UNE SECONDE TERRE ?",
+     "t0": 0.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.04
+   },
+   "trans": "fade"
+  }
+ ]
+}
