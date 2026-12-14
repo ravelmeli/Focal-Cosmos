@@ -22,3 +22,4 @@ Pour l'actualité, toujours vérifier par recherche l'état réel du fait avant 
 - voyager1-silence-short : actualité (Short) — 12 déc. 2026. Prochain : intemporel.
 - triton-short : intemporel (Short) — 12 déc. 2026. Prochain : actualité.
 - plato-long : actualité (long) — 13 déc. 2026. Prochain : intemporel.
+- mars-long : intemporel (long) — 14 déc. 2026. Prochain : actualité.
