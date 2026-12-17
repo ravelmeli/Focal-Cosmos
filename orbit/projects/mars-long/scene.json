@@ -1,0 +1,2468 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "fps": 30,
+ "shots": [
+  {
+   "start": 0,
+   "end": 20.6,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "mars",
+     "seed": 5,
+     "x": 1450,
+     "y": 600,
+     "r": 300,
+     "light": 2.6,
+     "spin": 0.01
+    },
+    {
+     "type": "astronaut",
+     "x": 700,
+     "y": 700,
+     "s": 70,
+     "vx": 12,
+     "rot": 0.3
+    },
+    {
+     "type": "title",
+     "text": "MARS",
+     "sub": "LES 7 DANGERS, CLASSÉS",
+     "dur": 4.4,
+     "t0": 0.3
+    },
+    {
+     "type": "stamp",
+     "text": "PAS DU TOUT",
+     "x": 0.3,
+     "y": 0.75,
+     "size": 70,
+     "rot": -0.05,
+     "dur": 3.0,
+     "tone": "red",
+     "t0": 8.0
+    },
+    {
+     "type": "counter",
+     "label": "CHOSES QUI PEUVENT T'Y TUER",
+     "from": 0,
+     "to": 7,
+     "unit": "",
+     "x": 0.04,
+     "y": 0.45,
+     "t1": 1.6,
+     "decimals": 0,
+     "t0": 12.0
+    },
+    {
+     "type": "big",
+     "text": "LE PLUS ACCUEILLANT… ET 7 DANGERS",
+     "size": 58,
+     "x": 0.4,
+     "y": 0.3,
+     "tone": "yellow",
+     "dur": 5.2,
+     "t0": 15.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1,
+    "zoomTo": 1.1,
+    "fx": 0.65
+   }
+  },
+  {
+   "start": 20.6,
+   "end": 34.8,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "mars",
+     "seed": 5,
+     "x": 1550,
+     "y": 600,
+     "r": 280,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "UN CLASSEMENT",
+     "size": 50,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 4,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "options",
+     "title": "DU MOINS MORTEL AU PLUS MORTEL",
+     "sc": 1.4,
+     "x": 0.04,
+     "y": 0.25,
+     "items": [
+      {
+       "text": "7 DANGERS CLASSÉS",
+       "at": 0.6
+      },
+      {
+       "text": "LES VRAIS CHIFFRES NASA ET ESA",
+       "at": 4.0
+      },
+      {
+       "text": "À LA FIN : LEQUEL GAGNE ?",
+       "at": 8.6
+      }
+     ],
+     "dur": 11.5,
+     "t0": 2.4
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 34.8,
+   "end": 43.2,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "mars",
+     "seed": 5,
+     "x": 1550,
+     "y": 600,
+     "r": 280,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "UNE RÈGLE À RETENIR",
+     "size": 58,
+     "x": 0.4,
+     "y": 0.12,
+     "dur": 6,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "big",
+     "text": "UN DANGER LENT",
+     "size": 76,
+     "x": 0.4,
+     "y": 0.4,
+     "dur": 5.0,
+     "t0": 2.8
+    },
+    {
+     "type": "big",
+     "text": "PEUT ÊTRE PLUS GRAVE QU'UN DANGER RAPIDE",
+     "size": 52,
+     "x": 0.4,
+     "y": 0.58,
+     "tone": "yellow",
+     "dur": 3.6,
+     "t0": 4.6
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 43.2,
+   "end": 63.1,
+   "els": [
+    {
+     "type": "big",
+     "text": "MARS",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 19.9,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "LE DÉCOR",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "mars",
+     "seed": 5,
+     "x": 1650,
+     "y": 950,
+     "r": 320,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "COMMENÇONS PAR LE DÉCOR",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 1.6,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "pill",
+     "text": "4E PLANÈTE À PARTIR DU SOLEIL",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.22,
+     "t0": 1.7
+    },
+    {
+     "type": "counter",
+     "label": "JOUR MARTIEN (ENV.)",
+     "from": 0,
+     "to": 24.65,
+     "unit": "h",
+     "x": 0.04,
+     "y": 0.34,
+     "t1": 1.6,
+     "decimals": 2,
+     "t0": 4.3
+    },
+    {
+     "type": "counter",
+     "label": "GRAVITÉ (ENV.)",
+     "from": 0,
+     "to": 38,
+     "unit": "% de la Terre",
+     "x": 0.04,
+     "y": 0.5,
+     "t1": 1.4,
+     "decimals": 0,
+     "t0": 8.5
+    },
+    {
+     "type": "stamp",
+     "text": "OLYMPUS MONS",
+     "x": 0.3,
+     "y": 0.74,
+     "size": 56,
+     "rot": -0.04,
+     "dur": 4.0,
+     "tone": "yellow",
+     "t0": 11.0
+    },
+    {
+     "type": "counter",
+     "label": "HAUTEUR (ESA, ENV.)",
+     "from": 0,
+     "to": 25,
+     "unit": "–26 km",
+     "x": 0.04,
+     "y": 0.84,
+     "t1": 1.4,
+     "decimals": 0,
+     "t0": 13.8
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 63.1,
+   "end": 75.6,
+   "els": [
+    {
+     "type": "big",
+     "text": "VALLES",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 12.5,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "LE DÉCOR",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "mars",
+     "seed": 5,
+     "x": 1650,
+     "y": 950,
+     "r": 320,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA06926.jpg",
+     "credit": "NASA/JPL",
+     "tag": "VALLES MARINERIS · MOSAÏQUE",
+     "x": 0.66,
+     "y": 0.4,
+     "w": 900,
+     "h": 450,
+     "dur": 12.3,
+     "zoom": 0.04,
+     "t0": 0.1
+    },
+    {
+     "type": "counter",
+     "label": "LONGUEUR (ENV.)",
+     "from": 0,
+     "to": 4000,
+     "unit": "km",
+     "x": 0.04,
+     "y": 0.5,
+     "t1": 1.6,
+     "decimals": 0,
+     "t0": 2.4
+    },
+    {
+     "type": "label",
+     "text": "SPECTACULAIRE",
+     "size": 52,
+     "x": 0.4,
+     "y": 0.74,
+     "dur": 2.4,
+     "tone": "yellow",
+     "t0": 7.2
+    },
+    {
+     "type": "label",
+     "text": "MAIS PAS ACCUEILLANT",
+     "size": 52,
+     "x": 0.4,
+     "y": 0.86,
+     "dur": 2.6,
+     "t0": 9.8
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 75.6,
+   "end": 91.1,
+   "els": [
+    {
+     "type": "tag",
+     "text": "LE CLASSEMENT",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "mars",
+     "seed": 5,
+     "x": 1650,
+     "y": 950,
+     "r": 320,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "COMMENT JE CLASSE ?",
+     "size": 50,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 1.8,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "pill",
+     "text": "CE QUI T'ACHÈVE LE PLUS VITE",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.26,
+     "t0": 1.8
+    },
+    {
+     "type": "pill",
+     "text": "ÉQUIPEMENT NORMAL D'ASTRONAUTE",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.36,
+     "t0": 5.0
+    },
+    {
+     "type": "pill",
+     "text": "PUIS CE QUI MENACE SUR LA DURÉE",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.46,
+     "tone": "red",
+     "t0": 7.4
+    },
+    {
+     "type": "label",
+     "text": "PLUS LE NUMÉRO EST PETIT, MOINS TU AS DE CHANCES",
+     "size": 36,
+     "x": 0.4,
+     "y": 0.66,
+     "dur": 2.6,
+     "t0": 9.0
+    },
+    {
+     "type": "big",
+     "text": "QU'EST-CE QUI TE TUERAIT EN PREMIER ?",
+     "size": 48,
+     "x": 0.4,
+     "y": 0.82,
+     "tone": "yellow",
+     "dur": 1.6,
+     "t0": 13.9
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 91.1,
+   "end": 130.5,
+   "els": [
+    {
+     "type": "big",
+     "text": "LE VOYAGE",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 39.4,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "Y ARRIVER",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "sun",
+     "x": 260,
+     "y": 560,
+     "r": 100,
+     "surface": true
+    },
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 800,
+     "y": 560,
+     "r": 55,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "planet",
+     "kind": "mars",
+     "seed": 5,
+     "x": 1250,
+     "y": 560,
+     "r": 40,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "D'ABORD, IL FAUT Y ARRIVER",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 4.0,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "pill",
+     "text": "VITESSES DIFFÉRENTES AUTOUR DU SOLEIL",
+     "size": 36,
+     "x": 0.04,
+     "y": 0.24,
+     "t0": 5.0
+    },
+    {
+     "type": "counter",
+     "label": "FENÊTRE DE LANCEMENT TOUS LES (ENV.)",
+     "from": 0,
+     "to": 26,
+     "unit": "mois",
+     "x": 0.04,
+     "y": 0.36,
+     "t1": 1.4,
+     "decimals": 0,
+     "t0": 8.5
+    },
+    {
+     "type": "label",
+     "text": "FENÊTRE RATÉE : 2 ANS D'ATTENTE",
+     "size": 36,
+     "x": 0.4,
+     "y": 0.54,
+     "dur": 2.4,
+     "tone": "yellow",
+     "t0": 14.4
+    },
+    {
+     "type": "evidence",
+     "src": "media/NHQ202007300016.jpg",
+     "credit": "NASA/Joel Kowsky",
+     "tag": "PERSEVERANCE · LANCEMENT · 30 JUIL. 2020",
+     "x": 0.78,
+     "y": 0.5,
+     "w": 380,
+     "h": 562,
+     "dur": 16.0,
+     "zoom": 0.04,
+     "t0": 17.0
+    },
+    {
+     "type": "stamp",
+     "text": "30 JUIL. 2020",
+     "x": 0.32,
+     "y": 0.68,
+     "size": 50,
+     "rot": -0.04,
+     "dur": 3.5,
+     "tone": "yellow",
+     "t0": 17.1
+    },
+    {
+     "type": "pill",
+     "text": "ARRIVÉE : 18 FÉV. 2021",
+     "size": 36,
+     "x": 0.04,
+     "y": 0.76,
+     "t0": 21.4
+    },
+    {
+     "type": "counter",
+     "label": "VOYAGE",
+     "from": 0,
+     "to": 203,
+     "unit": "jours",
+     "x": 0.04,
+     "y": 0.86,
+     "t1": 1.4,
+     "decimals": 0,
+     "t0": 25.1
+    },
+    {
+     "type": "label",
+     "text": "UN ÉQUIPAGE : 7 MOIS À L'ALLER",
+     "size": 36,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 3.6,
+     "t0": 28.3
+    },
+    {
+     "type": "label",
+     "text": "+ L'ATTENTE SUR PLACE + 7 MOIS AU RETOUR",
+     "size": 34,
+     "x": 0.4,
+     "y": 0.18,
+     "dur": 4.4,
+     "tone": "yellow",
+     "t0": 32.1
+    },
+    {
+     "type": "label",
+     "text": "ON NE FAIT PAS DEMI-TOUR",
+     "size": 40,
+     "x": 0.4,
+     "y": 0.26,
+     "dur": 2.2,
+     "tone": "yellow",
+     "t0": 36.7
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 130.5,
+   "end": 159.6,
+   "els": [
+    {
+     "type": "big",
+     "text": "N°7",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 29.1,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "LA SOLITUDE",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 300,
+     "y": 900,
+     "r": 90,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "planet",
+     "kind": "mars",
+     "seed": 5,
+     "x": 1650,
+     "y": 950,
+     "r": 320,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "stamp",
+     "text": "N°7 · LA SOLITUDE",
+     "x": 0.3,
+     "y": 0.18,
+     "size": 60,
+     "rot": -0.04,
+     "dur": 4.0,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "label",
+     "text": "LE MOINS MORTEL DE LA LISTE",
+     "size": 38,
+     "x": 0.5,
+     "y": 0.1,
+     "dur": 3.5,
+     "t0": 8.0
+    },
+    {
+     "type": "counter",
+     "label": "SIGNAL MARS → TERRE (ENV.)",
+     "from": 0,
+     "to": 22,
+     "unit": "minutes au plus",
+     "x": 0.04,
+     "y": 0.3,
+     "t1": 1.6,
+     "decimals": 0,
+     "t0": 8.5
+    },
+    {
+     "type": "pill",
+     "text": "3 MIN QUAND ELLES SONT PROCHES",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.46,
+     "t0": 14.4
+    },
+    {
+     "type": "pill",
+     "text": "22 MIN QUAND ELLES SONT ÉLOIGNÉES",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.56,
+     "t0": 16.5
+    },
+    {
+     "type": "label",
+     "text": "UNE ANALYSE NASA : ≈ 24 MIN AU MAXIMUM",
+     "size": 34,
+     "x": 0.4,
+     "y": 0.7,
+     "dur": 4.0,
+     "tone": "yellow",
+     "t0": 17.6
+    },
+    {
+     "type": "label",
+     "text": "LES SOURCES NE S'ACCORDENT PAS",
+     "size": 34,
+     "x": 0.4,
+     "y": 0.78,
+     "dur": 3.0,
+     "t0": 22.9
+    },
+    {
+     "type": "big",
+     "text": "½ H À 1 H POUR UNE QUESTION",
+     "size": 52,
+     "x": 0.4,
+     "y": 0.9,
+     "tone": "yellow",
+     "dur": 4.4,
+     "t0": 24.5
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 159.6,
+   "end": 174.5,
+   "els": [
+    {
+     "type": "tag",
+     "text": "LA SOLITUDE",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "earth",
+     "seed": 2,
+     "x": 300,
+     "y": 900,
+     "r": 90,
+     "light": 2.6,
+     "spin": 0.03
+    },
+    {
+     "type": "planet",
+     "kind": "mars",
+     "seed": 5,
+     "x": 1650,
+     "y": 950,
+     "r": 320,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "IMAGINE",
+     "size": 50,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 1.8,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "pill",
+     "text": "PROBLÈME AVEC TON RÉSERVOIR D'OXYGÈNE",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.24,
+     "tone": "red",
+     "t0": 1.8
+    },
+    {
+     "type": "pill",
+     "text": "TU APPELLES LA TERRE",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.34,
+     "t0": 3.6
+    },
+    {
+     "type": "counter",
+     "label": "TA VOIX ARRIVE EN (AU MIEUX)",
+     "from": 0,
+     "to": 3,
+     "unit": "minutes",
+     "x": 0.04,
+     "y": 0.46,
+     "t1": 1.2,
+     "decimals": 0,
+     "t0": 5.1
+    },
+    {
+     "type": "counter",
+     "label": "LA RÉPONSE REVIENT EN",
+     "from": 0,
+     "to": 3,
+     "unit": "minutes",
+     "x": 0.04,
+     "y": 0.6,
+     "t1": 1.2,
+     "decimals": 0,
+     "t0": 8.5
+    },
+    {
+     "type": "stamp",
+     "text": "PAS DE CONVERSATION",
+     "x": 0.3,
+     "y": 0.8,
+     "size": 48,
+     "rot": -0.04,
+     "dur": 2.6,
+     "tone": "red",
+     "t0": 10.6
+    },
+    {
+     "type": "label",
+     "text": "TU DEVRAS TE DÉBROUILLER",
+     "size": 40,
+     "x": 0.4,
+     "y": 0.92,
+     "dur": 1.7,
+     "tone": "yellow",
+     "t0": 13.2
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 174.5,
+   "end": 179.1,
+   "els": [
+    {
+     "type": "tag",
+     "text": "VERDICT N°7",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "mars",
+     "seed": 5,
+     "x": 1650,
+     "y": 950,
+     "r": 320,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "big",
+     "text": "VERDICT",
+     "size": 90,
+     "x": 0.4,
+     "y": 0.3,
+     "tone": "yellow",
+     "dur": 1.4,
+     "t0": 0.1
+    },
+    {
+     "type": "label",
+     "text": "ELLE NE TUE PAS…",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.48,
+     "dur": 2.0,
+     "t0": 0.7
+    },
+    {
+     "type": "label",
+     "text": "MAIS ELLE AGGRAVE TOUS LES AUTRES",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.62,
+     "dur": 2.0,
+     "tone": "yellow",
+     "t0": 2.5
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 179.1,
+   "end": 197.1,
+   "els": [
+    {
+     "type": "big",
+     "text": "N°6",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 18.0,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "LE SOL",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "mars",
+     "seed": 5,
+     "x": 1700,
+     "y": 1000,
+     "r": 300,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "stamp",
+     "text": "N°6 · LE SOL TOXIQUE",
+     "x": 0.3,
+     "y": 0.12,
+     "size": 56,
+     "rot": -0.04,
+     "dur": 4.0,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "evidence",
+     "src": "media/KSC-07PD-1085.jpg",
+     "credit": "NASA/KSC",
+     "tag": "PHOENIX · PRÉPARATION AU SOL · 2007",
+     "x": 0.78,
+     "y": 0.5,
+     "w": 380,
+     "h": 572,
+     "dur": 16.0,
+     "zoom": 0.04,
+     "t0": 2.2
+    },
+    {
+     "type": "pill",
+     "text": "SONDE PHOENIX · NASA · 2008",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.3,
+     "t0": 2.3
+    },
+    {
+     "type": "pill",
+     "text": "A TROUVÉ DES PERCHLORATES",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.4,
+     "tone": "red",
+     "t0": 4.2
+    },
+    {
+     "type": "counter",
+     "label": "DANS LES 3 ÉCHANTILLONS",
+     "from": 0,
+     "to": 0.3,
+     "unit": "% (QUELQUES DIXIÈMES)",
+     "x": 0.04,
+     "y": 0.54,
+     "t1": 1.4,
+     "decimals": 1,
+     "t0": 7.7
+    },
+    {
+     "type": "label",
+     "text": "PEUVENT PERTURBER LA THYROÏDE",
+     "size": 36,
+     "x": 0.4,
+     "y": 0.74,
+     "dur": 3.6,
+     "tone": "yellow",
+     "t0": 12.3
+    },
+    {
+     "type": "label",
+     "text": "(CHEZ L'ÊTRE HUMAIN)",
+     "size": 32,
+     "x": 0.4,
+     "y": 0.82,
+     "dur": 2.0,
+     "t0": 15.9
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 197.1,
+   "end": 222.3,
+   "els": [
+    {
+     "type": "tag",
+     "text": "LE SOL",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "mars",
+     "seed": 5,
+     "x": 1700,
+     "y": 1000,
+     "r": 300,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "PETER SMITH · RESPONSABLE SCIENTIFIQUE DE PHOENIX",
+     "size": 32,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 4.4,
+     "t0": 0.1
+    },
+    {
+     "type": "pill",
+     "text": "« Y RÉFLÉCHIR AVANT D'Y VIVRE »",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.22,
+     "t0": 1.9
+    },
+    {
+     "type": "label",
+     "text": "SAMUEL KOUNAVES : PLUS NUANCÉ",
+     "size": 38,
+     "x": 0.4,
+     "y": 0.38,
+     "dur": 3.0,
+     "tone": "yellow",
+     "t0": 5.6
+    },
+    {
+     "type": "label",
+     "text": "MÊME LE SEL DE TABLE EST TOXIQUE À HAUTE DOSE",
+     "size": 32,
+     "x": 0.4,
+     "y": 0.48,
+     "dur": 2.6,
+     "t0": 8.8
+    },
+    {
+     "type": "stamp",
+     "text": "PAS UN POISON IMMÉDIAT",
+     "x": 0.3,
+     "y": 0.62,
+     "size": 48,
+     "rot": -0.04,
+     "dur": 4.6,
+     "tone": "green",
+     "t0": 11.4
+    },
+    {
+     "type": "label",
+     "text": "ILS POURRAIENT AUSSI DEVENIR UNE SOURCE D'OXYGÈNE",
+     "size": 30,
+     "x": 0.4,
+     "y": 0.78,
+     "dur": 3.0,
+     "tone": "yellow",
+     "t0": 17.1
+    },
+    {
+     "type": "big",
+     "text": "VERDICT : DANGER DE LONG TERME",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.9,
+     "tone": "yellow",
+     "dur": 4.5,
+     "t0": 20.3
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 222.3,
+   "end": 252.0,
+   "els": [
+    {
+     "type": "big",
+     "text": "N°5",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 29.7,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "LA GRAVITÉ",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "mars",
+     "seed": 5,
+     "x": 1700,
+     "y": 1000,
+     "r": 300,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "stamp",
+     "text": "N°5 · LA GRAVITÉ",
+     "x": 0.3,
+     "y": 0.12,
+     "size": 60,
+     "rot": -0.04,
+     "dur": 4.0,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "counter",
+     "label": "TON POIDS SUR MARS (ENV.)",
+     "from": 0,
+     "to": 38,
+     "unit": "%",
+     "x": 0.04,
+     "y": 0.3,
+     "t1": 1.4,
+     "decimals": 0,
+     "t0": 2.0
+    },
+    {
+     "type": "pill",
+     "text": "TU SAUTES PLUS HAUT",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.46,
+     "t0": 5.3
+    },
+    {
+     "type": "pill",
+     "text": "TU PORTES PLUS LOURD",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.56,
+     "t0": 7.3
+    },
+    {
+     "type": "label",
+     "text": "MAIS TON CORPS EST FAIT POUR LA GRAVITÉ TERRESTRE",
+     "size": 34,
+     "x": 0.4,
+     "y": 0.7,
+     "dur": 3.6,
+     "tone": "yellow",
+     "t0": 10.6
+    },
+    {
+     "type": "label",
+     "text": "L'APESANTEUR AFFAIBLIT MUSCLES ET OS",
+     "size": 34,
+     "x": 0.4,
+     "y": 0.8,
+     "dur": 3.0,
+     "t0": 14.8
+    },
+    {
+     "type": "big",
+     "text": "À 38 % PENDANT DES ANNÉES ?",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.84,
+     "tone": "yellow",
+     "dur": 4.0,
+     "t0": 16.9
+    },
+    {
+     "type": "big",
+     "text": "VERDICT : UNE INCONNUE",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.92,
+     "tone": "yellow",
+     "dur": 4.5,
+     "t0": 26.8
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 252.0,
+   "end": 291.9,
+   "els": [
+    {
+     "type": "big",
+     "text": "N°4",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 39.9,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "LES TEMPÊTES",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "mars",
+     "seed": 5,
+     "x": 1700,
+     "y": 1000,
+     "r": 300,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "stamp",
+     "text": "N°4 · LES TEMPÊTES DE POUSSIÈRE",
+     "x": 0.3,
+     "y": 0.12,
+     "size": 50,
+     "rot": -0.04,
+     "dur": 4.2,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "label",
+     "text": "ELLES COUVRENT PARFOIS UNE GRANDE PARTIE DE LA PLANÈTE (NASA)",
+     "size": 30,
+     "x": 0.4,
+     "y": 0.24,
+     "dur": 4.8,
+     "t0": 2.7
+    },
+    {
+     "type": "label",
+     "text": "DES MOIS POUR QUE LA POUSSIÈRE RETOMBE",
+     "size": 32,
+     "x": 0.4,
+     "y": 0.32,
+     "dur": 3.6,
+     "tone": "yellow",
+     "t0": 8.1
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA22329.jpg",
+     "credit": "NASA/JPL",
+     "tag": "TEMPÊTE DE POUSSIÈRE · 6 JUIN 2018 · MARCI",
+     "x": 0.66,
+     "y": 0.56,
+     "w": 1000,
+     "h": 500,
+     "dur": 16.5,
+     "zoom": 0.04,
+     "t0": 12.0
+    },
+    {
+     "type": "pill",
+     "text": "JUIN 2018 · ROVER OPPORTUNITY",
+     "size": 36,
+     "x": 0.04,
+     "y": 0.46,
+     "tone": "red",
+     "t0": 12.2
+    },
+    {
+     "type": "pill",
+     "text": "DERNIER SIGNAL : 10 JUIN",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.56,
+     "t0": 19.1
+    },
+    {
+     "type": "counter",
+     "label": "COMMANDES SANS RÉPONSE",
+     "from": 0,
+     "to": 1000,
+     "unit": "+",
+     "x": 0.04,
+     "y": 0.68,
+     "t1": 1.4,
+     "decimals": 0,
+     "t0": 21.8
+    },
+    {
+     "type": "stamp",
+     "text": "FIN : 13 FÉV. 2019",
+     "x": 0.25,
+     "y": 0.82,
+     "size": 48,
+     "rot": -0.04,
+     "dur": 3.0,
+     "tone": "red",
+     "t0": 27.4
+    },
+    {
+     "type": "label",
+     "text": "CONÇU POUR ≈ 90 JOURS MARTIENS",
+     "size": 34,
+     "x": 0.4,
+     "y": 0.92,
+     "dur": 3.0,
+     "t0": 28.2
+    },
+    {
+     "type": "big",
+     "text": "IL A VÉCU 14 ANS ET DEMI",
+     "size": 48,
+     "x": 0.4,
+     "y": 0.92,
+     "tone": "yellow",
+     "dur": 2.4,
+     "t0": 31.3
+    },
+    {
+     "type": "big",
+     "text": "PAS TON CASQUE… TON ÉNERGIE",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.1,
+     "tone": "yellow",
+     "dur": 4.5,
+     "t0": 33.7
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 291.9,
+   "end": 325.1,
+   "els": [
+    {
+     "type": "big",
+     "text": "N°3",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 33.2,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "LES RADIATIONS",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "mars",
+     "seed": 5,
+     "x": 1700,
+     "y": 1000,
+     "r": 300,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "stamp",
+     "text": "N°3 · LES RADIATIONS",
+     "x": 0.3,
+     "y": 0.12,
+     "size": 56,
+     "rot": -0.04,
+     "dur": 4.2,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "label",
+     "text": "SUR TERRE : ATMOSPHÈRE ET CHAMP MAGNÉTIQUE",
+     "size": 32,
+     "x": 0.4,
+     "y": 0.24,
+     "dur": 4.0,
+     "t0": 7.1
+    },
+    {
+     "type": "label",
+     "text": "SUR MARS : ATMOSPHÈRE TRÈS MINCE",
+     "size": 34,
+     "x": 0.4,
+     "y": 0.32,
+     "dur": 3.0,
+     "tone": "yellow",
+     "t0": 10.8
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA17600.jpg",
+     "credit": "NASA/JPL",
+     "tag": "RADIATION MESURÉE SUR MARS · CURIOSITY · RAD",
+     "x": 0.68,
+     "y": 0.5,
+     "w": 720,
+     "h": 540,
+     "dur": 4.6,
+     "zoom": 0.03,
+     "t0": 8.1
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA17601.jpg",
+     "credit": "NASA/JPL",
+     "tag": "RADIATIONS · TRAJET ET SÉJOUR · CURIOSITY RAD",
+     "x": 0.72,
+     "y": 0.5,
+     "w": 520,
+     "h": 588,
+     "dur": 18.5,
+     "zoom": 0.03,
+     "t0": 12.9
+    },
+    {
+     "type": "counter",
+     "label": "EN SURFACE (CURIOSITY)",
+     "from": 0,
+     "to": 0.64,
+     "unit": "mSv/jour",
+     "x": 0.04,
+     "y": 0.46,
+     "t1": 1.6,
+     "decimals": 2,
+     "t0": 8.1
+    },
+    {
+     "type": "pill",
+     "text": "180 J ALLER · 500 J SUR PLACE · 180 J RETOUR",
+     "size": 30,
+     "x": 0.04,
+     "y": 0.6,
+     "t0": 12.9
+    },
+    {
+     "type": "counter",
+     "label": "TOTAL ESTIMÉ PAR LA NASA (ENV.)",
+     "from": 0,
+     "to": 1,
+     "unit": "sievert",
+     "x": 0.04,
+     "y": 0.72,
+     "t1": 1.4,
+     "decimals": 0,
+     "t0": 17.1
+    },
+    {
+     "type": "label",
+     "text": "PAS UN DANGER EN UNE MINUTE",
+     "size": 36,
+     "x": 0.4,
+     "y": 0.86,
+     "dur": 3.0,
+     "t0": 21.9
+    },
+    {
+     "type": "label",
+     "text": "ÇA S'ACCUMULE, SANS QUE TU LE SENTES",
+     "size": 34,
+     "x": 0.4,
+     "y": 0.92,
+     "dur": 3.2,
+     "tone": "yellow",
+     "t0": 25.1
+    },
+    {
+     "type": "big",
+     "text": "VERDICT : TUEUR SILENCIEUX",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.1,
+     "tone": "yellow",
+     "dur": 4.5,
+     "t0": 28.6
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 325.1,
+   "end": 350.7,
+   "els": [
+    {
+     "type": "big",
+     "text": "N°2",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 25.6,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "LE FROID",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "mars",
+     "seed": 5,
+     "x": 1700,
+     "y": 1000,
+     "r": 300,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "stamp",
+     "text": "N°2 · LE FROID",
+     "x": 0.3,
+     "y": 0.12,
+     "size": 60,
+     "rot": -0.04,
+     "dur": 4.0,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "counter",
+     "label": "TEMPÉRATURE MOYENNE (ENV.)",
+     "from": 0,
+     "to": -60,
+     "unit": "°C",
+     "x": 0.04,
+     "y": 0.3,
+     "t1": 1.8,
+     "decimals": 0,
+     "t0": 2.4
+    },
+    {
+     "type": "label",
+     "text": "SELON LES SOURCES : DE -53 À -65 °C",
+     "size": 36,
+     "x": 0.4,
+     "y": 0.46,
+     "dur": 3.6,
+     "tone": "yellow",
+     "t0": 5.6
+    },
+    {
+     "type": "label",
+     "text": "RETIENS : ≈ -60 °C",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.54,
+     "dur": 2.2,
+     "t0": 9.7
+    },
+    {
+     "type": "label",
+     "text": "C'EST UNE MOYENNE : DES ENDROITS PLUS FROIDS, D'AUTRES PLUS DOUX",
+     "size": 30,
+     "x": 0.4,
+     "y": 0.64,
+     "dur": 4.0,
+     "t0": 12.0
+    },
+    {
+     "type": "label",
+     "text": "SANS COMBINAISON CHAUFFÉE, AUCUN T-SHIRT NE TE SAUVE",
+     "size": 32,
+     "x": 0.4,
+     "y": 0.76,
+     "dur": 3.4,
+     "tone": "yellow",
+     "t0": 16.1
+    },
+    {
+     "type": "big",
+     "text": "VERDICT : MORTEL, MAIS ON S'EN PROTÈGE",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.9,
+     "tone": "yellow",
+     "dur": 4.5,
+     "t0": 19.6
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 350.7,
+   "end": 371.8,
+   "els": [
+    {
+     "type": "big",
+     "text": "N°1",
+     "size": 100,
+     "x": 0.85,
+     "y": 0.12,
+     "tone": "yellow",
+     "dur": 21.1,
+     "t0": 0
+    },
+    {
+     "type": "tag",
+     "text": "L'AIR",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "mars",
+     "seed": 5,
+     "x": 1700,
+     "y": 1000,
+     "r": 300,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "stamp",
+     "text": "N°1 · L'AIR",
+     "x": 0.3,
+     "y": 0.12,
+     "size": 70,
+     "rot": -0.04,
+     "dur": 4.0,
+     "tone": "red",
+     "t0": 0.1
+    },
+    {
+     "type": "label",
+     "text": "CELUI QUI TE TUERAIT EN PREMIER",
+     "size": 40,
+     "x": 0.4,
+     "y": 0.24,
+     "dur": 2.0,
+     "tone": "yellow",
+     "t0": 6.3
+    },
+    {
+     "type": "counter",
+     "label": "GAZ CARBONIQUE (ENV.)",
+     "from": 0,
+     "to": 95,
+     "unit": "%",
+     "x": 0.04,
+     "y": 0.3,
+     "t1": 1.4,
+     "decimals": 0,
+     "t0": 3.7
+    },
+    {
+     "type": "pill",
+     "text": "PRESSION < 1/100 DE LA TERRE",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.5,
+     "t0": 7.5
+    },
+    {
+     "type": "counter",
+     "label": "PRESSION MOYENNE (NASA, ENV.)",
+     "from": 0,
+     "to": 6,
+     "unit": "millibars",
+     "x": 0.04,
+     "y": 0.62,
+     "t1": 1.2,
+     "decimals": 0,
+     "t0": 10.0
+    },
+    {
+     "type": "stamp",
+     "text": "TU NE RESPIRES PAS",
+     "x": 0.3,
+     "y": 0.82,
+     "size": 56,
+     "rot": -0.04,
+     "dur": 4.0,
+     "tone": "red",
+     "t0": 13.0
+    },
+    {
+     "type": "label",
+     "text": "SANS COMBINAISON PRESSURISÉE : QUELQUES INSTANTS",
+     "size": 30,
+     "x": 0.4,
+     "y": 0.92,
+     "dur": 3.2,
+     "t0": 17.7
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 371.8,
+   "end": 397.0,
+   "els": [
+    {
+     "type": "tag",
+     "text": "L'AIR · MOXIE",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "mars",
+     "seed": 5,
+     "x": 1700,
+     "y": 1000,
+     "r": 300,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "LA BONNE NOUVELLE",
+     "size": 46,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 2.8,
+     "tone": "green",
+     "t0": 0.1
+    },
+    {
+     "type": "label",
+     "text": "ON FABRIQUE DE L'OXYGÈNE SUR PLACE",
+     "size": 36,
+     "x": 0.4,
+     "y": 0.2,
+     "dur": 3.6,
+     "t0": 2.4
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA24203.jpg",
+     "credit": "NASA/JPL",
+     "tag": "MOXIE · INSTRUMENT DE PERSEVERANCE",
+     "x": 0.7,
+     "y": 0.5,
+     "w": 720,
+     "h": 540,
+     "dur": 17.5,
+     "zoom": 0.04,
+     "t0": 3.0
+    },
+    {
+     "type": "pill",
+     "text": "MOXIE · PERSEVERANCE",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.34,
+     "t0": 3.7
+    },
+    {
+     "type": "pill",
+     "text": "CO2 → OXYGÈNE",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.44,
+     "t0": 5.8
+    },
+    {
+     "type": "counter",
+     "label": "AU TOTAL (NASA)",
+     "from": 0,
+     "to": 122,
+     "unit": "grammes",
+     "x": 0.04,
+     "y": 0.58,
+     "t1": 1.4,
+     "decimals": 0,
+     "t0": 8.8
+    },
+    {
+     "type": "label",
+     "text": "≈ UN PETIT CHIEN PENDANT 10 H",
+     "size": 34,
+     "x": 0.4,
+     "y": 0.74,
+     "dur": 2.4,
+     "tone": "yellow",
+     "t0": 11.5
+    },
+    {
+     "type": "label",
+     "text": "C'EST PEU… MAIS UNE PREMIÈRE",
+     "size": 36,
+     "x": 0.4,
+     "y": 0.84,
+     "dur": 4.0,
+     "t0": 14.0
+    },
+    {
+     "type": "big",
+     "text": "VERDICT : L'AIR TE TUE EN PREMIER",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.92,
+     "tone": "yellow",
+     "dur": 4.5,
+     "t0": 18.4
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 397.0,
+   "end": 418.6,
+   "els": [
+    {
+     "type": "tag",
+     "text": "UNE NUANCE",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "mars",
+     "seed": 5,
+     "x": 1700,
+     "y": 1000,
+     "r": 300,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "UNE NUANCE IMPORTANTE",
+     "size": 46,
+     "x": 0.4,
+     "y": 0.1,
+     "dur": 3.0,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "big",
+     "text": "DE LA GLACE D'EAU",
+     "size": 64,
+     "x": 0.4,
+     "y": 0.3,
+     "tone": "green",
+     "dur": 3.4,
+     "t0": 4.0
+    },
+    {
+     "type": "pill",
+     "text": "PHOENIX · 2008 · PRÈS DU PÔLE NORD",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.46,
+     "t0": 4.2
+    },
+    {
+     "type": "pill",
+     "text": "DE QUOI BOIRE",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.58,
+     "t0": 9.4
+    },
+    {
+     "type": "pill",
+     "text": "OXYGÈNE + CARBURANT (AVEC DE L'ÉLECTRICITÉ)",
+     "size": 34,
+     "x": 0.04,
+     "y": 0.68,
+     "t0": 11.8
+    },
+    {
+     "type": "label",
+     "text": "SURVIVRE… OU PEUT-ÊTRE RESTER",
+     "size": 40,
+     "x": 0.4,
+     "y": 0.84,
+     "dur": 4.0,
+     "tone": "yellow",
+     "t0": 16.5
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 418.6,
+   "end": 451.9,
+   "els": [
+    {
+     "type": "tag",
+     "text": "TES OPTIONS",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "mars",
+     "seed": 5,
+     "x": 1700,
+     "y": 1000,
+     "r": 300,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "options",
+     "title": "TU TE POSES SUR MARS, COMBINAISON DE BASE",
+     "sc": 1.3,
+     "x": 0.04,
+     "y": 0.14,
+     "items": [
+      {
+       "text": "RESPIRER L'AIR : 95 % DE CO2",
+       "at": 6.199999999999989,
+       "out": 9.199999999999989
+      },
+      {
+       "text": "SORTIR SANS PROTECTION : ≈ -60 °C",
+       "at": 10.0,
+       "out": 13.0
+      },
+      {
+       "text": "RESTER DES MOIS : LES RADIATIONS S'ACCUMULENT",
+       "at": 14.0
+      },
+      {
+       "text": "TOUCHER LA POUSSIÈRE : LES PERCHLORATES",
+       "at": 18.30000000000001
+      },
+      {
+       "text": "ATTENDRE UN CONSEIL DE LA TERRE : 3 À 22 MIN",
+       "at": 21.899999999999977
+      }
+     ],
+     "dur": 32.0,
+     "t0": 0.2
+    },
+    {
+     "type": "label",
+     "text": "CHAQUE MISSION : UN SYSTÈME FERMÉ",
+     "size": 44,
+     "x": 0.4,
+     "y": 0.82,
+     "dur": 3.0,
+     "tone": "yellow",
+     "t0": 26.1
+    },
+    {
+     "type": "label",
+     "text": "PROTÉGER · CHAUFFER · FILTRER · RECYCLER",
+     "size": 36,
+     "x": 0.4,
+     "y": 0.92,
+     "dur": 4.0,
+     "t0": 29.2
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 451.9,
+   "end": 477.5,
+   "els": [
+    {
+     "type": "tag",
+     "text": "À VÉRIFIER",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "mars",
+     "seed": 5,
+     "x": 1700,
+     "y": 1000,
+     "r": 300,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "stamp",
+     "text": "À VÉRIFIER",
+     "x": 0.3,
+     "y": 0.14,
+     "size": 90,
+     "rot": -0.05,
+     "dur": 3.2,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "label",
+     "text": "LES CHIFFRES VARIENT SELON LES SOURCES",
+     "size": 38,
+     "x": 0.4,
+     "y": 0.3,
+     "dur": 2.4,
+     "t0": 1.7
+    },
+    {
+     "type": "pill",
+     "text": "TEMPÉRATURE MOYENNE",
+     "size": 36,
+     "x": 0.04,
+     "y": 0.42,
+     "t0": 4.1
+    },
+    {
+     "type": "pill",
+     "text": "HAUTEUR D'OLYMPUS MONS",
+     "size": 36,
+     "x": 0.04,
+     "y": 0.5,
+     "t0": 5.5
+    },
+    {
+     "type": "pill",
+     "text": "LONGUEUR DE VALLES MARINERIS",
+     "size": 36,
+     "x": 0.04,
+     "y": 0.58,
+     "t0": 6.9
+    },
+    {
+     "type": "pill",
+     "text": "DÉLAI RADIO MAXIMAL",
+     "size": 36,
+     "x": 0.04,
+     "y": 0.66,
+     "t0": 8.3
+    },
+    {
+     "type": "label",
+     "text": "ORDRES DE GRANDEUR : « ENVIRON »",
+     "size": 36,
+     "x": 0.4,
+     "y": 0.78,
+     "dur": 3.0,
+     "tone": "yellow",
+     "t0": 9.7
+    },
+    {
+     "type": "label",
+     "text": "LE CLASSEMENT : UN JUGEMENT (ÉQUIPEMENT NORMAL)",
+     "size": 32,
+     "x": 0.4,
+     "y": 0.86,
+     "dur": 7.0,
+     "t0": 12.8
+    },
+    {
+     "type": "label",
+     "text": "GRAVITÉ MARTIENNE : UNE VRAIE INCONNUE",
+     "size": 34,
+     "x": 0.4,
+     "y": 0.94,
+     "dur": 5.4,
+     "tone": "yellow",
+     "t0": 20.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 477.5,
+   "end": 496.5,
+   "els": [
+    {
+     "type": "tag",
+     "text": "RÉSUMÉ",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "mars",
+     "seed": 5,
+     "x": 1700,
+     "y": 1000,
+     "r": 300,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "LE CLASSEMENT",
+     "size": 52,
+     "x": 0.4,
+     "y": 0.08,
+     "dur": 1.6,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "pill",
+     "text": "7 · LA SOLITUDE",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.2,
+     "t0": 1.7
+    },
+    {
+     "type": "pill",
+     "text": "6 · LE SOL TOXIQUE",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.28500000000000003,
+     "tone": "red",
+     "t0": 3.3
+    },
+    {
+     "type": "pill",
+     "text": "5 · LA GRAVITÉ",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.37,
+     "t0": 5.2
+    },
+    {
+     "type": "pill",
+     "text": "4 · LES TEMPÊTES DE POUSSIÈRE",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.455,
+     "tone": "red",
+     "t0": 7.1
+    },
+    {
+     "type": "pill",
+     "text": "3 · LES RADIATIONS",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.54,
+     "t0": 9.1
+    },
+    {
+     "type": "pill",
+     "text": "2 · LE FROID",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.625,
+     "tone": "red",
+     "t0": 10.8
+    },
+    {
+     "type": "pill",
+     "text": "1 · L'AIR",
+     "size": 38,
+     "x": 0.04,
+     "y": 0.71,
+     "t0": 12.5
+    },
+    {
+     "type": "label",
+     "text": "LES 2 DERNIERS : VITE",
+     "size": 36,
+     "x": 0.4,
+     "y": 0.84,
+     "dur": 2.0,
+     "tone": "yellow",
+     "t0": 14.3
+    },
+    {
+     "type": "label",
+     "text": "LES 5 AUTRES : SUR LA DURÉE",
+     "size": 36,
+     "x": 0.4,
+     "y": 0.92,
+     "dur": 2.6,
+     "t0": 16.4
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 496.5,
+   "end": 518.9,
+   "els": [
+    {
+     "type": "tag",
+     "text": "LA RÈGLE",
+     "x": 0.03,
+     "y": 0.05,
+     "t0": 0
+    },
+    {
+     "type": "planet",
+     "kind": "mars",
+     "seed": 5,
+     "x": 1700,
+     "y": 1000,
+     "r": 300,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "LA RÈGLE DU DÉBUT",
+     "size": 52,
+     "x": 0.4,
+     "y": 0.08,
+     "dur": 1.8,
+     "tone": "yellow",
+     "t0": 0.1
+    },
+    {
+     "type": "big",
+     "text": "UN DANGER LENT PEUT ÊTRE PLUS GRAVE",
+     "size": 50,
+     "x": 0.4,
+     "y": 0.22,
+     "dur": 4.0,
+     "t0": 1.8
+    },
+    {
+     "type": "pill",
+     "text": "L'AIR : ON LE CONTOURNE (COMBINAISON, BASE FERMÉE)",
+     "size": 34,
+     "x": 0.04,
+     "y": 0.38,
+     "t0": 6.1
+    },
+    {
+     "type": "pill",
+     "text": "LES RADIATIONS QUI S'ACCUMULENT",
+     "size": 36,
+     "x": 0.04,
+     "y": 0.5,
+     "tone": "red",
+     "t0": 11.2
+    },
+    {
+     "type": "pill",
+     "text": "LE SOL QU'ON RESPIRE",
+     "size": 36,
+     "x": 0.04,
+     "y": 0.6,
+     "tone": "red",
+     "t0": 13.5
+    },
+    {
+     "type": "pill",
+     "text": "LA GRAVITÉ QU'ON NE COMPREND PAS",
+     "size": 36,
+     "x": 0.04,
+     "y": 0.7,
+     "tone": "red",
+     "t0": 15.7
+    },
+    {
+     "type": "label",
+     "text": "ILS NE SE VOIENT PAS : ON LES SURVEILLE DE PRÈS",
+     "size": 34,
+     "x": 0.4,
+     "y": 0.86,
+     "dur": 4.0,
+     "tone": "yellow",
+     "t0": 18.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 518.9,
+   "end": 540.0,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "mars",
+     "seed": 5,
+     "x": 1450,
+     "y": 560,
+     "r": 300,
+     "light": 2.6,
+     "spin": 0.01
+    },
+    {
+     "type": "astronaut",
+     "x": 800,
+     "y": 800,
+     "s": 70,
+     "vx": -10,
+     "rot": 0.3
+    },
+    {
+     "type": "big",
+     "text": "MARS N'EST PAS UNE TERRE ROUGE",
+     "size": 60,
+     "x": 0.4,
+     "y": 0.18,
+     "dur": 4.0,
+     "t0": 0.2
+    },
+    {
+     "type": "label",
+     "text": "PRESQUE TOUT EST À L'ENVERS DE CE QU'IL TE FAUT",
+     "size": 38,
+     "x": 0.4,
+     "y": 0.34,
+     "dur": 3.2,
+     "t0": 3.4
+    },
+    {
+     "type": "label",
+     "text": "TROP FROID · TROP MINCE · TROP IRRADIÉ",
+     "size": 40,
+     "x": 0.4,
+     "y": 0.46,
+     "dur": 3.0,
+     "tone": "yellow",
+     "t0": 6.6
+    },
+    {
+     "type": "label",
+     "text": "MAIS LE SEUL MONDE À PORTÉE OÙ ON PEUT ESPÉRER RESTER",
+     "size": 34,
+     "x": 0.4,
+     "y": 0.6,
+     "dur": 4.4,
+     "t0": 9.7
+    },
+    {
+     "type": "label",
+     "text": "LES BONNES MACHINES · LES BONNES RÈGLES · DE LA PATIENCE",
+     "size": 34,
+     "x": 0.4,
+     "y": 0.76,
+     "dur": 3.6,
+     "tone": "yellow",
+     "t0": 17.2
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.05
+   }
+  },
+  {
+   "start": 540.0,
+   "end": 545.8,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "mars",
+     "seed": 5,
+     "x": 1450,
+     "y": 560,
+     "r": 300,
+     "light": 2.6,
+     "spin": 0.01
+    },
+    {
+     "type": "label",
+     "text": "lequel de ces 7 dangers te fait le plus peur ?",
+     "size": 50,
+     "x": 0.4,
+     "y": 0.12,
+     "dur": 4.4,
+     "tone": "yellow",
+     "t0": 0.2
+    },
+    {
+     "type": "label",
+     "text": "dis-le en commentaire",
+     "size": 62,
+     "x": 0.4,
+     "y": 0.9,
+     "dur": 1.2,
+     "t0": 4.6
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.1,
+    "zoomTo": 1.0
+   }
+  },
+  {
+   "start": 545.8,
+   "end": 550.8,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "mars",
+     "seed": 5,
+     "x": 960,
+     "y": 960,
+     "r": 100,
+     "light": -1.6,
+     "spin": 0.01
+    },
+    {
+     "type": "endcard",
+     "text": "MERCI D'AVOIR REGARDÉ",
+     "ask": "LEQUEL TE FAIT LE PLUS PEUR ?",
+     "t0": 0.0
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.04
+   },
+   "trans": "fade"
+  }
+ ]
+}
